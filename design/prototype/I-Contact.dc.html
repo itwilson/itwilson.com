@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Say hello to Ian Wilson</title>
+<meta name="description" content="Tell Ian Wilson about an idea you want to build or a team you are hiring for.">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&amp;family=Archivo:ital,wght@0,400;0,500;1,400&amp;family=Archivo+Narrow:wght@500&amp;display=swap" rel="stylesheet">
+<style>
+/* Hallmark · shape: Narrative Workflow (draw 953c30 dealt Conversational FAQ; swapped, the page argues a real eight-stage process) · genre: editorial · theme: Formwork (deal 1/3, seed personal-staff-engineer-product-fee4·f098c7b8·2026-12-09·r0) · redesign: full · job: hire
+ * version I contact: the visitor's idea starts at step 01 and moves through the first steps as they write; sending launches it · nav: slab · footer: colophon block · imagery: the product built, an animated sample in the hero · signature: the eight-step launch film · formwork: cast paper, night pour film
+ * axes: mid/display-condensed/warm · posture: restrained · contrast: pass · fold: pass · draw: 953c30 · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R3 V4 · weakest: R, a moving film on a theme whose concrete keeps still; the motion lives only inside the hero figure, pauses on hover, focus and off-screen, and everything outside it stays put */
+/* Hallmark · waive 80 · one drawn object, the rocket, inside the contact stage only · sending is the visitor's own Ship beat */
+/* Hallmark · theme motion overridden by request: Ian asked for motion design; Formwork keeps still everywhere outside the film */
+:root {
+  color-scheme: light;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-section: clamp(2.25rem, 2.5vw + 1.25rem, 3.75rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1); --ease-launch: cubic-bezier(0.55, 0, 0.85, 0.25);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-sticky-nav: 300;
+  --color-paper: oklch(74% 0.008 80); --color-paper-2: oklch(69% 0.009 80); --color-paper-3: oklch(64% 0.01 80);
+  --color-plate: oklch(82% 0.007 80); --color-plate-ink: oklch(95% 0.006 80);
+  --color-ink: oklch(18% 0.005 270); --color-ink-2: oklch(28% 0.006 80); --color-muted: oklch(31.5% 0.008 80);
+  --color-rule: oklch(64% 0.01 80);
+  --color-accent: oklch(66% 0.21 38); --color-accent-ink: oklch(18% 0.005 270); --color-focus: oklch(42% 0.15 38);
+  --color-accent-deep: oklch(48% 0.17 38);
+  --texture-opacity: 0.05;
+  --font-display: "Oswald", ui-sans-serif, sans-serif; --font-body: "Archivo", ui-sans-serif, sans-serif;
+  --font-outlier: "Archivo Narrow", ui-sans-serif, sans-serif;
+  --radius-card: 0; --radius-pill: 0; --rule-hair: 1px; --rule-bar: 3px;
+  --shadow-card: 6px 6px 0 var(--color-ink);
+  --tracking-display: -0.005em; --display-weight: 700;
+  --night: oklch(27% 0.006 270); --night-deep: oklch(21% 0.008 270); --night-2: oklch(33% 0.008 270); --night-3: oklch(42% 0.008 270);
+  --night-ink: oklch(95% 0.006 80); --night-muted: oklch(80% 0.008 80); --night-accent: oklch(70% 0.21 40);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { scrollbar-color: var(--color-muted) var(--color-paper); }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+::selection { background: color-mix(in oklab, var(--color-accent) 35%, transparent); }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.16em; transition: color var(--dur-short) var(--ease-out); }
+a:hover { color: var(--color-accent-deep); }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: var(--display-weight); font-synthesis: none; letter-spacing: var(--tracking-display); line-height: 1.04; text-transform: uppercase; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h1 { max-width: 14ch; font-size: var(--text-display); }
+h2 { max-width: 22ch; font-size: var(--text-section); }
+h3 { font-size: var(--text-title); line-height: 1.1; }
+p { margin: 0; text-wrap: pretty; }
+.lead { font-size: var(--text-lead); line-height: 1.45; color: var(--color-ink-2); max-width: 40ch; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+
+.page { position: relative; isolation: isolate; background: var(--color-paper); min-height: 100dvh; }
+.page::after { content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 0; opacity: var(--texture-opacity); mix-blend-mode: multiply; background-size: 200px 200px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 -4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"); }
+.page > * { position: relative; z-index: 1; }
+
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 var(--space-lg); border-radius: 0; font: 700 var(--text-md)/1 var(--font-display); text-transform: uppercase; letter-spacing: 0.02em; white-space: nowrap; text-decoration: none; cursor: pointer; }
+.btn--primary { background: var(--color-accent); color: var(--color-accent-ink); border: 2px solid var(--color-ink); box-shadow: 0 3px 0 var(--color-accent-deep); transition: transform var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out), background-color var(--dur-short) var(--ease-out); }
+.btn--primary:hover { color: var(--color-accent-ink); background: color-mix(in oklab, var(--color-accent) 88%, var(--color-plate-ink)); }
+.btn--primary:active { transform: translateY(3px); box-shadow: 0 0 0 var(--color-accent-deep); }
+.btn--secondary { background: var(--color-paper-2); color: var(--color-ink); border: 2px solid var(--color-ink); box-shadow: inset 0 2px 3px color-mix(in oklab, var(--color-ink) 30%, transparent); transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn--secondary:hover { color: var(--color-ink); background: var(--color-paper-3); }
+.btn--secondary:active { transform: translateY(1px); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.btn:disabled { opacity: 0.55; cursor: not-allowed; transform: none; }
+
+.nav { background: var(--color-ink); color: var(--color-plate-ink); }
+.nav .container { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-md) var(--space-xl); min-height: 64px; }
+.wordmark { font: 700 var(--text-lg)/1 var(--font-display); text-transform: uppercase; text-decoration: none; color: var(--color-plate-ink); }
+.wordmark:hover { color: var(--night-accent); }
+.nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md) var(--space-xl); font-size: var(--text-sm); font-weight: 500; }
+.nav-links a:not(.btn) { color: var(--color-plate-ink); text-decoration: none; white-space: nowrap; }
+.nav-links a:not(.btn):hover { color: var(--night-accent); text-decoration: underline; }
+.nav-links .btn { min-height: 44px; }
+
+
+/* version I contact */
+:root { --night-error: oklch(76% 0.14 27); }
+.welcome { position: relative; min-height: 100dvh; background-color: var(--night); color: var(--night-ink); background-image: radial-gradient(color-mix(in oklab, var(--night-ink) 9%, transparent) 1px, transparent 1.2px); background-size: 22px 22px; }
+.welcome :focus-visible { outline-color: var(--night-accent); }
+.w-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md) var(--space-xl); min-height: 72px; padding-inline: var(--gutter); }
+.w-head .wordmark { color: var(--night-ink); }
+.w-links { margin-left: auto; display: flex; flex-wrap: wrap; gap: var(--space-md) var(--space-xl); font-size: var(--text-sm); font-weight: 500; }
+.w-links a { color: var(--night-ink); text-decoration: none; white-space: nowrap; }
+.w-links a:hover { color: var(--night-accent); text-decoration: underline; }
+.w-links a[aria-current="page"] { color: var(--night-accent); }
+
+.c-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--space-2xl) var(--gap-columns); align-items: start; padding: var(--space-2xl) var(--gutter) var(--space-3xl); max-width: var(--container); margin-inline: auto; }
+.c-intro h1 { max-width: 11ch; color: var(--night-ink); font-size: var(--text-display); line-height: 0.98; }
+.c-intro .lead { color: var(--night-muted); padding-top: var(--space-lg); max-width: 34ch; }
+
+/* the stage: the visitor's idea, moving through the first steps */
+.c-stage-wrap { position: relative; height: 300px; margin-top: var(--space-xl); border: 2px solid var(--night-3); background: var(--night-deep); }
+.c-stage { position: absolute; inset: 0; container-type: size; overflow: hidden; --u: min(1cqw, 1.6cqh); }
+.c-cap { display: flex; align-items: baseline; gap: var(--space-sm); padding-top: var(--space-sm); font: 500 var(--text-sm)/1.3 var(--font-outlier); color: var(--night-muted); }
+.c-cap b { font-weight: 500; color: var(--night-accent); font-variant-numeric: tabular-nums; }
+.js .c-sq { position: absolute; z-index: 3; left: calc(50% - 2.5 * var(--u)); top: calc(50% - 2.5 * var(--u)); width: calc(5 * var(--u)); aspect-ratio: 1; background: var(--night-muted); transform: scale(0.7); transition: transform 0.9s var(--ease-in-out), background-color 0.5s var(--ease-out), opacity 0.3s var(--ease-out); }
+.js .lv-1 .c-sq, .js .lv-2 .c-sq, .js .lv-3 .c-sq { background: var(--night-accent); transform: none; }
+.js .lv-3 .c-sq { transform: translate(calc(24 * var(--u)), calc(-7 * var(--u))); transition-delay: 1s, 0s, 0s; }
+.js .lv-4 .c-sq { opacity: 0; }
+.js .c-mk { position: absolute; width: calc(1.3 * var(--u)); aspect-ratio: 1; background: var(--night-ink); opacity: 0.22; transition: opacity 0.6s var(--ease-out); }
+.js .lv-2 .c-mk.out, .js .lv-3 .c-mk, .js .lv-4 .c-mk { opacity: 0.06; }
+.js .c-ping { position: absolute; left: calc(50% - 26 * var(--u)); top: calc(50% - 26 * var(--u)); width: calc(52 * var(--u)); aspect-ratio: 1; border: 2px solid var(--night-muted); border-radius: 50%; opacity: 0; transform: scale(0.05); }
+.js .lv-1 .c-ping { animation: c-ping 2s var(--ease-out) both; }
+.js .lv-1 .c-ping + .c-ping { animation-delay: 0.6s; }
+@keyframes c-ping { 0% { opacity: 0.9; transform: scale(0.05); } 100% { opacity: 0; transform: scale(1.4); } }
+.js .c-crop { position: absolute; width: calc(5 * var(--u)); aspect-ratio: 1; border: 0 solid var(--night-ink); opacity: 0; transition: transform 1s var(--ease-in-out), opacity 0.4s var(--ease-out); }
+.js .k-tl { left: calc(50% - 11 * var(--u)); top: calc(50% - 8 * var(--u)); border-left-width: 3px; border-top-width: 3px; transform: translate(calc(-20 * var(--u)), calc(-12 * var(--u))); }
+.js .k-tr { left: calc(50% + 6 * var(--u)); top: calc(50% - 8 * var(--u)); border-right-width: 3px; border-top-width: 3px; transform: translate(calc(20 * var(--u)), calc(-12 * var(--u))); }
+.js .k-bl { left: calc(50% - 11 * var(--u)); top: calc(50% + 3 * var(--u)); border-left-width: 3px; border-bottom-width: 3px; transform: translate(calc(-20 * var(--u)), calc(12 * var(--u))); }
+.js .k-br { left: calc(50% + 6 * var(--u)); top: calc(50% + 3 * var(--u)); border-right-width: 3px; border-bottom-width: 3px; transform: translate(calc(20 * var(--u)), calc(12 * var(--u))); }
+.js .lv-2 .c-crop { opacity: 1; transform: none; }
+.js .c-fan { position: absolute; left: 50%; top: calc(50% - 17 * var(--u)); width: calc(26 * var(--u)); height: calc(34 * var(--u)); overflow: visible; }
+.js .c-fan path { fill: none; stroke: var(--night-ink); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0; transition: stroke-dashoffset 0.8s var(--ease-out), opacity 0.5s var(--ease-out), stroke 0.4s var(--ease-out); }
+.js .lv-3 .c-fan path { stroke-dashoffset: 0; opacity: 1; transition-delay: var(--d), 0s, 0s; }
+.js .lv-3 .c-fan path.op { opacity: 0.14; transition-delay: var(--d), 0.9s, 0s; }
+.js .lv-3 .c-fan path.pk { stroke: var(--night-accent); transition-delay: var(--d), 0s, 0.9s; }
+.js .c-ground { position: absolute; left: 0; right: 0; top: calc(50% + 12 * var(--u)); height: 2px; background: var(--night-muted); opacity: 0; transition: opacity 0.5s var(--ease-out); }
+.js .lv-4 .c-ground { opacity: 0.5; }
+.js .c-rocket { position: absolute; left: calc(50% - 4 * var(--u)); top: calc(50% - 5.6 * var(--u)); width: calc(8 * var(--u)); opacity: 0; transition: opacity 0.4s var(--ease-out), transform 0.5s var(--ease-out); }
+.js .lv-4 .c-rocket { opacity: 1; transform: translateY(-640%); transition: opacity 0.4s var(--ease-out), transform 1.8s var(--ease-launch) 1s; }
+.js .c-rocket svg { display: block; width: 100%; overflow: visible; }
+.r-body { fill: var(--color-plate-ink); stroke: var(--color-ink); stroke-width: 3; }
+.r-fin { fill: var(--night-3); stroke: var(--color-ink); stroke-width: 3; stroke-linejoin: round; }
+.r-win { fill: var(--night-accent); stroke: var(--color-ink); stroke-width: 3; }
+.r-nozzle { fill: var(--night-3); stroke: var(--color-ink); stroke-width: 3; }
+.f-out { fill: var(--night-accent); }
+.f-in { fill: var(--night-ink); }
+.js .c-flame { opacity: 0; transition: opacity 0.3s var(--ease-out); }
+.js .lv-4 .c-flame { opacity: 1; transition-delay: 0.6s; }
+.js .c-word { position: absolute; left: 0; right: 0; top: calc(50% - 6 * var(--u)); text-align: center; font: 700 calc(12 * var(--u))/1 var(--font-display); text-transform: uppercase; color: var(--night-ink); opacity: 0; transform: translateY(calc(2 * var(--u))); transition: opacity 0.5s var(--ease-out), transform 0.6s var(--ease-out); }
+.js .lv-4 .c-word { opacity: 1; transform: none; transition-delay: 2.6s; }
+
+/* the form */
+.c-card { padding: var(--space-xl); background: var(--night-deep); color: var(--night-ink); border: 2px solid var(--night-3); box-shadow: 8px 8px 0 var(--night-accent); }
+.c-card h2 { color: var(--night-ink); font-size: var(--text-xl); max-width: none; padding-bottom: var(--space-lg); }
+.paths { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-sm); padding: 0; margin: 0 0 var(--space-xl); border: 0; }
+.paths legend { padding: 0 0 var(--space-sm); font: 500 var(--text-sm)/1.2 var(--font-body); color: var(--night-muted); }
+.path { display: flex; flex-direction: column; gap: var(--space-2xs); min-height: 72px; padding: var(--space-sm) var(--space-md); background: transparent; border: 2px solid var(--night-3); border-radius: 0; text-align: left; color: var(--night-ink); cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out); }
+.path b { white-space: nowrap; font: 700 var(--text-md)/1.1 var(--font-display); text-transform: uppercase; letter-spacing: 0.02em; }
+.path span { font-size: var(--text-sm); color: var(--night-muted); }
+.path:hover { background: var(--night-2); border-color: var(--night-muted); }
+.path:active { background: var(--night-3); }
+.path:focus-visible { outline: 2px solid var(--night-accent); outline-offset: 2px; }
+.path[aria-pressed="true"] { border-color: var(--night-accent); background: var(--night); }
+.path[aria-pressed="true"] b { color: var(--night-accent); }
+.fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-lg) var(--space-md); }
+.field { display: flex; flex-direction: column; gap: var(--space-xs); }
+.field.wide { grid-column: 1 / -1; }
+.field label { font: 500 var(--text-sm)/1.2 var(--font-body); color: var(--night-ink); }
+.field label small { font-size: var(--text-sm); color: var(--night-muted); }
+.inp { min-height: 48px; padding: var(--space-sm); background: var(--night); border: 2px solid var(--night-3); border-radius: 0; color: var(--night-ink); font: 400 var(--text-md)/1.4 var(--font-body); caret-color: var(--night-accent); transition: border-color var(--dur-short) var(--ease-out); }
+.inp::placeholder { color: var(--night-muted); }
+.inp:hover { border-color: var(--night-muted); }
+.inp:focus-visible { outline: 2px solid var(--night-accent); outline-offset: 0; border-color: var(--night-accent); }
+.inp[aria-invalid="true"] { border-color: var(--color-error); }
+textarea.inp { min-height: 140px; resize: vertical; }
+select.inp { appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--night-ink) 50%), linear-gradient(135deg, var(--night-ink) 50%, transparent 50%); background-position: calc(100% - 20px) 50%, calc(100% - 14px) 50%; background-size: 6px 6px; background-repeat: no-repeat; padding-right: var(--space-2xl); }
+.err { font-size: var(--text-sm); color: var(--night-error); }
+.c-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-md); padding-top: var(--space-xl); }
+.c-foot p { font-size: var(--text-sm); color: var(--night-muted); max-width: 34ch; }
+.c-foot a { color: var(--night-ink); }
+.c-foot a:hover { color: var(--night-accent); }
+.c-done h2 { font-size: var(--text-section); padding-bottom: var(--space-md); }
+.c-done p { color: var(--night-muted); max-width: 40ch; }
+.c-done .acts { display: flex; flex-wrap: wrap; gap: var(--space-sm); padding-top: var(--space-xl); }
+.btn--ghost { background: transparent; color: var(--night-ink); border: 2px solid var(--night-3); transition: background-color var(--dur-short) var(--ease-out); }
+.btn--ghost:hover { background: var(--night-2); color: var(--night-ink); }
+.btn--ghost:active { background: var(--night-3); }
+.fill { padding: 0 0.25em; border: 1px dashed var(--night-3); color: var(--night-muted); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.w-colophon { padding: var(--space-xl) var(--gutter); background: var(--night-deep); color: var(--night-muted); border-top: var(--rule-hair) solid var(--night-3); font-size: var(--text-sm); }
+.w-colophon a { color: var(--night-ink); }
+.w-colophon a:hover { color: var(--night-accent); }
+
+.ask { margin-top: var(--space-sm); align-self: flex-start; display: inline-flex; align-items: center; gap: var(--space-sm); min-height: 44px; padding: var(--space-xs) var(--space-sm) var(--space-xs) var(--space-xs); background: transparent; border: 1px solid var(--night-3); color: var(--night-ink); font: 500 var(--text-sm)/1.2 var(--font-body); white-space: nowrap; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out); }
+.ask img { width: 28px; height: 28px; object-fit: cover; border-radius: 44% 56% 52% 48% / 50% 44% 56% 50%; box-shadow: 0 0 0 2px var(--night-accent); }
+.ask:hover { background: var(--night-2); border-color: var(--night-accent); }
+.ask:active { background: var(--night-3); }
+.ask:focus-visible { outline: 2px solid var(--night-accent); outline-offset: 2px; }
+/* the companion: the portrait, softened into a blob, docked */
+.scrim { position: fixed; inset: 0; z-index: 19; padding: 0; background: transparent; border: 0; cursor: default; }
+.js .dock { position: fixed; left: var(--space-lg); right: var(--space-lg); bottom: var(--space-lg); pointer-events: none; z-index: 20; display: flex; flex-direction: column; align-items: flex-end; gap: var(--space-sm); opacity: 0; visibility: hidden; transform: translateY(16px) scale(0.6); transform-origin: 100% 100%; transition: opacity 0.5s var(--ease-out), transform 0.6s var(--ease-out), visibility 0s linear 0.6s; }
+.js .dock.on.late { transition-delay: 4.4s, 4.4s, 0s; }
+.js .dock.on { opacity: 1; visibility: visible; transform: none; transition: opacity 0.5s var(--ease-out) 0.4s, transform 0.7s var(--ease-out) 0.4s, visibility 0s; }
+.dock > * { pointer-events: auto; }
+.blob-row { display: flex; align-items: center; gap: var(--space-sm); }
+.blob-tip { font: 500 var(--text-sm)/1.2 var(--font-outlier); color: var(--night-ink); white-space: nowrap; opacity: 0; }
+.js .dock.on .blob-tip { animation: w-hint 5s var(--ease-out) 0.9s both; }
+.js .dock.on.late .blob-tip { animation-delay: 5.3s; }
+@keyframes w-hint { 0% { opacity: 0; transform: translateX(8px); } 12%, 78% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+.blob { position: relative; width: 72px; height: 72px; padding: 0; border: 3px solid var(--night-accent); background: var(--night-2); overflow: hidden; cursor: pointer; border-radius: 44% 56% 52% 48% / 50% 44% 56% 50%; animation: w-morph 9s var(--ease-in-out) infinite; transition: transform var(--dur-short) var(--ease-out); }
+.blob:hover { transform: scale(1.06); }
+.blob:active { transform: scale(0.97); }
+.blob:focus-visible { outline: 2px solid var(--night-accent); outline-offset: 4px; }
+.blob img { display: block; width: 100%; height: 100%; object-fit: cover; }
+@keyframes w-morph { 0%, 100% { border-radius: 44% 56% 52% 48% / 50% 44% 56% 50%; } 33% { border-radius: 58% 42% 46% 54% / 42% 56% 44% 58%; } 66% { border-radius: 48% 52% 60% 40% / 56% 48% 52% 44%; } }
+.chat { display: flex; flex-direction: column; width: 24rem; max-width: 100%; max-height: min(560px, 70vh); background: var(--night-deep); border: 2px solid var(--night-3); box-shadow: 6px 6px 0 var(--night-accent); color: var(--night-ink); }
+.chat-head { display: flex; align-items: center; gap: var(--space-sm); padding: var(--space-sm) var(--space-sm) var(--space-sm) var(--space-md); border-bottom: var(--rule-hair) solid var(--night-3); }
+.chat-head img { width: 36px; height: 36px; object-fit: cover; }
+.chat-head div { flex: 1; min-width: 0; }
+.chat-title { font: 700 var(--text-md)/1.1 var(--font-display); text-transform: uppercase; letter-spacing: 0.02em; }
+.chat-title .ai { color: var(--night-accent); }
+.chat-sub { font-size: var(--text-xs); color: var(--night-muted); }
+.chat-x { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; background: transparent; border: 0; color: var(--night-ink); cursor: pointer; transition: background-color var(--dur-short) var(--ease-out); }
+.chat-x:hover { background: var(--night-2); }
+.chat-x:active { background: var(--night-3); }
+.chat-x:focus-visible { outline: 2px solid var(--night-accent); outline-offset: -3px; }
+.chat-x svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.5; }
+.chat-log { list-style: none; margin: 0; padding: var(--space-md); display: flex; flex-direction: column-reverse; gap: var(--space-sm); overflow-y: auto; flex: 1; min-height: 120px; }
+.msg { max-width: 88%; padding: var(--space-sm) var(--space-md); font-size: var(--text-sm); line-height: 1.5; }
+.msg-bot { align-self: flex-start; background: var(--night-2); }
+.msg-me { align-self: flex-end; background: var(--night-accent); color: var(--color-ink); }
+.msg a:not(.btn) { color: var(--night-ink); }
+.msg a:not(.btn):hover { color: var(--night-accent); }
+.msg .btn { margin-top: var(--space-sm); min-height: 44px; }
+.chips { display: flex; flex-wrap: wrap; gap: var(--space-xs); padding: 0 var(--space-md) var(--space-sm); }
+.chip { min-height: 44px; padding: 0 var(--space-sm); background: transparent; border: 1px solid var(--night-3); color: var(--night-ink); font: 500 var(--text-sm)/1.2 var(--font-body); cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out); }
+.chip:hover { background: var(--night-2); border-color: var(--night-muted); }
+.chip:active { background: var(--night-3); }
+.chip:focus-visible { outline: 2px solid var(--night-accent); outline-offset: 2px; }
+.chat-form { display: flex; gap: var(--space-xs); padding: var(--space-sm) var(--space-md) var(--space-md); border-top: var(--rule-hair) solid var(--night-3); }
+.chat-input { flex: 1; min-width: 0; min-height: 44px; padding: 0 var(--space-sm); background: var(--night); border: 2px solid var(--night-3); border-radius: 0; color: var(--night-ink); font: 400 var(--text-md)/1.2 var(--font-body); }
+.chat-input::placeholder { color: var(--night-muted); }
+.chat-input { caret-color: var(--night-accent); }
+.chat-input:focus-visible { outline: 2px solid var(--night-accent); outline-offset: 0; }
+.chat-send { min-height: 44px; }
+
+@media (max-width: 40rem) {
+  .w-links { margin-left: 0; }
+  .w-colophon { padding-bottom: 104px; }
+  .js .dock { left: 12px; right: 12px; bottom: 12px; }
+  .chat { width: 100%; max-height: 72vh; }
+  .blob { width: 56px; height: 56px; }
+}
+
+
+.linkbtn { display: inline; min-height: 0; padding: 0; background: none; border: 0; color: var(--night-ink); font: inherit; text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
+.linkbtn:hover { color: var(--night-accent); }
+.linkbtn:focus-visible { outline: 2px solid var(--night-accent); outline-offset: 2px; }
+@media (max-width: 60rem) {
+  :root { --gutter: 24px; }
+  .c-grid { grid-template-columns: minmax(0, 1fr); }
+  .c-stage-wrap { height: 180px; margin-top: var(--space-lg); }
+}
+@media (max-width: 40rem) {
+  :root { --gutter: 16px; --gap-columns: 16px; }
+  .paths, .fields { grid-template-columns: minmax(0, 1fr); }
+  .c-card { padding: var(--space-lg); }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; transition-delay: 0s !important; } }
+</style>
+</helmet>
+<div class="{{rootClass}}">
+  <header class="w-head">
+    <a class="wordmark" href="I-Welcome.dc.html" aria-label="Ian Wilson, home">Ian Wilson</a>
+    <nav aria-label="Primary" class="w-links">
+      <a href="I-Work.dc.html">The work</a>
+      <a href="I-Resume.dc.html">Resume</a>
+      <a href="I-Contact.dc.html" aria-current="page">Say hello</a>
+    </nav>
+  </header>
+
+  <main class="c-grid" id="main">
+    <div class="c-intro">
+      <h1>Every idea starts at 01.</h1>
+      <p class="lead">Tell me what you’re working on, or who you’re looking for. Your note moves through the first steps as you write it.</p>
+      <div class="c-stage-wrap">
+        <div class="{{stageClass}}" role="img" aria-label="{{stageLabel}}">
+          <div aria-hidden="true"><span class="c-mk out" style="left: calc(50% + -30.65 * var(--u)); top: calc(50% + -12.65 * var(--u))"></span><span class="c-mk out" style="left: calc(50% + -22.65 * var(--u)); top: calc(50% + 7.35 * var(--u))"></span><span class="c-mk out" style="left: calc(50% + -38.65 * var(--u)); top: calc(50% + 3.35 * var(--u))"></span><span class="c-mk out" style="left: calc(50% + -12.65 * var(--u)); top: calc(50% + -20.65 * var(--u))"></span><span class="c-mk out" style="left: calc(50% + 5.35 * var(--u)); top: calc(50% + 17.35 * var(--u))"></span><span class="c-mk out" style="left: calc(50% + 23.35 * var(--u)); top: calc(50% + 9.35 * var(--u))"></span><span class="c-mk out" style="left: calc(50% + 31.35 * var(--u)); top: calc(50% + -16.65 * var(--u))"></span><span class="c-mk out" style="left: calc(50% + 39.35 * var(--u)); top: calc(50% + 5.35 * var(--u))"></span><span class="c-mk out" style="left: calc(50% + -6.65 * var(--u)); top: calc(50% + 13.35 * var(--u))"></span><span class="c-mk out" style="left: calc(50% + 17.35 * var(--u)); top: calc(50% + -22.65 * var(--u))"></span><span class="c-mk out" style="left: calc(50% + -28.65 * var(--u)); top: calc(50% + -22.65 * var(--u))"></span><span class="c-mk out" style="left: calc(50% + 35.35 * var(--u)); top: calc(50% + 19.35 * var(--u))"></span><span class="c-mk out" style="left: calc(50% + -40.65 * var(--u)); top: calc(50% + 15.35 * var(--u))"></span><span class="c-mk out" style="left: calc(50% + 3.35 * var(--u)); top: calc(50% + -8.65 * var(--u))"></span><span class="c-mk" style="left: calc(50% + 8.35 * var(--u)); top: calc(50% + 3.35 * var(--u))"></span><span class="c-mk" style="left: calc(50% + -8.65 * var(--u)); top: calc(50% + -5.65 * var(--u))"></span></div>
+          <span class="c-ping" aria-hidden="true"></span><span class="c-ping" aria-hidden="true"></span>
+          <span class="c-crop k-tl" aria-hidden="true"></span><span class="c-crop k-tr" aria-hidden="true"></span><span class="c-crop k-bl" aria-hidden="true"></span><span class="c-crop k-br" aria-hidden="true"></span>
+          <svg class="c-fan" viewBox="0 0 240 340" aria-hidden="true"><path pathLength="1" class="op" style="--d: 0.10s" d="M0 170 C 100 170, 130 20, 240 20"/><path pathLength="1" class="op" style="--d: 0.16s" d="M0 170 C 100 170, 130 70, 240 70"/><path pathLength="1" class="pk" style="--d: 0.22s" d="M0 170 C 100 170, 130 100, 240 100"/><path pathLength="1" class="op" style="--d: 0.28s" d="M0 170 C 100 170, 130 170, 240 170"/><path pathLength="1" class="op" style="--d: 0.34s" d="M0 170 C 100 170, 130 230, 240 230"/><path pathLength="1" class="op" style="--d: 0.40s" d="M0 170 C 100 170, 130 280, 240 280"/><path pathLength="1" class="op" style="--d: 0.46s" d="M0 170 C 100 170, 130 320, 240 320"/></svg>
+          <span class="c-ground" aria-hidden="true"></span>
+          <div class="c-rocket" aria-hidden="true">
+            <svg viewBox="0 0 100 220" aria-hidden="true">
+              <g class="c-flame"><path class="f-out" d="M38 170 C 38 200, 50 220, 50 220 C 50 220, 62 200, 62 170 Z"/><path class="f-in" d="M44 170 C 44 192, 50 206, 50 206 C 50 206, 56 192, 56 170 Z"/></g>
+              <path class="r-body" d="M50 4 C 74 30, 80 80, 74 150 L 26 150 C 20 80, 26 30, 50 4 Z"/>
+              <path class="r-fin" d="M50 4 C 60 15, 66 28, 69 40 L 31 40 C 34 28, 40 15, 50 4 Z"/>
+              <rect class="r-win" x="37" y="63" width="26" height="26"/>
+              <path class="r-fin" d="M26 112 L 8 152 L 28 150 Z"/>
+              <path class="r-fin" d="M74 112 L 92 152 L 72 150 Z"/>
+              <rect class="r-nozzle" x="36" y="150" width="28" height="20"/>
+            </svg>
+          </div>
+          <span class="c-sq" aria-hidden="true"></span>
+          <p class="c-word" aria-hidden="true">Sent.</p>
+        </div>
+      </div>
+      <p class="c-cap" aria-live="polite"><b>{{capNum}}</b>{{capText}}</p>
+    </div>
+
+    <div class="c-card">
+      <sc-if value="{{notSent}}" hint-placeholder-val="{{ true }}">
+        <!-- handoff: post to the Next.js contact route set in data-endpoint before showing the thanks state -->
+        <form onSubmit="{{send}}" novalidate data-endpoint="">
+          <h2>What brings you here?</h2>
+          <fieldset class="paths">
+            <legend>Pick one to start</legend>
+            <button type="button" class="path" aria-pressed="{{pIdea}}" onClick="{{pickIdea}}"><b>An idea</b><span>Something you want to build</span></button>
+            <button type="button" class="path" aria-pressed="{{pHire}}" onClick="{{pickHire}}"><b>A role</b><span>A team you’re hiring for</span></button>
+            <button type="button" class="path" aria-pressed="{{pOther}}" onClick="{{pickOther}}"><b>Something else</b><span>A question, or just hello</span></button>
+          </fieldset>
+          <sc-if value="{{hasPath}}" hint-placeholder-val="{{ true }}">
+            <div class="fields">
+              <div class="field">
+                <label for="c-name">Your name</label>
+                <input id="c-name" class="inp" type="text" autocomplete="name" value="{{name}}" onInput="{{onName}}" aria-invalid="{{eNameOn}}">
+                <sc-if value="{{eName}}" hint-placeholder-val="{{ false }}"><p class="err">{{eName}}</p></sc-if>
+              </div>
+              <div class="field">
+                <label for="c-email">Your email</label>
+                <input id="c-email" class="inp" type="email" autocomplete="email" value="{{email}}" onInput="{{onEmail}}" aria-invalid="{{eEmailOn}}">
+                <sc-if value="{{eEmail}}" hint-placeholder-val="{{ false }}"><p class="err">{{eEmail}}</p></sc-if>
+              </div>
+              <sc-if value="{{isIdea}}" hint-placeholder-val="{{ true }}">
+                <div class="field wide">
+                  <label for="c-idea">What’s the idea?</label>
+                  <textarea id="c-idea" class="inp" placeholder="Who it’s for, and what it would change for them" onInput="{{onBody}}" aria-invalid="{{eBodyOn}}">{{body}}</textarea>
+                  <sc-if value="{{eBody}}" hint-placeholder-val="{{ false }}"><p class="err">{{eBody}}</p></sc-if>
+                </div>
+                <div class="field wide">
+                  <label for="c-step">Where is it now? <small>Optional</small></label>
+                  <select id="c-step" class="inp" onChange="{{onStep}}" value="{{step}}">
+                    <option value="">Not sure yet</option>
+                    <option value="01">01 Discover: still understanding the need</option>
+                    <option value="02">02 Define: I know the problem</option>
+                    <option value="03">03 Ideate: I have a few directions</option>
+                    <option value="04">04 Validate: I have a prototype</option>
+                    <option value="05">05 Design and architect: it’s being shaped</option>
+                    <option value="06">06 Build: it’s being built</option>
+                    <option value="07">07 Ship: it’s live</option>
+                    <option value="08">08 Measure and iterate: it’s live and growing</option>
+                  </select>
+                </div>
+              </sc-if>
+              <sc-if value="{{isHire}}" hint-placeholder-val="{{ false }}">
+                <div class="field">
+                  <label for="c-co">Company</label>
+                  <input id="c-co" class="inp" type="text" autocomplete="organization" value="{{company}}" onInput="{{onCompany}}">
+                </div>
+                <div class="field">
+                  <label for="c-role">Role <small>A link is fine</small></label>
+                  <input id="c-role" class="inp" type="text" value="{{role}}" onInput="{{onRole}}">
+                </div>
+                <div class="field wide">
+                  <label for="c-team">Tell me about the team and the work</label>
+                  <textarea id="c-team" class="inp" onInput="{{onBody}}" aria-invalid="{{eBodyOn}}">{{body}}</textarea>
+                  <sc-if value="{{eBody}}" hint-placeholder-val="{{ false }}"><p class="err">{{eBody}}</p></sc-if>
+                </div>
+              </sc-if>
+              <sc-if value="{{isOther}}" hint-placeholder-val="{{ false }}">
+                <div class="field wide">
+                  <label for="c-msg">Your message</label>
+                  <textarea id="c-msg" class="inp" onInput="{{onBody}}" aria-invalid="{{eBodyOn}}">{{body}}</textarea>
+                  <sc-if value="{{eBody}}" hint-placeholder-val="{{ false }}"><p class="err">{{eBody}}</p></sc-if>
+                </div>
+              </sc-if>
+            </div>
+            <div class="c-foot">
+              <p>Not ready to write? <button type="button" class="linkbtn" onClick="{{toggleChat}}">Ask Artificial Ian</button> about my work first.</p>
+              <button type="submit" class="btn btn--primary">Send it</button>
+            </div>
+          </sc-if>
+        </form>
+      </sc-if>
+      <sc-if value="{{sent}}" hint-placeholder-val="{{ false }}">
+        <div class="c-done" role="status">
+          <h2>Thanks, {{firstName}}.</h2>
+          <p>Your note is on its way. I usually reply within a day.</p>
+          <div class="acts">
+            <a class="btn btn--primary" href="I-Welcome.dc.html">Back to the start</a>
+            <button type="button" class="btn btn--ghost" onClick="{{reset}}">Send another</button>
+          </div>
+        </div>
+      </sc-if>
+    </div>
+  </main>
+
+  <footer class="w-colophon">
+    <p>© 2026 Ian Wilson, Kansas City. <a href="#">LinkedIn</a> and <a href="#">GitHub</a>.</p>
+  </footer>
+  <sc-if value="{{chatOpen}}" hint-placeholder-val="{{ false }}">
+    <button type="button" class="scrim" tabindex="-1" aria-label="Close the chat" onClick="{{closeChat}}"></button>
+  </sc-if>
+  <div class="{{dockClass}}">
+    <sc-if value="{{chatOpen}}" hint-placeholder-val="{{ false }}">
+      <section class="chat" onKeyDown="{{chatKey}}" aria-label="Artificial Ian, an AI that answers questions about Ian’s work">
+        <header class="chat-head">
+          <img src="/_blob/1f146466e6996a3f61bc272ee5448f59" alt="">
+          <div><p class="chat-title"><span class="ai">A</span>rtificial <span class="ai">I</span>an</p><p class="chat-sub">An AI that knows Ian’s work. It isn’t Ian. Sample answers for now.</p></div>
+          <button type="button" class="chat-x" onClick="{{toggleChat}}" aria-label="Close the chat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5 L19 19 M19 5 L5 19"/></svg></button>
+        </header>
+        <ol class="chat-log" aria-live="polite">
+          <sc-for list="{{msgs}}" as="m" hint-placeholder-count="2">
+            <li class="{{m.cls}}">
+              <p>{{m.text}}</p>
+              <sc-if value="{{m.link}}" hint-placeholder-val="{{ false }}"><p><a href="I-Resume.dc.html">See where Ian learned each step</a></p></sc-if>
+              <sc-if value="{{m.cta}}" hint-placeholder-val="{{ false }}"><a class="btn btn--primary" href="I-Contact.dc.html">Say hello</a></sc-if>
+            </li>
+          </sc-for>
+        </ol>
+        <div class="chips">
+          <sc-for list="{{chips}}" as="c" hint-placeholder-count="3">
+            <button type="button" class="chip" onClick="{{c.ask}}">{{c.q}}</button>
+          </sc-for>
+        </div>
+        <form class="chat-form" onSubmit="{{send}}">
+          <input class="chat-input" type="text" value="{{draft}}" onInput="{{onDraft}}" placeholder="Ask about Ian’s work" aria-label="Ask a question about Ian's work" autocomplete="off">
+          <button type="submit" class="btn btn--primary chat-send">Ask</button>
+        </form>
+      </section>
+    </sc-if>
+    <div class="blob-row">
+      <span class="blob-tip" aria-hidden="true">Ask Artificial Ian</span>
+      <button type="button" class="blob" onClick="{{toggleChat}}" aria-expanded="{{chatOpenStr}}" aria-label="Ask Artificial Ian, an AI, about Ian’s work"><img src="/_blob/1f146466e6996a3f61bc272ee5448f59" alt=""></button>
+    </div>
+  </div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1100}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { path: '', name: '', email: '', body: '', step: '', company: '', role: '', tried: false, sent: false, chatOpen: false, draft: '', msgs: [{ from: 'bot', text: 'Hi, I\u2019m Artificial Ian, an AI that knows Ian\u2019s work. Ask how he works, what he\u2019s building, or about any project.' }] };
+    this.CHIPS = ['What does Ian do?', 'Is he open to new work?', 'How does he work?'];
+  }
+  answer(q) {
+    const t = q.toLowerCase();
+    const P = [['cobrowsing', 'Cobrowsing experience', 'Thrivent'], ['money canvas', 'Money Canvas growth', 'Thrivent'], ['piping', 'Piping', 'dscout'], ['pursuit of excellence', 'Pursuit of Excellence', 'Fjord'], ['nucleon', 'Nucleon', 'Fjord']];
+    const p = P.find((x) => t.indexOf(x[0]) >= 0);
+    if (p) {
+      return { text: p[1] + ' was Ian\u2019s work at ' + p[2] + '. I only have the outline so far; the full story is on its way. Ian is happy to walk you through it himself.', cta: true };
+    }
+    if (/creative technologist/.test(t)) {
+      return { text: 'From 2021 to 2022 Ian was a senior creative technologist at Thrivent, where he led the definition and prototyping of a new post-login tech stack, environment and experience.' };
+    }
+    if (/thrivent|skunkworks/.test(t)) {
+      return { text: 'At Thrivent, Ian is a staff engineer doing skunkworks innovation. The specifics are his to share, so this one is best asked directly.', cta: true };
+    }
+    if (/encontext|arcs/.test(t)) {
+      return { text: 'EnContext is Ian\u2019s company, building the future of cross-disciplinary collaboration. Arcs is the project he\u2019s actively building there.' };
+    }
+    if (/dscout/.test(t)) {
+      return { text: 'From 2022 to 2023 Ian was lead software developer at dscout. He led the core product development team through major feature launches and started a new AI-enabled analysis product.' };
+    }
+    if (/fjord|accenture|makeshop/.test(t)) {
+      return { text: 'From 2015 to 2021 Ian was a senior UX designer at Fjord, part of Accenture. He co-led design, innovation and strategy work for clients in healthcare, hospitality, consumer products, energy, insurance and finance, and led physical prototyping at Fjord Makeshop.' };
+    }
+    if (/epic/.test(t)) {
+      return { text: 'In 2014 Ian was a UX design intern at Epic, where he managed a team of interns and full-time staff on an information visualization system.' };
+    }
+    if (/artificial ian|this site|built you|how were you|how was/.test(t)) {
+      return { text: 'I run on Next.js with Strands agents on Vercel, calling a light model on AWS Bedrock that looks things up in notes on each of Ian\u2019s projects. When I don\u2019t know something, I send you to Ian.' };
+    }
+    if (/who is|what does|what do|background|skills|designer|engineer|ux|service design|product/.test(t)) {
+      return { text: 'Ian is a UX and service designer, a product expert and an engineer. He works the whole loop, from understanding the need to measuring the launch, not one slice of it.' };
+    }
+    if (/hire|hiring|open to|available|role|job|side project|freelance|contract|work with|work together|working together|new work/.test(t)) {
+      return { text: 'Ian takes on a few side projects a year, and he\u2019s always glad to talk about roles where design and engineering meet. The quickest way in is to say hello.', cta: true };
+    }
+    if (/now|current|building|working on/.test(t)) {
+      return { text: 'Right now Ian is doing skunkworks innovation at Thrivent, and building the future of cross-disciplinary collaboration at EnContext.' };
+    }
+    if (/how|process|step|approach|method/.test(t)) {
+      return { text: 'Ian works in eight steps: discover, define, ideate, validate, design and architect, build, ship, then measure and iterate, and what he learns goes back into discovery.', link: true };
+    }
+    return { text: 'I don\u2019t know that one, and I\u2019d rather not guess. The real Ian can answer it himself.', cta: true };
+  }
+  ask(q) {
+    const text = (q || '').trim();
+    if (!text) return;
+    const msgs = this.state.msgs.concat([{ from: 'me', text: text }, Object.assign({ from: 'bot' }, this.answer(text))]);
+    this.setState({ chatOpen: true, draft: '', msgs: msgs });
+    try { window.sessionStorage.setItem('artificial-ian', JSON.stringify(msgs.slice(-40))); } catch (e) {}
+  }
+  loadChat() {
+    try {
+      const m = JSON.parse(window.sessionStorage.getItem('artificial-ian') || 'null');
+      if (Array.isArray(m) && m.length) this.setState({ msgs: m });
+    } catch (e) {}
+  }
+  componentDidMount() { this.loadChat(); }
+  errors() {
+    const st = this.state, e = {};
+    if (!st.name.trim()) e.name = 'Add your name, so I know who I’m writing back to.';
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(st.email.trim())) e.email = 'Add an email I can reply to.';
+    if (st.body.trim().length < 10) e.body = st.path === 'idea' ? 'A sentence or two about the idea is plenty.' : (st.path === 'hire' ? 'A sentence or two about the team is plenty.' : 'Add a short message.');
+    return e;
+  }
+  renderVals() {
+    const st = this.state;
+    const set = (k) => (ev) => this.setState({ [k]: ev && ev.target ? ev.target.value : '' });
+    const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(st.email.trim());
+    const lv = st.sent ? 4 : (st.path && st.name.trim() && emailOk && st.body.trim().length >= 10) ? 3 : (st.path && st.name.trim() && emailOk) ? 2 : st.path ? 1 : 0;
+    const caps = [['01', 'Pick a path to begin.'], ['01', 'Discover. A good start.'], ['02', 'Define. Now I know who you are.'], ['03', 'Ideate. Plenty to start with.'], ['07', 'Ship. It’s on its way.']];
+    const e = st.tried ? this.errors() : {};
+    const pick = (p) => () => this.setState({ path: p });
+    return {
+      rootClass: 'welcome js',
+      dockClass: 'dock on',
+      chatOpen: st.chatOpen,
+      chatOpenStr: st.chatOpen ? 'true' : 'false',
+      toggleChat: () => this.setState({ chatOpen: !st.chatOpen }),
+      closeChat: () => this.setState({ chatOpen: false }),
+      chatKey: (e) => { if (e && e.key === 'Escape') this.setState({ chatOpen: false }); },
+      msgs: st.msgs.slice().reverse().map((m) => ({ text: m.text, cls: 'msg ' + (m.from === 'me' ? 'msg-me' : 'msg-bot'), cta: !!m.cta, link: !!m.link })),
+      chips: this.CHIPS.map((q) => ({ q: q, ask: () => this.ask(q) })),
+      draft: st.draft,
+      onDraft: (e) => this.setState({ draft: e && e.target ? e.target.value : '' }),
+      send: (e) => { if (e && e.preventDefault) e.preventDefault(); this.ask(st.draft); },
+
+      stageClass: 'c-stage lv-' + lv,
+      stageLabel: 'Your note, shown as an orange square moving through the first steps of Ian’s process. Now at ' + caps[lv][0] + ', ' + caps[lv][1],
+      capNum: caps[lv][0], capText: caps[lv][1],
+      notSent: !st.sent, sent: st.sent,
+      hasPath: !!st.path,
+      pIdea: st.path === 'idea' ? 'true' : 'false', pHire: st.path === 'hire' ? 'true' : 'false', pOther: st.path === 'other' ? 'true' : 'false',
+      pickIdea: pick('idea'), pickHire: pick('hire'), pickOther: pick('other'),
+      isIdea: st.path === 'idea', isHire: st.path === 'hire', isOther: st.path === 'other',
+      name: st.name, email: st.email, body: st.body, step: st.step, company: st.company, role: st.role,
+      onName: set('name'), onEmail: set('email'), onBody: set('body'), onStep: set('step'), onCompany: set('company'), onRole: set('role'),
+      eName: e.name || '', eEmail: e.email || '', eBody: e.body || '',
+      eNameOn: e.name ? 'true' : 'false', eEmailOn: e.email ? 'true' : 'false', eBodyOn: e.body ? 'true' : 'false',
+      firstName: st.name.trim().split(/\s+/)[0] || 'there',
+      send: (ev) => {
+        if (ev && ev.preventDefault) ev.preventDefault();
+        const errs = this.errors();
+        if (Object.keys(errs).length) { this.setState({ tried: true }); return; }
+        this.setState({ sent: true, tried: false });
+      },
+      reset: () => this.setState({ path: '', name: '', email: '', body: '', step: '', company: '', role: '', tried: false, sent: false })
+    };
+  }
+}
+</script>
+</body>
+</html>

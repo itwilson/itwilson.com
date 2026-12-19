@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ian Wilson, from full stack to full process</title>
+<meta name="description" content="Ian Wilson designs experiences and services, shapes products and builds them, from the first question to a measured launch.">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&amp;family=Archivo:ital,wght@0,400;0,500;1,400&amp;family=Archivo+Narrow:wght@500&amp;display=swap" rel="stylesheet">
+<style>
+/* Hallmark · shape: Narrative Workflow (draw 953c30 dealt Conversational FAQ; swapped, the page argues a real eight-stage process) · genre: editorial · theme: Formwork (deal 1/3, seed personal-staff-engineer-product-fee4·f098c7b8·2026-12-09·r0) · redesign: full · job: hire
+ * version I: one welcome moment, full screen; the idea, an orange square, travels through all eight steps and rests at the end · hero: Full-bleed Stage (H's Ledge opened to the whole screen) · nav: slab · footer: colophon block · imagery: the product built, an animated sample in the hero · signature: the eight-step launch film · formwork: cast paper, night pour film
+ * axes: mid/display-condensed/warm · posture: restrained · contrast: pass · fold: pass · draw: 953c30 · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R3 V4 · weakest: R, a moving film on a theme whose concrete keeps still; the motion lives only inside the hero figure, pauses on hover, focus and off-screen, and everything outside it stays put */
+/* Hallmark · waive 80 · two drawn objects, the rocket and a block-built hammer and anvil, inside the welcome stage only · Ian asked for the build step to read as hammering the idea into shape */
+/* Hallmark · theme motion overridden by request: Ian asked for motion design; Formwork keeps still everywhere outside the film */
+:root {
+  color-scheme: light;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-section: clamp(2.25rem, 2.5vw + 1.25rem, 3.75rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1); --ease-launch: cubic-bezier(0.55, 0, 0.85, 0.25);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-sticky-nav: 300;
+  --color-paper: oklch(74% 0.008 80); --color-paper-2: oklch(69% 0.009 80); --color-paper-3: oklch(64% 0.01 80);
+  --color-plate: oklch(82% 0.007 80); --color-plate-ink: oklch(95% 0.006 80);
+  --color-ink: oklch(18% 0.005 270); --color-ink-2: oklch(28% 0.006 80); --color-muted: oklch(31.5% 0.008 80);
+  --color-rule: oklch(64% 0.01 80);
+  --color-accent: oklch(66% 0.21 38); --color-accent-ink: oklch(18% 0.005 270); --color-focus: oklch(42% 0.15 38);
+  --color-accent-deep: oklch(48% 0.17 38);
+  --texture-opacity: 0.05;
+  --font-display: "Oswald", ui-sans-serif, sans-serif; --font-body: "Archivo", ui-sans-serif, sans-serif;
+  --font-outlier: "Archivo Narrow", ui-sans-serif, sans-serif;
+  --radius-card: 0; --radius-pill: 0; --rule-hair: 1px; --rule-bar: 3px;
+  --shadow-card: 6px 6px 0 var(--color-ink);
+  --tracking-display: -0.005em; --display-weight: 700;
+  --night: oklch(27% 0.006 270); --night-deep: oklch(21% 0.008 270); --night-2: oklch(33% 0.008 270); --night-3: oklch(42% 0.008 270);
+  --night-ink: oklch(95% 0.006 80); --night-muted: oklch(80% 0.008 80); --night-accent: oklch(70% 0.21 40);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { scrollbar-color: var(--color-muted) var(--color-paper); }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+::selection { background: color-mix(in oklab, var(--color-accent) 35%, transparent); }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.16em; transition: color var(--dur-short) var(--ease-out); }
+a:hover { color: var(--color-accent-deep); }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: var(--display-weight); font-synthesis: none; letter-spacing: var(--tracking-display); line-height: 1.04; text-transform: uppercase; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h1 { max-width: 14ch; font-size: var(--text-display); }
+h2 { max-width: 22ch; font-size: var(--text-section); }
+h3 { font-size: var(--text-title); line-height: 1.1; }
+p { margin: 0; text-wrap: pretty; }
+.lead { font-size: var(--text-lead); line-height: 1.45; color: var(--color-ink-2); max-width: 40ch; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+
+.page { position: relative; isolation: isolate; background: var(--color-paper); min-height: 100dvh; }
+.page::after { content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 0; opacity: var(--texture-opacity); mix-blend-mode: multiply; background-size: 200px 200px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 -4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"); }
+.page > * { position: relative; z-index: 1; }
+
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 var(--space-lg); border-radius: 0; font: 700 var(--text-md)/1 var(--font-display); text-transform: uppercase; letter-spacing: 0.02em; white-space: nowrap; text-decoration: none; cursor: pointer; }
+.btn--primary { background: var(--color-accent); color: var(--color-accent-ink); border: 2px solid var(--color-ink); box-shadow: 0 3px 0 var(--color-accent-deep); transition: transform var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out), background-color var(--dur-short) var(--ease-out); }
+.btn--primary:hover { color: var(--color-accent-ink); background: color-mix(in oklab, var(--color-accent) 88%, var(--color-plate-ink)); }
+.btn--primary:active { transform: translateY(3px); box-shadow: 0 0 0 var(--color-accent-deep); }
+.btn--secondary { background: var(--color-paper-2); color: var(--color-ink); border: 2px solid var(--color-ink); box-shadow: inset 0 2px 3px color-mix(in oklab, var(--color-ink) 30%, transparent); transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn--secondary:hover { color: var(--color-ink); background: var(--color-paper-3); }
+.btn--secondary:active { transform: translateY(1px); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.btn:disabled { opacity: 0.55; cursor: not-allowed; transform: none; }
+
+.nav { background: var(--color-ink); color: var(--color-plate-ink); }
+.nav .container { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-md) var(--space-xl); min-height: 64px; }
+.wordmark { font: 700 var(--text-lg)/1 var(--font-display); text-transform: uppercase; text-decoration: none; color: var(--color-plate-ink); }
+.wordmark:hover { color: var(--night-accent); }
+.nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md) var(--space-xl); font-size: var(--text-sm); font-weight: 500; }
+.nav-links a:not(.btn) { color: var(--color-plate-ink); text-decoration: none; white-space: nowrap; }
+.nav-links a:not(.btn):hover { color: var(--night-accent); text-decoration: underline; }
+.nav-links .btn { min-height: 44px; }
+
+
+/* version I, the welcome */
+.welcome { position: relative; display: grid; grid-template-rows: auto minmax(0, 1fr); min-height: 100dvh; background-color: var(--night); color: var(--night-ink); background-image: radial-gradient(color-mix(in oklab, var(--night-ink) 9%, transparent) 1px, transparent 1.2px); background-size: 22px 22px; transition: background-color 1s var(--ease-in-out) 0.7s; }
+.welcome:has(.is-night) { background-color: var(--night-deep); color: var(--night-ink); }
+.welcome :focus-visible { outline-color: var(--night-accent); }
+.w-head { position: relative; z-index: 8; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md) var(--space-xl); min-height: 72px; padding-inline: var(--gutter); }
+.w-head .wordmark { color: var(--night-ink); }
+.w-links { margin-left: auto; display: flex; flex-wrap: wrap; gap: var(--space-md) var(--space-xl); font-size: var(--text-sm); font-weight: 500; }
+.w-links a { color: var(--night-ink); text-decoration: none; white-space: nowrap; }
+.w-links a:hover { color: var(--night-accent); text-decoration: underline; }
+
+.w-main { position: relative; display: flex; flex-direction: column; min-height: 560px; }
+.w-main > .pp { position: absolute; top: var(--space-md); right: var(--gutter); z-index: 9; }
+.stage-wrap { position: relative; flex: 1; min-height: 260px; }
+.stage { position: absolute; inset: 0; container-type: size; overflow: hidden; --cx: 50%; --cy: 52%; --u: min(1cqw, 1.75cqh); }
+.stage.snap, .stage.snap * { transition: none !important; animation: none !important; }
+
+.copy { position: relative; z-index: 6; display: flex; flex-direction: column; align-items: center; text-align: center; padding: var(--space-md) var(--gutter) var(--space-lg); pointer-events: none; }
+.layers { position: relative; display: grid; align-items: end; justify-items: center; width: 100%; max-width: 56rem; }
+.js .cl:not(.on) { position: absolute; left: 0; right: 0; bottom: 0; }
+.layers > * { grid-area: 1 / 1; pointer-events: auto; }
+.js .cl { opacity: 0; transform: translateY(12px); visibility: hidden; transition: opacity 0.5s var(--ease-out), transform 0.6s var(--ease-out), visibility 0s linear 0.6s; }
+.js .cl.on { opacity: 1; transform: none; visibility: visible; transition: opacity 0.6s var(--ease-out) 0.25s, transform 0.7s var(--ease-out) 0.25s, visibility 0s; }
+.c-kicker { font: 500 var(--text-lead)/1.35 var(--font-body); color: var(--night-muted); padding-bottom: var(--space-md); max-width: 36ch; margin-inline: auto; }
+.c-big { font: 700 var(--text-display-s)/0.98 var(--font-display); text-transform: uppercase; letter-spacing: var(--tracking-display); color: var(--night-ink); text-wrap: balance; }
+.c-big .hl { color: var(--night-accent); }
+.c-num { font: 500 var(--text-md)/1 var(--font-outlier); font-variant-numeric: tabular-nums; color: var(--night-muted); padding-bottom: var(--space-md); }
+.c-num b { font-weight: 500; color: var(--night-accent); }
+.c-line { font-size: var(--text-lead); line-height: 1.4; color: var(--night-muted); padding-top: var(--space-md); max-width: 32ch; margin-inline: auto; }
+.c-intro .c-big { font-size: var(--text-display); }
+.c-end h1 { max-width: none; margin-inline: auto; color: var(--night-ink); font-size: var(--text-display); line-height: 0.98; }
+.c-end .lead { color: var(--night-muted); padding-top: var(--space-lg); max-width: 44ch; margin-inline: auto; }
+.explore { pointer-events: auto; display: inline-flex; flex-direction: column; align-items: center; gap: var(--space-sm); margin-top: var(--space-xl); text-decoration: none; color: var(--night-ink); }
+.explore span { font: 700 var(--text-lg)/1 var(--font-display); text-transform: uppercase; letter-spacing: 0.02em; padding-bottom: var(--space-xs); border-bottom: var(--rule-bar) solid var(--night-accent); transition: color var(--dur-short) var(--ease-out); }
+.explore:hover { color: var(--night-ink); }
+.explore:hover span { color: var(--night-accent); }
+.explore svg { width: 28px; height: 40px; fill: none; stroke: var(--night-accent); stroke-width: 3; stroke-linecap: square; }
+.explore.lit svg { animation: w-nudge 1.6s var(--ease-in-out) 1.2s 3; }
+@keyframes w-nudge { 0%, 100% { transform: none; } 50% { transform: translateY(8px); } }
+.pp { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; background: var(--night-2); border: 2px solid var(--night-3); border-radius: 0; color: var(--night-ink); cursor: pointer; transition: background-color var(--dur-short) var(--ease-out); }
+.pp:hover { background: var(--night-3); }
+.pp:active { background: var(--night); }
+.pp:focus-visible { outline: 2px solid var(--night-accent); outline-offset: 3px; }
+.pp svg { width: 18px; height: 18px; fill: currentColor; }
+
+/* the stage */
+.art { position: absolute; inset: 0; }
+.js .L { position: absolute; inset: 0; opacity: 0; transition: opacity 0.6s var(--ease-out); pointer-events: none; }
+.js .L.on { opacity: 1; }
+.stars span { position: absolute; width: 3px; height: 3px; background: var(--night-ink); }
+
+/* the idea, the one object that lives through every step */
+.js .idea { position: absolute; z-index: 3; left: calc(var(--cx) - 2 * var(--u)); top: calc(var(--cy) - 2 * var(--u)); width: calc(4 * var(--u)); aspect-ratio: 1; background: var(--night-muted); transform: scale(0.7); transition: transform 1s var(--ease-in-out), background-color 0.5s var(--ease-out), opacity 0.4s var(--ease-out); }
+.js .st-1 .idea { background: var(--night-accent); transition-delay: 0s, 2.2s, 0s; }
+.js .st-2 .idea, .js .st-3 .idea, .js .st-4 .idea, .js .st-5 .idea, .js .st-6 .idea, .js .st-7 .idea, .js .st-8 .idea, .js .st-9 .idea { background: var(--night-accent); }
+.js .st-2 .idea { transform: scale(1); }
+.js .st-3 .idea { transform: translate(calc(26 * var(--u)), calc(-7 * var(--u))); transition-delay: 1.5s, 0s, 0s; }
+.js .st-4 .idea { transform: scale(4, 1); transition: transform 0.7s var(--ease-out) 1.9s, background-color 0.5s var(--ease-out), opacity 0.4s var(--ease-out); }
+.js .st-5 .idea { transform: scale(1.6); }
+.js .st-6 .idea { transform: translate(0, 0) rotate(0deg) scale(2.5, 2.5); animation: w-forge 3.8s var(--ease-in-out) 0.2s both; }
+@keyframes w-forge { 0% { transform: translate(0, calc(0 * var(--u))) rotate(0deg) scale(1.6, 1.6); } 8% { transform: translate(0, calc(2.4 * var(--u))) rotate(14deg) scale(1.9, 1.3); } 20% { transform: translate(0, calc(2.4 * var(--u))) rotate(14deg) scale(1.9, 1.3); } 25% { transform: translate(0, calc(3.0 * var(--u))) rotate(9deg) scale(2.2, 1.0); } 32% { transform: translate(0, calc(2.0 * var(--u))) rotate(8deg) scale(2.0, 1.5); } 45% { transform: translate(0, calc(2.0 * var(--u))) rotate(8deg) scale(2.0, 1.5); } 50% { transform: translate(0, calc(2.6 * var(--u))) rotate(3deg) scale(2.4, 1.2); } 57% { transform: translate(0, calc(1.4 * var(--u))) rotate(3deg) scale(2.1, 1.8); } 70% { transform: translate(0, calc(1.4 * var(--u))) rotate(3deg) scale(2.1, 1.8); } 75% { transform: translate(0, calc(1.8 * var(--u))) rotate(0deg) scale(2.6, 1.6); } 85% { transform: translate(0, calc(0 * var(--u))) rotate(0deg) scale(2.5, 2.5); } 100% { transform: translate(0, calc(0 * var(--u))) rotate(0deg) scale(2.5, 2.5); } }
+.js .st-7 .idea { transform: translate(0, calc(-1 * var(--u))) scale(0.6); opacity: 0; transition: transform 0.8s var(--ease-in-out), opacity 0.01s linear 0.85s, background-color 0.5s; }
+.js .st-8 .idea { transform: scale(0.7); opacity: 0; transition: transform 0s, opacity 0.01s; }
+.js .st-8.late .idea { opacity: 1; transition: opacity 0.4s var(--ease-out); }
+.js .st-9 .idea { transform: scale(7.5); opacity: 0; transition-delay: 0s, 1s; transition: transform 1.1s var(--ease-in-out), opacity 0.4s; }
+.js .me-wrap { position: absolute; z-index: 4; left: calc(var(--cx) - 15 * var(--u)); top: calc(var(--cy) - 15 * var(--u)); width: calc(30 * var(--u)); aspect-ratio: 1; overflow: hidden; border-radius: 0; opacity: 0; transform: scale(0.95); box-shadow: 0 0 0 var(--night-accent); transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out), box-shadow 0.5s var(--ease-out), border-radius 1s var(--ease-in-out); }
+.js .st-9 .me-wrap { opacity: 1; transform: none; border-radius: 44% 56% 52% 48% / 50% 44% 56% 50%; box-shadow: 0 0 0 3px var(--night-accent); transition-delay: 0.6s, 0.6s, 2.8s, 3s; animation: w-morph 9s var(--ease-in-out) 4.2s infinite; }
+.js .me-halo { position: absolute; z-index: 3; left: calc(var(--cx) - 15 * var(--u)); top: calc(var(--cy) - 15 * var(--u)); width: calc(30 * var(--u)); aspect-ratio: 1; border: 2px solid var(--night-accent); border-radius: 44% 56% 52% 48% / 50% 44% 56% 50%; opacity: 0; transform: scale(0.96); transition: opacity var(--dur-short) var(--ease-out), transform 0.35s var(--ease-out); }
+.js .st-9 .me-halo { animation: w-morph 9s var(--ease-in-out) 4.2s infinite; }
+.js .st-9 .me-btn:hover ~ .art .me-halo, .js .st-9 .me-btn:focus-visible ~ .art .me-halo { opacity: 1; transform: scale(1.12); }
+.js .st-9 .me-btn:active ~ .art .me-halo { transform: scale(1.04); }
+.js .me-wrap img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.js .me-ai { clip-path: inset(0 0 100% 0); transition: clip-path 1.3s var(--ease-in-out); }
+.js .st-9 .me-ai { clip-path: inset(0 0 0 0); transition-delay: 2.4s; }
+.js .scan { position: absolute; left: 0; right: 0; top: 0; height: 3px; background: var(--night-ink); box-shadow: 0 0 12px var(--night-accent); opacity: 0; }
+.js .st-9 .scan { animation: w-scan 1.3s var(--ease-in-out) 2.4s both; }
+@keyframes w-scan { 0% { opacity: 1; transform: none; } 92% { opacity: 1; transform: translateY(calc(30 * var(--u))); } 100% { opacity: 0; transform: translateY(calc(30 * var(--u))); } }
+.js .me-tag { position: absolute; z-index: 4; left: 0; right: 0; top: calc(var(--cy) + 17 * var(--u)); text-align: center; font: 500 var(--text-md)/1.25 var(--font-outlier); color: var(--night-ink); opacity: 0; transition: opacity 0.5s var(--ease-out); }
+.js .me-tag b { font-weight: 500; color: var(--night-accent); }
+.js .me-tag span { display: block; padding-top: var(--space-2xs); font-size: var(--text-sm); color: var(--night-muted); }
+.js .st-9 .me-tag { opacity: 1; transition-delay: 3.6s; }
+.me-btn { display: none; }
+.js .me-btn { display: block; position: absolute; z-index: 5; left: calc(var(--cx) - 17 * var(--u)); top: calc(var(--cy) - 16 * var(--u)); width: calc(34 * var(--u)); height: calc(39 * var(--u)); padding: 0; background: transparent; border: 0; border-radius: 0; cursor: pointer; visibility: hidden; }
+.js .st-9 .me-btn { visibility: visible; transition: visibility 0s linear 3.6s; }
+.js .me-btn:focus-visible { outline: 2px solid var(--night-accent); outline-offset: 4px; }
+.js .st-9 .me-btn:hover ~ .art .me-tag span, .js .st-9 .me-btn:focus-visible ~ .art .me-tag span { color: var(--night-accent); text-decoration: underline; text-underline-offset: 0.2em; }
+
+/* faint field of marks, the possibilities */
+.js .mk { position: absolute; width: calc(1.2 * var(--u)); aspect-ratio: 1; background: var(--night-ink); opacity: 0; transition: opacity 0.6s var(--ease-out); }
+.js .st-0 .mk { opacity: 0.22; }
+.js .st-1 .mk { opacity: 0.22; animation: w-blip 0.9s var(--ease-out) var(--d) both; }
+.js .st-2 .mk { opacity: 0.45; }
+.js .st-2 .mk.out { opacity: 0.08; transition-delay: 1.4s; }
+@keyframes w-blip { 0% { opacity: 0.22; } 30% { opacity: 1; } 100% { opacity: 0.35; } }
+
+/* 01 discover */
+.js .ping { position: absolute; left: calc(var(--cx) - 30 * var(--u)); top: calc(var(--cy) - 30 * var(--u)); width: calc(60 * var(--u)); aspect-ratio: 1; border: 2px solid var(--night-muted); border-radius: 50%; opacity: 0; transform: scale(0.05); }
+.js .L.on .ping { animation: w-ping 2.4s var(--ease-out) both; }
+.js .L.on .ping-2 { animation-delay: 0.7s; }
+.js .L.on .ping-3 { animation-delay: 1.4s; }
+@keyframes w-ping { 0% { opacity: 0.9; transform: scale(0.05); } 100% { opacity: 0; transform: scale(1.5); } }
+.js .lock { position: absolute; left: calc(var(--cx) - 4 * var(--u)); top: calc(var(--cy) - 4 * var(--u)); width: calc(8 * var(--u)); aspect-ratio: 1; border: 2px solid var(--night-accent); opacity: 0; transform: scale(1.8); transition: opacity 0.35s var(--ease-out), transform 0.45s var(--ease-out); }
+.js .L.on .lock { opacity: 1; transform: none; transition-delay: 2.4s; }
+
+/* 02 define */
+.js .crop { position: absolute; width: calc(5 * var(--u)); aspect-ratio: 1; border: 0 solid var(--night-ink); transition: transform 1.2s var(--ease-in-out) 0.2s; }
+.js .c-tl { left: calc(var(--cx) - 12 * var(--u)); top: calc(var(--cy) - 8 * var(--u)); border-left-width: 3px; border-top-width: 3px; transform: translate(calc(-26 * var(--u)), calc(-16 * var(--u))); }
+.js .c-tr { left: calc(var(--cx) + 7 * var(--u)); top: calc(var(--cy) - 8 * var(--u)); border-right-width: 3px; border-top-width: 3px; transform: translate(calc(26 * var(--u)), calc(-16 * var(--u))); }
+.js .c-bl { left: calc(var(--cx) - 12 * var(--u)); top: calc(var(--cy) + 3 * var(--u)); border-left-width: 3px; border-bottom-width: 3px; transform: translate(calc(-26 * var(--u)), calc(16 * var(--u))); }
+.js .c-br { left: calc(var(--cx) + 7 * var(--u)); top: calc(var(--cy) + 3 * var(--u)); border-right-width: 3px; border-bottom-width: 3px; transform: translate(calc(26 * var(--u)), calc(16 * var(--u))); }
+.js .L.on .crop { transform: none; }
+.js .scope { position: absolute; left: calc(var(--cx) - 12 * var(--u)); top: calc(var(--cy) - 8 * var(--u)); width: calc(24 * var(--u)); height: calc(16 * var(--u)); border: 2px solid var(--night-accent); opacity: 0; transition: opacity 0.4s var(--ease-out); }
+.js .L.on .scope { opacity: 1; transition-delay: 1.5s; }
+
+/* 03 ideate */
+.js .fan { position: absolute; left: var(--cx); top: calc(var(--cy) - 17 * var(--u)); width: calc(30 * var(--u)); height: calc(34 * var(--u)); overflow: visible; }
+.js .fan path { fill: none; stroke: var(--night-ink); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 0.9s var(--ease-out), opacity 0.5s var(--ease-out), stroke 0.4s var(--ease-out); }
+.js .L.on .fan path { stroke-dashoffset: 0; transition-delay: var(--d), 0s, 0s; }
+.js .L.on .fan path.opt { opacity: 0.14; transition-delay: var(--d), 1.3s, 0s; }
+.js .L.on .fan path.pick { stroke: var(--night-accent); transition-delay: var(--d), 0s, 1.3s; }
+
+/* 04 validate */
+.js .stack { position: absolute; left: calc(var(--cx) - 8 * var(--u)); top: calc(var(--cy) - 10 * var(--u)); width: calc(16 * var(--u)); height: calc(20 * var(--u)); transform-origin: 50% 100%; }
+.js .L.on .stack { animation: w-wobble 1.3s var(--ease-in-out) 0.2s both; }
+@keyframes w-wobble { 0%, 100% { transform: none; } 20% { transform: rotate(-3deg); } 45% { transform: rotate(2.4deg); } 70% { transform: rotate(-1.2deg); } }
+.js .blk { position: absolute; left: 0; width: 100%; height: calc(4 * var(--u)); background: var(--night-2); border: 2px solid var(--night-ink); }
+.js .weak { background: var(--night-3); }
+.js .L.on .weak { transform: translateX(calc(30 * var(--u))) rotate(14deg); opacity: 0; transition: transform 0.6s var(--ease-in) 1.3s, opacity 0.3s var(--ease-out) 1.7s; }
+.js .base { position: absolute; left: calc(var(--cx) - 18 * var(--u)); width: calc(36 * var(--u)); top: calc(var(--cy) + 10 * var(--u)); height: 2px; background: var(--night-muted); }
+
+/* 05 design and architect */
+.js .orbit { position: absolute; left: var(--cx); top: var(--cy); width: 0; height: 0; }
+.js .ring { position: absolute; aspect-ratio: 1; transition: transform 1.6s var(--ease-in-out) 0.3s; }
+.js .ring-a { left: calc(-26 * var(--u)); top: calc(-26 * var(--u)); width: calc(52 * var(--u)); transform: rotate(-38deg) scaleY(0.3); }
+.js .ring-b { left: calc(-18 * var(--u)); top: calc(-18 * var(--u)); width: calc(36 * var(--u)); transform: rotate(40deg) scaleY(0.3); }
+.js .L.on .ring { transform: rotate(-8deg) scaleY(0.3); }
+.js .ring i { position: absolute; inset: 0; border: 2px solid var(--night-muted); border-radius: 50%; transition: border-color 0.4s var(--ease-out); }
+.js .L.on .ring i { border-color: var(--night-accent); transition-delay: 1.9s; }
+.js .spin { position: absolute; inset: 0; }
+.js .L.on .spin { animation: w-spin 3.2s linear infinite; }
+.js .L.on .ring-b .spin { animation-duration: 2.4s; animation-direction: reverse; }
+.js .spin::after { content: ""; position: absolute; left: 50%; top: calc(-3.5 * var(--u)); width: calc(2.4 * var(--u)); height: calc(7 * var(--u)); translate: -50% 0; background: var(--night-ink); }
+@keyframes w-spin { to { transform: rotate(360deg); } }
+.js .olab { position: absolute; top: calc(-1 * var(--u)); font: 500 max(11px, calc(1.6 * var(--u)))/1 var(--font-outlier); color: var(--night-muted); opacity: 0; transition: opacity 0.4s var(--ease-out); white-space: nowrap; }
+.js .olab-a { right: calc(29 * var(--u)); }
+.js .olab-b { left: calc(29 * var(--u)); }
+.js .L.on .olab { opacity: 1; transition-delay: 2s; }
+
+/* 06 build, hammered into shape */
+.js .anvil-top { position: absolute; left: calc(var(--cx) - 10 * var(--u)); top: calc(var(--cy) + 5 * var(--u)); width: calc(20 * var(--u)); height: calc(2.6 * var(--u)); background: var(--night-3); border: 2px solid var(--night-ink); }
+.js .anvil-waist { position: absolute; left: calc(var(--cx) - 4 * var(--u)); top: calc(var(--cy) + 7.6 * var(--u)); width: calc(8 * var(--u)); height: calc(2.6 * var(--u)); background: var(--night-2); border: 2px solid var(--night-ink); border-top: 0; }
+.js .anvil-foot { position: absolute; left: calc(var(--cx) - 7 * var(--u)); top: calc(var(--cy) + 10.2 * var(--u)); width: calc(14 * var(--u)); height: calc(2 * var(--u)); background: var(--night-3); border: 2px solid var(--night-ink); }
+.js .hammer { position: absolute; left: calc(var(--cx) - 2.5 * var(--u)); top: calc(var(--cy) - 8.4 * var(--u)); width: calc(29 * var(--u)); height: calc(7 * var(--u)); transform-origin: 100% 50%; transform: rotate(35deg); opacity: 0; }
+.js .L.on .hammer { animation: w-hammer 3.8s var(--ease-in-out) 0.2s both; }
+.js .h-head { position: absolute; left: 0; top: 0; width: calc(5 * var(--u)); height: 100%; background: var(--color-plate-ink); border: 2px solid var(--color-ink); }
+.js .h-handle { position: absolute; left: calc(5 * var(--u)); right: 0; top: calc(2.8 * var(--u)); height: calc(1.4 * var(--u)); background: var(--night-3); border: 2px solid var(--night-ink); }
+@keyframes w-hammer { 0% { opacity: 0; transform: rotate(35deg); } 8% { opacity: 1; transform: rotate(35deg); } 20% { transform: rotate(35deg); animation-timing-function: var(--ease-in); } 25% { transform: rotate(-5.3deg); animation-timing-function: var(--ease-out); } 32%, 43% { transform: rotate(30deg); animation-timing-function: var(--ease-in); } 50% { transform: rotate(-3.5deg); animation-timing-function: var(--ease-out); } 57%, 68% { transform: rotate(30deg); animation-timing-function: var(--ease-in); } 75% { transform: rotate(-0deg); animation-timing-function: var(--ease-out); } 84%, 92% { opacity: 1; transform: rotate(38deg); } 100% { opacity: 0; transform: rotate(38deg); } }
+.js .spark { position: absolute; top: calc(var(--cy) - 1 * var(--u)); width: calc(4 * var(--u)); height: 3px; background: var(--night-accent); opacity: 0; }
+.js .spark-l { left: calc(var(--cx) - 9 * var(--u)); transform: rotate(18deg); }
+.js .spark-r { left: calc(var(--cx) + 5 * var(--u)); transform: rotate(-18deg); }
+.js .L.on .spark { animation: w-spark 3.8s linear 0.2s both; }
+@keyframes w-spark { 0%, 24.5%, 30%, 49.5%, 55%, 74.5%, 81%, 100% { opacity: 0; } 25.5%, 50.5%, 75.5% { opacity: 1; } }
+
+/* 07 ship */
+.js .ground { position: absolute; left: 0; right: 0; top: calc(var(--cy) + 12 * var(--u)); height: 2px; background: var(--night-muted); opacity: 0; transition: opacity 0.6s var(--ease-out); }
+.js .L.on .ground { opacity: 0.5; }
+.js .rocket { position: absolute; left: calc(var(--cx) - 4.5 * var(--u)); top: calc(var(--cy) - 7.8 * var(--u)); width: calc(9 * var(--u)); opacity: 0; transition: opacity 0.4s var(--ease-out), transform 0.5s var(--ease-out); }
+.js .L.on .rocket { opacity: 1; transform: translateY(-620%); transition: opacity 0.5s var(--ease-out), transform 1.9s var(--ease-launch) 1.4s; }
+.js .rocket svg { display: block; width: 100%; overflow: visible; }
+.r-body { fill: var(--color-plate-ink); stroke: var(--color-ink); stroke-width: 3; }
+.r-fin { fill: var(--night-3); stroke: var(--color-ink); stroke-width: 3; stroke-linejoin: round; }
+.r-win { fill: var(--night-accent); stroke: var(--color-ink); stroke-width: 3; }
+.r-nozzle { fill: var(--night-3); stroke: var(--color-ink); stroke-width: 3; }
+.js .flame { opacity: 0; transition: opacity 0.3s var(--ease-out); }
+.js .L.on .flame { opacity: 1; transition-delay: 0.9s; }
+.js .flame g { transform-origin: 50% 0; transform-box: fill-box; animation: w-flame 0.18s linear infinite; }
+.f-out { fill: var(--night-accent); }
+.f-in { fill: var(--night-ink); }
+@keyframes w-flame { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(1.28); } }
+.js .L.on .shake { animation: w-shake 0.08s linear 0.8s 8; }
+@keyframes w-shake { 0%, 100% { transform: none; } 25% { transform: translateX(-1.5px); } 75% { transform: translateX(1.5px); } }
+.js .smoke { position: absolute; left: calc(var(--cx) - 8.5 * var(--u)); top: calc(var(--cy) + 3.5 * var(--u)); width: calc(17 * var(--u)); aspect-ratio: 2 / 1; opacity: 0; transform: scale(0.2); transform-origin: 50% 100%; }
+.js .L.on .smoke { opacity: 1; transform: scale(1.6); transition: opacity 0.5s var(--ease-out) 1.2s, transform 2.2s var(--ease-out) 1.2s; }
+.js .smoke span { position: absolute; bottom: 0; aspect-ratio: 1; border-radius: 50%; background: var(--night-muted); }
+
+/* 08 measure and iterate */
+.js .loop { position: absolute; left: calc(var(--cx) - 30 * var(--u)); top: calc(var(--cy) - 19.5 * var(--u)); width: calc(60 * var(--u)); height: calc(39 * var(--u)); overflow: visible; }
+.js .loop .goal { fill: none; stroke: var(--night-accent); stroke-width: 2; stroke-dasharray: 10 10; opacity: 0; transition: opacity 0.4s var(--ease-out); }
+.js .L.on .loop .goal { opacity: 0.8; transition-delay: 0.2s; }
+.js .loop text { font: 500 22px var(--font-outlier); fill: var(--night-accent); opacity: 0; transition: opacity 0.4s var(--ease-out); }
+.js .L.on .loop text { opacity: 1; transition-delay: 0.4s; }
+.js .loop .line { fill: none; stroke: var(--night-ink); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 3s var(--ease-in-out); }
+.js .L.on .loop .line { stroke-dashoffset: 0; transition-delay: 0.4s; }
+.js .L.on .ping-late { animation-delay: 3.5s; }
+
+/* the companion: the portrait, softened into a blob, docked */
+.scrim { position: fixed; inset: 0; z-index: 19; padding: 0; background: transparent; border: 0; cursor: default; }
+.js .dock { position: fixed; left: var(--space-lg); right: var(--space-lg); bottom: var(--space-lg); pointer-events: none; z-index: 20; display: flex; flex-direction: column; align-items: flex-end; gap: var(--space-sm); opacity: 0; visibility: hidden; transform: translateY(16px) scale(0.6); transform-origin: 100% 100%; transition: opacity 0.5s var(--ease-out), transform 0.6s var(--ease-out), visibility 0s linear 0.6s; }
+.js .dock.on.late { transition-delay: 4.4s, 4.4s, 0s; }
+.js .dock.on { opacity: 1; visibility: visible; transform: none; transition: opacity 0.5s var(--ease-out) 0.4s, transform 0.7s var(--ease-out) 0.4s, visibility 0s; }
+.dock > * { pointer-events: auto; }
+.blob-row { display: flex; align-items: center; gap: var(--space-sm); }
+.blob-tip { font: 500 var(--text-sm)/1.2 var(--font-outlier); color: var(--night-ink); white-space: nowrap; opacity: 0; }
+.js .dock.on .blob-tip { animation: w-hint 5s var(--ease-out) 0.9s both; }
+.js .dock.on.late .blob-tip { animation-delay: 5.3s; }
+@keyframes w-hint { 0% { opacity: 0; transform: translateX(8px); } 12%, 78% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+.blob { position: relative; width: 72px; height: 72px; padding: 0; border: 3px solid var(--night-accent); background: var(--night-2); overflow: hidden; cursor: pointer; border-radius: 44% 56% 52% 48% / 50% 44% 56% 50%; animation: w-morph 9s var(--ease-in-out) infinite; transition: transform var(--dur-short) var(--ease-out); }
+.blob:hover { transform: scale(1.06); }
+.blob:active { transform: scale(0.97); }
+.blob:focus-visible { outline: 2px solid var(--night-accent); outline-offset: 4px; }
+.blob img { display: block; width: 100%; height: 100%; object-fit: cover; }
+@keyframes w-morph { 0%, 100% { border-radius: 44% 56% 52% 48% / 50% 44% 56% 50%; } 33% { border-radius: 58% 42% 46% 54% / 42% 56% 44% 58%; } 66% { border-radius: 48% 52% 60% 40% / 56% 48% 52% 44%; } }
+.chat { display: flex; flex-direction: column; width: 24rem; max-width: 100%; max-height: min(560px, 70vh); background: var(--night-deep); border: 2px solid var(--night-3); box-shadow: 6px 6px 0 var(--night-accent); color: var(--night-ink); }
+.chat-head { display: flex; align-items: center; gap: var(--space-sm); padding: var(--space-sm) var(--space-sm) var(--space-sm) var(--space-md); border-bottom: var(--rule-hair) solid var(--night-3); }
+.chat-head img { width: 36px; height: 36px; object-fit: cover; }
+.chat-head div { flex: 1; min-width: 0; }
+.chat-title { font: 700 var(--text-md)/1.1 var(--font-display); text-transform: uppercase; letter-spacing: 0.02em; }
+.chat-title .ai { color: var(--night-accent); }
+.chat-sub { font-size: var(--text-xs); color: var(--night-muted); }
+.chat-x { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; background: transparent; border: 0; color: var(--night-ink); cursor: pointer; transition: background-color var(--dur-short) var(--ease-out); }
+.chat-x:hover { background: var(--night-2); }
+.chat-x:active { background: var(--night-3); }
+.chat-x:focus-visible { outline: 2px solid var(--night-accent); outline-offset: -3px; }
+.chat-x svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.5; }
+.chat-log { list-style: none; margin: 0; padding: var(--space-md); display: flex; flex-direction: column-reverse; gap: var(--space-sm); overflow-y: auto; flex: 1; min-height: 120px; }
+.msg { max-width: 88%; padding: var(--space-sm) var(--space-md); font-size: var(--text-sm); line-height: 1.5; }
+.msg-bot { align-self: flex-start; background: var(--night-2); }
+.msg-me { align-self: flex-end; background: var(--night-accent); color: var(--color-ink); }
+.msg a:not(.btn) { color: var(--night-ink); }
+.msg a:not(.btn):hover { color: var(--night-accent); }
+.msg .btn { margin-top: var(--space-sm); min-height: 44px; }
+.chips { display: flex; flex-wrap: wrap; gap: var(--space-xs); padding: 0 var(--space-md) var(--space-sm); }
+.chip { min-height: 44px; padding: 0 var(--space-sm); background: transparent; border: 1px solid var(--night-3); color: var(--night-ink); font: 500 var(--text-sm)/1.2 var(--font-body); cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out); }
+.chip:hover { background: var(--night-2); border-color: var(--night-muted); }
+.chip:active { background: var(--night-3); }
+.chip:focus-visible { outline: 2px solid var(--night-accent); outline-offset: 2px; }
+.chat-form { display: flex; gap: var(--space-xs); padding: var(--space-sm) var(--space-md) var(--space-md); border-top: var(--rule-hair) solid var(--night-3); }
+.chat-input { flex: 1; min-width: 0; min-height: 44px; padding: 0 var(--space-sm); background: var(--night); border: 2px solid var(--night-3); border-radius: 0; color: var(--night-ink); font: 400 var(--text-md)/1.2 var(--font-body); }
+.chat-input::placeholder { color: var(--night-muted); }
+.chat-input { caret-color: var(--night-accent); }
+.chat-input:focus-visible { outline: 2px solid var(--night-accent); outline-offset: 0; }
+.chat-send { min-height: 44px; }
+
+@media (max-width: 40rem) {
+  .w-links { margin-left: 0; }
+  .w-colophon { padding-bottom: 104px; }
+  .js .dock { left: 12px; right: 12px; bottom: 12px; }
+  .chat { width: 100%; max-height: 72vh; }
+  .blob { width: 56px; height: 56px; }
+}
+
+/* below the fold, held for the next exploration */
+/* in flight: each card runs a small loop of the step it is in now */
+.mini { position: relative; height: 132px; margin: calc(-1 * var(--space-lg)) calc(-1 * var(--space-lg)) var(--space-sm); background: var(--night-deep); border-bottom: var(--rule-hair) solid var(--night-3); overflow: hidden; }
+.mini .sq { position: absolute; left: calc(50% - 7px); top: calc(50% - 7px); width: 14px; height: 14px; background: var(--night-accent); }
+.m-fan { position: absolute; left: calc(50% - 100px); top: 0; width: 200px; height: 132px; }
+.m-fan rect { fill: var(--night-accent); }
+.m-fan path { fill: none; stroke: var(--night-ink); stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: m-draw 3.2s var(--ease-out) infinite; }
+.m-fan path.pk { animation-name: m-pick; }
+@keyframes m-draw { 0% { stroke-dashoffset: 1; opacity: 1; } 30% { stroke-dashoffset: 0; opacity: 1; } 50% { opacity: 0.15; } 85% { stroke-dashoffset: 0; opacity: 0.15; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+@keyframes m-pick { 0% { stroke-dashoffset: 1; stroke: var(--night-ink); } 30% { stroke-dashoffset: 0; stroke: var(--night-ink); } 50%, 85% { stroke-dashoffset: 0; stroke: var(--night-accent); } 100% { stroke-dashoffset: 0; stroke: var(--night-accent); opacity: 0; } }
+.m-loop { position: absolute; left: calc(50% - 100px); top: 0; width: 200px; height: 132px; }
+.m-loop .g { fill: none; stroke: var(--night-accent); stroke-width: 1.5; stroke-dasharray: 6 6; opacity: 0.8; }
+.m-loop .ln { fill: none; stroke: var(--night-ink); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: m-line 3.6s var(--ease-in-out) infinite; }
+.m-loop .hm { fill: var(--night-accent); opacity: 0; animation: m-home 3.6s linear infinite; }
+@keyframes m-line { 0% { stroke-dashoffset: 1; opacity: 1; } 65% { stroke-dashoffset: 0; opacity: 1; } 90% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+@keyframes m-home { 0%, 64% { opacity: 0; } 70%, 90% { opacity: 1; } 100% { opacity: 0; } }
+.m-anvil { position: absolute; left: calc(50% - 34px); top: calc(50% + 12px); width: 68px; height: 10px; background: var(--night-3); border: 2px solid var(--night-ink); }
+.m-anvil::after { content: ""; position: absolute; left: 18px; right: 18px; top: 8px; height: 16px; background: var(--night-2); border: 2px solid var(--night-ink); border-top: 0; }
+.mini-build .sq { left: calc(50% - 16px); top: calc(50% - 4px); width: 32px; height: 16px; transform-origin: 50% 100%; animation: m-squash 1.4s var(--ease-in-out) infinite; }
+@keyframes m-squash { 0%, 30%, 100% { transform: none; } 36% { transform: scale(1.18, 0.78); } 50% { transform: none; } }
+.m-hammer { position: absolute; left: calc(50% - 8px); top: calc(50% - 30px); width: 92px; height: 22px; transform-origin: 100% 50%; animation: m-hammer 1.4s var(--ease-in-out) infinite; }
+.m-hammer::before { content: ""; position: absolute; left: 0; top: 0; width: 16px; height: 22px; background: var(--color-plate-ink); border: 2px solid var(--color-ink); }
+.m-hammer::after { content: ""; position: absolute; left: 16px; right: 0; top: 8px; height: 6px; background: var(--night-3); border: 2px solid var(--night-ink); }
+@keyframes m-hammer { 0%, 100% { transform: rotate(28deg); } 30% { transform: rotate(28deg); animation-timing-function: var(--ease-in); } 36% { transform: rotate(0deg); animation-timing-function: var(--ease-out); } 60% { transform: rotate(24deg); } }
+.m-spark { position: absolute; top: calc(50% - 6px); width: 12px; height: 2px; background: var(--night-accent); opacity: 0; animation: m-spark 1.4s linear infinite; }
+.m-spark.l { left: calc(50% - 34px); transform: rotate(18deg); }
+.m-spark.r { left: calc(50% + 22px); transform: rotate(-18deg); }
+@keyframes m-spark { 0%, 35%, 44%, 100% { opacity: 0; } 37% { opacity: 1; } }
+.f-now { display: flex; flex-direction: column; gap: var(--space-xs); padding-top: var(--space-xs); }
+.f-step { font: 500 var(--text-sm)/1.2 var(--font-outlier); color: var(--night-muted); }
+.f-step b { font-weight: 500; color: var(--night-accent); font-variant-numeric: tabular-nums; }
+.rail8 { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: var(--space-2xs); }
+.rail8 span { position: relative; height: 4px; background: var(--night-3); overflow: hidden; }
+.rail8 span.done { background: var(--night-muted); }
+.rail8 span.now { background: var(--night-2); }
+.rail8 span.now i { position: absolute; inset: 0; background: var(--night-accent); transform-origin: 0 50%; animation: m-fill 2.4s var(--ease-in-out) infinite; }
+@keyframes m-fill { 0% { transform: scaleX(0); } 70%, 100% { transform: scaleX(1); } }
+
+/* below the fold: three things in flight, then four doors */
+.below { background: var(--night-deep); color: var(--night-ink); border-top: var(--rule-hair) solid var(--night-3); }
+.below .container { padding-block: var(--space-3xl); }
+.below h2 { color: var(--night-ink); font-size: var(--text-section); padding-bottom: var(--space-xl); }
+.flight { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 4fr) minmax(0, 4fr); gap: var(--space-lg); }
+.f-card { display: flex; flex-direction: column; gap: var(--space-sm); height: 100%; padding: var(--space-lg); background: var(--night); color: var(--night-ink); border: 2px solid var(--night-3); }
+.f-card h3 { color: var(--night-ink); font-size: var(--text-xl); }
+.f-org { font: 500 var(--text-sm)/1.2 var(--font-outlier); color: var(--night-accent); }
+.f-line { color: var(--night-muted); line-height: 1.5; }
+.f-now { margin-top: auto; }
+.fill { padding: 0 0.25em; border: 1px dashed var(--night-3); color: var(--night-muted); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.ask { margin-top: var(--space-sm); align-self: flex-start; display: inline-flex; align-items: center; gap: var(--space-sm); min-height: 44px; padding: var(--space-xs) var(--space-sm) var(--space-xs) var(--space-xs); background: transparent; border: 1px solid var(--night-3); color: var(--night-ink); font: 500 var(--text-sm)/1.2 var(--font-body); white-space: nowrap; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out); }
+.ask img { width: 28px; height: 28px; object-fit: cover; border-radius: 44% 56% 52% 48% / 50% 44% 56% 50%; box-shadow: 0 0 0 2px var(--night-accent); }
+.ask:hover { background: var(--night-2); border-color: var(--night-accent); }
+.ask:active { background: var(--night-3); }
+.ask:focus-visible { outline: 2px solid var(--night-accent); outline-offset: 2px; }
+.doors { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: var(--rule-bar) solid var(--night-ink); }
+.doors li + li { border-left: var(--rule-hair) solid var(--night-3); }
+.door { display: flex; flex-direction: column; gap: var(--space-sm); height: 100%; min-height: 200px; padding: var(--space-lg); text-decoration: none; color: var(--night-ink); transition: background-color var(--dur-short) var(--ease-out); }
+.door b { font: 700 var(--text-display-s)/1 var(--font-display); text-transform: uppercase; letter-spacing: var(--tracking-display); }
+.door span { color: var(--night-muted); margin-top: auto; }
+.door:hover { background: var(--night); color: var(--night-ink); }
+.door:hover b { color: var(--night-accent); }
+.door:focus-visible { outline: 2px solid var(--night-accent); outline-offset: -4px; }
+.w-colophon { padding: var(--space-xl) var(--gutter); background: var(--night-deep); color: var(--night-muted); border-top: var(--rule-hair) solid var(--night-3); font-size: var(--text-sm); }
+.w-colophon a { color: var(--night-ink); }
+.w-colophon a:hover { color: var(--night-accent); }
+
+
+@media (max-width: 60rem) {
+  .flight { grid-template-columns: minmax(0, 1fr); }
+  :root { --gutter: 24px; }
+  .w-main { min-height: 0; }
+  .stage-wrap { flex: none; height: 46vh; min-height: 280px; }
+  .copy { margin-top: 0; padding-block: var(--space-md) var(--space-xl); }
+}
+@media (max-width: 40rem) {
+  .flight, .doors { grid-template-columns: minmax(0, 1fr); }
+  .doors li + li { border-left: 0; border-top: var(--rule-hair) solid var(--night-3); }
+  .door { min-height: 0; padding-block: var(--space-md); }
+  .door span { margin-top: var(--space-2xs); }
+  :root { --gutter: 16px; --gap-columns: 16px; }
+  .w-links { gap: var(--space-sm) var(--space-md); }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; transition-delay: 0s !important; } }
+</style>
+</helmet>
+<div class="{{rootClass}}">
+  <header class="w-head">
+    <a class="wordmark" href="I-Welcome.dc.html" aria-label="Ian Wilson, home">Ian Wilson</a>
+    <nav aria-label="Primary" class="w-links">
+      <a href="I-Work.dc.html">The work</a>
+      <a href="I-Resume.dc.html">Resume</a>
+      <a href="I-Contact.dc.html">Say hello</a>
+    </nav>
+  </header>
+
+  <main class="w-main" id="main" ref="{{rootRef}}">
+    <button type="button" class="pp" onClick="{{ppAct}}" aria-label="{{ppLabel}}" title="{{ppLabel}}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ppPath}}"/></svg></button>
+    <div class="stage-wrap">
+    <div class="{{stageClass}}">
+      <button type="button" class="me-btn" onClick="{{toggleChat}}" aria-label="Ask Artificial Ian, an AI, about Ian’s work and process"></button>
+      <div class="art" role="img" aria-label="{{stageLabel}}">
+      <div class="{{starsClass}}" aria-hidden="true"><span style="left: 8%; top: 12%"></span><span style="left: 22%; top: 30%"></span><span style="left: 38%; top: 8%"></span><span style="left: 55%; top: 22%"></span><span style="left: 68%; top: 6%"></span><span style="left: 86%; top: 18%"></span><span style="left: 93%; top: 40%"></span><span style="left: 74%; top: 52%"></span></div>
+      <div class="field" aria-hidden="true"><span class="mk out" style="left: calc(var(--cx) + -30.6 * var(--u)); top: calc(50% + -12.6 * var(--u)); --d: 1.45s"></span><span class="mk out" style="left: calc(var(--cx) + -22.6 * var(--u)); top: calc(50% + 7.4 * var(--u)); --d: 1.05s"></span><span class="mk out" style="left: calc(var(--cx) + -38.6 * var(--u)); top: calc(50% + 3.4 * var(--u)); --d: 1.72s"></span><span class="mk out" style="left: calc(var(--cx) + -12.6 * var(--u)); top: calc(50% + -20.6 * var(--u)); --d: 1.05s"></span><span class="mk out" style="left: calc(var(--cx) + 5.4 * var(--u)); top: calc(50% + 17.4 * var(--u)); --d: 0.85s"></span><span class="mk out" style="left: calc(var(--cx) + 23.4 * var(--u)); top: calc(50% + 9.4 * var(--u)); --d: 1.17s"></span><span class="mk out" style="left: calc(var(--cx) + 31.4 * var(--u)); top: calc(50% + -16.6 * var(--u)); --d: 1.61s"></span><span class="mk out" style="left: calc(var(--cx) + 39.4 * var(--u)); top: calc(50% + 5.4 * var(--u)); --d: 1.82s"></span><span class="mk out" style="left: calc(var(--cx) + -6.6 * var(--u)); top: calc(50% + 13.4 * var(--u)); --d: 0.69s"></span><span class="mk out" style="left: calc(var(--cx) + 17.4 * var(--u)); top: calc(50% + -22.6 * var(--u)); --d: 1.28s"></span><span class="mk out" style="left: calc(var(--cx) + -28.6 * var(--u)); top: calc(50% + -22.6 * var(--u)); --d: 1.6s"></span><span class="mk out" style="left: calc(var(--cx) + 35.4 * var(--u)); top: calc(50% + 19.4 * var(--u)); --d: 1.85s"></span><span class="mk out" style="left: calc(var(--cx) + -40.6 * var(--u)); top: calc(50% + 15.4 * var(--u)); --d: 1.94s"></span><span class="mk out" style="left: calc(var(--cx) + 3.4 * var(--u)); top: calc(50% + -8.6 * var(--u)); --d: 0.4s"></span><span class="mk" style="left: calc(var(--cx) + 9.4 * var(--u)); top: calc(50% + 3.4 * var(--u)); --d: 0.48s"></span><span class="mk" style="left: calc(var(--cx) + -8.6 * var(--u)); top: calc(50% + -6.6 * var(--u)); --d: 0.45s"></span></div>
+
+      <div class="{{l1}}" aria-hidden="true"><span class="ping"></span><span class="ping ping-2"></span><span class="ping ping-3"></span><span class="lock"></span></div>
+      <div class="{{l2}}" aria-hidden="true"><span class="scope"></span><span class="crop c-tl"></span><span class="crop c-tr"></span><span class="crop c-bl"></span><span class="crop c-br"></span></div>
+      <div class="{{l3}}" aria-hidden="true"><svg class="fan" viewBox="0 0 300 340" aria-hidden="true"><path pathLength="1" class="opt" style="--d: 0.10s" d="M0 170 C 120 170, 150 20, 260 20"/><path pathLength="1" class="opt" style="--d: 0.17s" d="M0 170 C 120 170, 150 70, 260 70"/><path pathLength="1" class="pick" style="--d: 0.24s" d="M0 170 C 120 170, 150 100, 260 100"/><path pathLength="1" class="opt" style="--d: 0.31s" d="M0 170 C 120 170, 150 170, 260 170"/><path pathLength="1" class="opt" style="--d: 0.38s" d="M0 170 C 120 170, 150 230, 260 230"/><path pathLength="1" class="opt" style="--d: 0.45s" d="M0 170 C 120 170, 150 280, 260 280"/><path pathLength="1" class="opt" style="--d: 0.52s" d="M0 170 C 120 170, 150 320, 260 320"/></svg></div>
+      <div class="{{l4}}" aria-hidden="true"><span class="base"></span><div class="stack"><span class="blk" style="top: calc(0 * var(--u)); left: calc(0.6 * var(--u))"></span><span class="blk" style="top: calc(4 * var(--u)); left: calc(-0.4 * var(--u))"></span><span class="blk weak" style="top: calc(8 * var(--u)); left: calc(0.5 * var(--u))"></span><span class="blk" style="top: calc(12 * var(--u)); left: calc(-0.6 * var(--u))"></span><span class="blk" style="top: calc(16 * var(--u)); left: calc(0.3 * var(--u))"></span></div></div>
+      <div class="{{l5}}" aria-hidden="true">
+        <div class="orbit">
+          <div class="ring ring-a"><i></i><span class="spin"></span></div>
+          <div class="ring ring-b"><i></i><span class="spin"></span></div>
+          <span class="olab olab-a">experience</span><span class="olab olab-b">system</span>
+        </div>
+      </div>
+      <div class="{{l6}}" aria-hidden="true"><span class="anvil-foot"></span><span class="anvil-waist"></span><span class="anvil-top"></span><span class="spark spark-l"></span><span class="spark spark-r"></span><div class="hammer"><span class="h-handle"></span><span class="h-head"></span></div></div>
+      <div class="{{l7}}" aria-hidden="true">
+        <span class="ground"></span>
+        <div class="rocket">
+          <div class="shake">
+            <svg viewBox="0 0 100 220" aria-hidden="true">
+              <g class="flame"><g><path class="f-out" d="M38 170 C 38 200, 50 220, 50 220 C 50 220, 62 200, 62 170 Z"/><path class="f-in" d="M44 170 C 44 192, 50 206, 50 206 C 50 206, 56 192, 56 170 Z"/></g></g>
+              <path class="r-body" d="M50 4 C 74 30, 80 80, 74 150 L 26 150 C 20 80, 26 30, 50 4 Z"/>
+              <path class="r-fin" d="M50 4 C 60 15, 66 28, 69 40 L 31 40 C 34 28, 40 15, 50 4 Z"/>
+              <rect class="r-win" x="37" y="63" width="26" height="26"/>
+              <path class="r-fin" d="M26 112 L 8 152 L 28 150 Z"/>
+              <path class="r-fin" d="M74 112 L 92 152 L 72 150 Z"/>
+              <rect class="r-nozzle" x="36" y="150" width="28" height="20"/>
+            </svg>
+          </div>
+        </div>
+        <div class="smoke"><span style="left: 0; width: 46%"></span><span style="left: 30%; bottom: 10%; width: 52%"></span><span style="right: 0; width: 44%"></span></div>
+      </div>
+      <div class="{{l8}}" aria-hidden="true">
+        <svg class="loop" viewBox="0 0 800 520" aria-hidden="true">
+          <path class="goal" d="M0 340 H800"/>
+          <text x="12" y="326">goal</text>
+          <path class="line" pathLength="1" d="M40 470 L140 452 L220 430 L300 404 L380 330 L460 252 L540 182 L620 142 L700 122 C 800 110, 830 270, 700 300 C 580 326, 450 312, 400 260"/>
+        </svg>
+        <span class="ping ping-late"></span>
+      </div>
+
+      <span class="idea" aria-hidden="true"></span>
+      <span class="me-halo"></span>
+      <div class="me-wrap"><img class="me-real" src="/_blob/2522b8ae9c2eb74fc7001495d93f8d1d" alt=""><img class="me-ai" src="/_blob/1f146466e6996a3f61bc272ee5448f59" alt=""><span class="scan"></span></div>
+      <p class="me-tag" aria-hidden="true"><b>A</b>rtificial <b>I</b>an<span>Ask me about my work and how I do it</span></p>
+      </div>
+    </div>
+
+    </div>
+
+    <div class="copy">
+      <div class="layers">
+      <div class="{{introClass}} c-intro" aria-hidden="true">
+        <p class="c-kicker">I’m Ian Wilson. I design experiences and services, shape products, and build them.</p>
+        <p class="c-big">From full stack to <span class="hl">full process.</span></p>
+      </div>
+      <div class="{{stepClass}}" aria-hidden="true">
+        <p class="c-num"><b>{{stepNum}}</b> / 08</p>
+        <p class="c-big">{{stepWord}}</p>
+        <p class="c-line">{{stepLine}}</p>
+      </div>
+      <div class="{{endClass}}">
+        <h1>Ideas change the world.<br>I make them real.</h1>
+      </div>
+      </div>
+      <a class="{{exploreClass}}" href="#explore"><span>Explore with me</span><svg viewBox="0 0 28 40" aria-hidden="true"><path d="M14 2 V36 M3 25 L14 36 L25 25"/></svg></a>
+    </div>
+  </main>
+
+  <sc-if value="{{chatOpen}}" hint-placeholder-val="{{ false }}">
+    <button type="button" class="scrim" tabindex="-1" aria-label="Close the chat" onClick="{{closeChat}}"></button>
+  </sc-if>
+  <div class="{{dockClass}}">
+    <sc-if value="{{chatOpen}}" hint-placeholder-val="{{ false }}">
+      <section class="chat" onKeyDown="{{chatKey}}" aria-label="Artificial Ian, an AI that answers questions about Ian’s work">
+        <header class="chat-head">
+          <img src="/_blob/1f146466e6996a3f61bc272ee5448f59" alt="">
+          <div><p class="chat-title"><span class="ai">A</span>rtificial <span class="ai">I</span>an</p><p class="chat-sub">An AI that knows Ian’s work. It isn’t Ian. Sample answers for now.</p></div>
+          <button type="button" class="chat-x" onClick="{{toggleChat}}" aria-label="Close the chat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5 L19 19 M19 5 L5 19"/></svg></button>
+        </header>
+        <ol class="chat-log" aria-live="polite">
+          <sc-for list="{{msgs}}" as="m" hint-placeholder-count="2">
+            <li class="{{m.cls}}">
+              <p>{{m.text}}</p>
+              <sc-if value="{{m.link}}" hint-placeholder-val="{{ false }}"><p><a href="I-Resume.dc.html">See where Ian learned each step</a></p></sc-if>
+              <sc-if value="{{m.cta}}" hint-placeholder-val="{{ false }}"><a class="btn btn--primary" href="I-Contact.dc.html">Say hello</a></sc-if>
+            </li>
+          </sc-for>
+        </ol>
+        <div class="chips">
+          <sc-for list="{{chips}}" as="c" hint-placeholder-count="3">
+            <button type="button" class="chip" onClick="{{c.ask}}">{{c.q}}</button>
+          </sc-for>
+        </div>
+        <form class="chat-form" onSubmit="{{send}}">
+          <input class="chat-input" type="text" value="{{draft}}" onInput="{{onDraft}}" placeholder="Ask about Ian’s work" aria-label="Ask a question about Ian's work" autocomplete="off">
+          <button type="submit" class="btn btn--primary chat-send">Ask</button>
+        </form>
+      </section>
+    </sc-if>
+    <div class="blob-row">
+      <span class="blob-tip" aria-hidden="true">Ask Artificial Ian</span>
+      <button type="button" class="blob" onClick="{{toggleChat}}" aria-expanded="{{chatOpenStr}}" aria-label="Ask Artificial Ian, an AI, about Ian’s work"><img src="/_blob/1f146466e6996a3f61bc272ee5448f59" alt=""></button>
+    </div>
+  </div>
+
+  <section id="explore" class="below" aria-labelledby="flight-h">
+    <div class="container">
+      <h2 id="flight-h">In flight</h2>
+      <ol class="flight">
+        <li class="f-card">
+          <div class="mini mini-build" aria-hidden="true"><span class="m-anvil"></span><span class="sq"></span><span class="m-spark l"></span><span class="m-spark r"></span><span class="m-hammer"></span></div>
+          <h3>Skunkworks innovation</h3>
+          <p class="f-org">Thrivent</p>
+          <p class="f-line"><span class="fill" data-fill="thrivent-line">One line on the kind of problems I take on, if I can share it</span></p>
+          <div class="f-now"><p class="f-step">Now in <b>06</b> Build</p><div class="rail8" role="img" aria-label="Step 6 of 8, Build, in progress"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="now"><i></i></span><span></span><span></span></div></div>
+          <button type="button" class="ask" onClick="{{askThrivent}}"><img src="/_blob/1f146466e6996a3f61bc272ee5448f59" alt="">Ask Artificial Ian</button>
+        </li>
+        <li class="f-card">
+          <div class="mini" aria-hidden="true"><svg class="m-fan" viewBox="0 0 200 132" aria-hidden="true"><path pathLength="1" class="op" style="animation-delay: 0.00s" d="M20 66 C 80 66, 110 18, 180 18"/><path pathLength="1" class="op" style="animation-delay: 0.06s" d="M20 66 C 80 66, 110 38, 180 38"/><path pathLength="1" class="pk" style="animation-delay: 0.12s" d="M20 66 C 80 66, 110 58, 180 58"/><path pathLength="1" class="op" style="animation-delay: 0.18s" d="M20 66 C 80 66, 110 66, 180 66"/><path pathLength="1" class="op" style="animation-delay: 0.24s" d="M20 66 C 80 66, 110 86, 180 86"/><path pathLength="1" class="op" style="animation-delay: 0.30s" d="M20 66 C 80 66, 110 106, 180 106"/><path pathLength="1" class="op" style="animation-delay: 0.36s" d="M20 66 C 80 66, 110 118, 180 118"/><rect x="12" y="59" width="14" height="14"/></svg></div>
+          <h3>Arcs</h3>
+          <p class="f-org">EnContext</p>
+          <p class="f-line">Building the future of cross-disciplinary collaboration. <span class="fill" data-fill="arcs-line">What Arcs does, in a line</span></p>
+          <div class="f-now"><p class="f-step">Now in <b>03</b> Ideate</p><div class="rail8" role="img" aria-label="Step 3 of 8, Ideate, in progress"><span class="done"></span><span class="done"></span><span class="now"><i></i></span><span></span><span></span><span></span><span></span><span></span></div></div>
+          <button type="button" class="ask" onClick="{{askEncontext}}"><img src="/_blob/1f146466e6996a3f61bc272ee5448f59" alt="">Ask Artificial Ian</button>
+        </li>
+        <li class="f-card">
+          <div class="mini" aria-hidden="true"><svg class="m-loop" viewBox="0 0 200 132" aria-hidden="true"><path class="g" d="M0 88 H200"/><path class="ln" pathLength="1" d="M18 118 L50 110 L76 100 L98 84 L120 62 L142 40 L164 28 C 196 20, 200 70, 170 76 C 140 82, 112 76, 100 64"/><rect class="hm" x="94" y="58" width="12" height="12"/></svg></div>
+          <h3>Artificial Ian</h3>
+          <p class="f-org">This site</p>
+          <p class="f-line">An AI that knows my work and process, built with Next.js and Strands on Vercel, running on AWS Bedrock.</p>
+          <div class="f-now"><p class="f-step">Now in <b>08</b> Measure &amp; Iterate</p><div class="rail8" role="img" aria-label="Step 8 of 8, Measure and Iterate, in progress"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="now"><i></i></span></div></div>
+          <button type="button" class="ask" onClick="{{askSite}}"><img src="/_blob/1f146466e6996a3f61bc272ee5448f59" alt="">Ask Artificial Ian</button>
+        </li>
+      </ol>
+    </div>
+    <div class="container">
+      <h2>Keep exploring</h2>
+      <ul class="doors">
+        <li><a class="door" href="I-Work.dc.html"><b>The work</b><span>Six projects, start to finish.</span></a></li>
+        <li><a class="door" href="I-Resume.dc.html"><b>Resume</b><span>Where I learned each step.</span></a></li>
+        <li id="hello"><a class="door" href="I-Contact.dc.html"><b>Contact</b><span>Got an idea, or a team? Say hello.</span></a></li>
+      </ul>
+    </div>
+  </section>
+  <footer class="w-colophon">
+    <p>© 2026 Ian Wilson, Kansas City. <a href="#">LinkedIn</a> and <a href="#">GitHub</a>.</p>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"autoplay":{"editor":"boolean","default":true},"$preview":{"width":1280,"height":1900}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    // s: -1 reset, 0 opening, 1 to 8 the steps, 9 the end at rest
+    this.DUR = { '-1': 250, 0: 2800, 1: 4200, 2: 3000, 3: 3400, 4: 3800, 5: 3600, 6: 4400, 7: 4400, 8: 4400 };
+    this.WORDAT = { 1: 2700, 7: 3200 };
+    this.LATE = 3400;
+    this.state = { s: -1, elapsed: 0, playing: props.autoplay ?? true, hover: false, seen: true, chatOpen: false, draft: '', msgs: [{ from: 'bot', text: 'Hi, I\u2019m Artificial Ian, an AI that knows Ian\u2019s work. Ask how he works, what he\u2019s building, or about any project.' }] };
+    this.timer = null;
+    this.io = null;
+    this.rootEl = null;
+    this.CHIPS = ['What does Ian do?', 'How does he work?', 'What is he building now?', 'Is he open to new work?'];
+  }
+  componentDidMount() {
+    this.loadChat();
+    let reduce = false;
+    try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+    if (reduce) { this.setState({ s: 9, playing: false }); }
+    this.timer = setInterval(() => {
+      const st = this.state;
+      if (st.s >= 9 || !st.playing || st.hover || !st.seen) return;
+      const el = st.elapsed + 100;
+      if (el >= this.DUR[st.s]) {
+        this.setState({ s: st.s + 1, elapsed: 0 });
+      } else {
+        this.setState({ elapsed: el });
+      }
+    }, 100);
+  }
+  answer(q) {
+    const t = q.toLowerCase();
+    const P = [['cobrowsing', 'Cobrowsing experience', 'Thrivent'], ['money canvas', 'Money Canvas growth', 'Thrivent'], ['piping', 'Piping', 'dscout'], ['pursuit of excellence', 'Pursuit of Excellence', 'Fjord'], ['nucleon', 'Nucleon', 'Fjord']];
+    const p = P.find((x) => t.indexOf(x[0]) >= 0);
+    if (p) {
+      return { text: p[1] + ' was Ian\u2019s work at ' + p[2] + '. I only have the outline so far; the full story is on its way. Ian is happy to walk you through it himself.', cta: true };
+    }
+    if (/creative technologist/.test(t)) {
+      return { text: 'From 2021 to 2022 Ian was a senior creative technologist at Thrivent, where he led the definition and prototyping of a new post-login tech stack, environment and experience.' };
+    }
+    if (/thrivent|skunkworks/.test(t)) {
+      return { text: 'At Thrivent, Ian is a staff engineer doing skunkworks innovation. The specifics are his to share, so this one is best asked directly.', cta: true };
+    }
+    if (/encontext|arcs/.test(t)) {
+      return { text: 'EnContext is Ian\u2019s company, building the future of cross-disciplinary collaboration. Arcs is the project he\u2019s actively building there.' };
+    }
+    if (/dscout/.test(t)) {
+      return { text: 'From 2022 to 2023 Ian was lead software developer at dscout. He led the core product development team through major feature launches and started a new AI-enabled analysis product.' };
+    }
+    if (/fjord|accenture|makeshop/.test(t)) {
+      return { text: 'From 2015 to 2021 Ian was a senior UX designer at Fjord, part of Accenture. He co-led design, innovation and strategy work for clients in healthcare, hospitality, consumer products, energy, insurance and finance, and led physical prototyping at Fjord Makeshop.' };
+    }
+    if (/epic/.test(t)) {
+      return { text: 'In 2014 Ian was a UX design intern at Epic, where he managed a team of interns and full-time staff on an information visualization system.' };
+    }
+    if (/artificial ian|this site|built you|how were you|how was/.test(t)) {
+      return { text: 'I run on Next.js with Strands agents on Vercel, calling a light model on AWS Bedrock that looks things up in notes on each of Ian\u2019s projects. When I don\u2019t know something, I send you to Ian.' };
+    }
+    if (/who is|what does|what do|background|skills|designer|engineer|ux|service design|product/.test(t)) {
+      return { text: 'Ian is a UX and service designer, a product expert and an engineer. He works the whole loop, from understanding the need to measuring the launch, not one slice of it.' };
+    }
+    if (/hire|hiring|open to|available|role|job|side project|freelance|contract|work with|work together|working together|new work/.test(t)) {
+      return { text: 'Ian takes on a few side projects a year, and he\u2019s always glad to talk about roles where design and engineering meet. The quickest way in is to say hello.', cta: true };
+    }
+    if (/now|current|building|working on/.test(t)) {
+      return { text: 'Right now Ian is doing skunkworks innovation at Thrivent, and building the future of cross-disciplinary collaboration at EnContext.' };
+    }
+    if (/how|process|step|approach|method/.test(t)) {
+      return { text: 'Ian works in eight steps: discover, define, ideate, validate, design and architect, build, ship, then measure and iterate, and what he learns goes back into discovery.', link: true };
+    }
+    return { text: 'I don\u2019t know that one, and I\u2019d rather not guess. The real Ian can answer it himself.', cta: true };
+  }
+  ask(q) {
+    const text = (q || '').trim();
+    if (!text) return;
+    const msgs = this.state.msgs.concat([{ from: 'me', text: text }, Object.assign({ from: 'bot' }, this.answer(text))]);
+    this.setState({ chatOpen: true, draft: '', msgs: msgs });
+    try { window.sessionStorage.setItem('artificial-ian', JSON.stringify(msgs.slice(-40))); } catch (e) {}
+  }
+  loadChat() {
+    try {
+      const m = JSON.parse(window.sessionStorage.getItem('artificial-ian') || 'null');
+      if (Array.isArray(m) && m.length) this.setState({ msgs: m });
+    } catch (e) {}
+  }
+  componentWillUnmount() {
+    clearInterval(this.timer);
+    if (this.io) this.io.disconnect();
+  }
+  renderVals() {
+    const st = this.state;
+    const s = st.s;
+    const names = ['Discover', 'Define', 'Ideate', 'Validate', 'Design & Architect', 'Build', 'Ship', 'Measure & Iterate'];
+    const lines = ['The need, the users, the constraints.', 'The problem, the scope, what success means.', 'Many options, narrowed to one concept.', 'The riskiest guess, tested cheaply.', 'The experience and the system, together.', 'Built, tested and instrumented.', 'Released, rolled out, put to use.', 'Results against the goals, then back to Discover.'];
+    const words = { 1: 'Found.', 7: 'Shipped.' };
+    const inStep = s >= 1 && s <= 8;
+    const cur = inStep ? s : (s >= 9 ? 8 : 1);
+    const late = (k) => !st.playing || st.elapsed >= k;
+    const wordOn = (s === 1 || s === 7) && late(this.WORDAT[s]);
+    const cls = (n) => 'L' + (s === n ? ' on' : '');
+    const end = s >= 9;
+    return {
+      rootRef: (el) => {
+        if (!el || this.rootEl === el || typeof IntersectionObserver === 'undefined') return;
+        this.rootEl = el;
+        if (this.io) this.io.disconnect();
+        this.io = new IntersectionObserver((entries) => { this.setState({ seen: entries[0].intersectionRatio > 0.35 }); }, { threshold: [0, 0.35, 0.7] });
+        this.io.observe(el);
+      },
+      rootClass: 'welcome js',
+      dockClass: 'dock' + (s >= 9 || !st.seen || st.chatOpen ? ' on' : '') + (s >= 9 && st.seen && !st.chatOpen ? ' late' : ''),
+      askThrivent: () => { this.setState({ chatOpen: true }); this.ask('What is Ian doing at Thrivent?'); },
+      askEncontext: () => { this.setState({ chatOpen: true }); this.ask('What is EnContext building?'); },
+      askSite: () => { this.setState({ chatOpen: true }); this.ask('How was Artificial Ian built?'); },
+      chatOpen: st.chatOpen,
+      chatOpenStr: st.chatOpen ? 'true' : 'false',
+      toggleChat: () => this.setState({ chatOpen: !st.chatOpen }),
+      closeChat: () => this.setState({ chatOpen: false }),
+      chatKey: (e) => { if (e && e.key === 'Escape') this.setState({ chatOpen: false }); },
+      msgs: st.msgs.slice().reverse().map((m) => ({ text: m.text, cls: 'msg ' + (m.from === 'me' ? 'msg-me' : 'msg-bot'), cta: !!m.cta, link: !!m.link })),
+      chips: this.CHIPS.map((q) => ({ q: q, ask: () => this.ask(q) })),
+      draft: st.draft,
+      onDraft: (e) => this.setState({ draft: e && e.target ? e.target.value : '' }),
+      send: (e) => { if (e && e.preventDefault) e.preventDefault(); this.ask(st.draft); },
+
+      stageClass: 'stage js st-' + Math.max(s, 0) + (s < 0 ? ' snap' : '') + (s === 7 ? ' is-night' : '') + (s === 8 && late(this.LATE) ? ' late' : ''),
+      starsClass: 'L stars' + (s === 7 ? ' on' : ''),
+      l1: cls(1), l2: cls(2), l3: cls(3), l4: cls(4), l5: cls(5), l6: cls(6), l7: cls(7), l8: cls(8),
+      introClass: 'js cl' + (s <= 0 ? ' on' : ''),
+      stepClass: 'js cl' + (inStep ? ' on' : ''),
+      exploreClass: 'explore' + (end ? ' lit' : ''),
+      endClass: 'js cl c-end' + (end ? ' on' : ''),
+      stepNum: '0' + cur,
+      stepWord: wordOn ? words[s] : names[cur - 1],
+      stepLine: lines[cur - 1],
+      stageLabel: 'A short film of how Ian works: one idea, an orange square, travels through eight steps. A sonar finds it; crop marks frame it; it is picked from a fan of options; it replaces the weak block in a stack; two orbits come into line around it; it is hammered into shape on an anvil; it rides a rocket; and a line rises past the goal and loops back home to it.',
+      ppAct: () => { if (end) { this.setState({ s: -1, elapsed: 0, playing: true }); } else { this.setState({ playing: !st.playing }); } },
+      ppLabel: end ? 'Play the film again' : (st.playing ? 'Pause the film' : 'Play the film'),
+      ppPath: end ? 'M12 5V1L7 6l5 5V7a5 5 0 1 1-5 5H5a7 7 0 1 0 7-7z' : (st.playing ? 'M6 4h4v16H6zM14 4h4v16h-4z' : 'M7 4l13 8-13 8z')
+    };
+  }
+}
+</script>
+</body>
+</html>

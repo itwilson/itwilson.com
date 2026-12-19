@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ian Wilson, resume</title>
+<meta name="description" content="Ian Wilson designs experiences and services, shapes products and builds them. His resume, mapped to the eight steps of his process.">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&amp;family=Archivo:ital,wght@0,400;0,500;1,400&amp;family=Archivo+Narrow:wght@500&amp;display=swap" rel="stylesheet">
+<style>
+/* Hallmark · shape: Narrative Workflow (draw 953c30 dealt Conversational FAQ; swapped, the page argues a real eight-stage process) · genre: editorial · theme: Formwork (deal 1/3, seed personal-staff-engineer-product-fee4·f098c7b8·2026-12-09·r0) · redesign: full · job: hire
+ * version I resume: every role is a row on the eight-step map, each step it exercised a square · nav: slab · footer: colophon block · imagery: the product built, an animated sample in the hero · signature: the eight-step launch film · formwork: cast paper, night pour film
+ * axes: mid/display-condensed/warm · posture: restrained · contrast: pass · fold: pass · draw: 953c30 · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R3 V4 · weakest: R, a moving film on a theme whose concrete keeps still; the motion lives only inside the hero figure, pauses on hover, focus and off-screen, and everything outside it stays put */
+/* Hallmark · theme motion overridden by request: Ian asked for motion design; Formwork keeps still everywhere outside the film */
+:root {
+  color-scheme: light;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-section: clamp(2.25rem, 2.5vw + 1.25rem, 3.75rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1); --ease-launch: cubic-bezier(0.55, 0, 0.85, 0.25);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-sticky-nav: 300;
+  --color-paper: oklch(74% 0.008 80); --color-paper-2: oklch(69% 0.009 80); --color-paper-3: oklch(64% 0.01 80);
+  --color-plate: oklch(82% 0.007 80); --color-plate-ink: oklch(95% 0.006 80);
+  --color-ink: oklch(18% 0.005 270); --color-ink-2: oklch(28% 0.006 80); --color-muted: oklch(31.5% 0.008 80);
+  --color-rule: oklch(64% 0.01 80);
+  --color-accent: oklch(66% 0.21 38); --color-accent-ink: oklch(18% 0.005 270); --color-focus: oklch(42% 0.15 38);
+  --color-accent-deep: oklch(48% 0.17 38);
+  --texture-opacity: 0.05;
+  --font-display: "Oswald", ui-sans-serif, sans-serif; --font-body: "Archivo", ui-sans-serif, sans-serif;
+  --font-outlier: "Archivo Narrow", ui-sans-serif, sans-serif;
+  --radius-card: 0; --radius-pill: 0; --rule-hair: 1px; --rule-bar: 3px;
+  --shadow-card: 6px 6px 0 var(--color-ink);
+  --tracking-display: -0.005em; --display-weight: 700;
+  --night: oklch(27% 0.006 270); --night-deep: oklch(21% 0.008 270); --night-2: oklch(33% 0.008 270); --night-3: oklch(42% 0.008 270);
+  --night-ink: oklch(95% 0.006 80); --night-muted: oklch(80% 0.008 80); --night-accent: oklch(70% 0.21 40);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { scrollbar-color: var(--color-muted) var(--color-paper); }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+::selection { background: color-mix(in oklab, var(--color-accent) 35%, transparent); }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.16em; transition: color var(--dur-short) var(--ease-out); }
+a:hover { color: var(--color-accent-deep); }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: var(--display-weight); font-synthesis: none; letter-spacing: var(--tracking-display); line-height: 1.04; text-transform: uppercase; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h1 { max-width: 14ch; font-size: var(--text-display); }
+h2 { max-width: 22ch; font-size: var(--text-section); }
+h3 { font-size: var(--text-title); line-height: 1.1; }
+p { margin: 0; text-wrap: pretty; }
+.lead { font-size: var(--text-lead); line-height: 1.45; color: var(--color-ink-2); max-width: 40ch; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+
+.page { position: relative; isolation: isolate; background: var(--color-paper); min-height: 100dvh; }
+.page::after { content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 0; opacity: var(--texture-opacity); mix-blend-mode: multiply; background-size: 200px 200px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 -4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"); }
+.page > * { position: relative; z-index: 1; }
+
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 var(--space-lg); border-radius: 0; font: 700 var(--text-md)/1 var(--font-display); text-transform: uppercase; letter-spacing: 0.02em; white-space: nowrap; text-decoration: none; cursor: pointer; }
+.btn--primary { background: var(--color-accent); color: var(--color-accent-ink); border: 2px solid var(--color-ink); box-shadow: 0 3px 0 var(--color-accent-deep); transition: transform var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out), background-color var(--dur-short) var(--ease-out); }
+.btn--primary:hover { color: var(--color-accent-ink); background: color-mix(in oklab, var(--color-accent) 88%, var(--color-plate-ink)); }
+.btn--primary:active { transform: translateY(3px); box-shadow: 0 0 0 var(--color-accent-deep); }
+.btn--secondary { background: var(--color-paper-2); color: var(--color-ink); border: 2px solid var(--color-ink); box-shadow: inset 0 2px 3px color-mix(in oklab, var(--color-ink) 30%, transparent); transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn--secondary:hover { color: var(--color-ink); background: var(--color-paper-3); }
+.btn--secondary:active { transform: translateY(1px); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.btn:disabled { opacity: 0.55; cursor: not-allowed; transform: none; }
+
+.nav { background: var(--color-ink); color: var(--color-plate-ink); }
+.nav .container { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-md) var(--space-xl); min-height: 64px; }
+.wordmark { font: 700 var(--text-lg)/1 var(--font-display); text-transform: uppercase; text-decoration: none; color: var(--color-plate-ink); }
+.wordmark:hover { color: var(--night-accent); }
+.nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md) var(--space-xl); font-size: var(--text-sm); font-weight: 500; }
+.nav-links a:not(.btn) { color: var(--color-plate-ink); text-decoration: none; white-space: nowrap; }
+.nav-links a:not(.btn):hover { color: var(--night-accent); text-decoration: underline; }
+.nav-links .btn { min-height: 44px; }
+
+
+/* version I resume */
+:root { --night-error: oklch(76% 0.14 27); }
+.welcome { position: relative; min-height: 100dvh; background-color: var(--night); color: var(--night-ink); background-image: radial-gradient(color-mix(in oklab, var(--night-ink) 9%, transparent) 1px, transparent 1.2px); background-size: 22px 22px; }
+.welcome :focus-visible { outline-color: var(--night-accent); }
+.w-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md) var(--space-xl); min-height: 72px; padding-inline: var(--gutter); }
+.w-head .wordmark { color: var(--night-ink); }
+.w-links { margin-left: auto; display: flex; flex-wrap: wrap; gap: var(--space-md) var(--space-xl); font-size: var(--text-sm); font-weight: 500; }
+.w-links a { color: var(--night-ink); text-decoration: none; white-space: nowrap; }
+.w-links a:hover { color: var(--night-accent); text-decoration: underline; }
+.w-links a[aria-current="page"] { color: var(--night-accent); }
+.wrap { max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+
+.r-hero { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-xl) var(--gap-columns); align-items: end; padding-block: var(--space-3xl) var(--space-2xl); }
+.r-hero h1 { max-width: none; color: var(--night-ink); font-size: var(--text-display); line-height: 0.95; }
+.r-hero .lead { color: var(--night-muted); padding-top: var(--space-lg); max-width: 38ch; }
+.r-acts { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-md); }
+.r-acts .row { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
+.r-acts p { font-size: var(--text-sm); color: var(--night-muted); }
+.btn--ghost { background: transparent; color: var(--night-ink); border: 2px solid var(--night-3); transition: background-color var(--dur-short) var(--ease-out); }
+.btn--ghost:hover { background: var(--night-2); color: var(--night-ink); }
+.btn--ghost:active { background: var(--night-3); }
+
+/* the map: roles down, steps across */
+.map-sec { padding-bottom: var(--space-3xl); }
+.map-sec h2, .tk h2, .facts h2 { color: var(--night-ink); font-size: var(--text-section); }
+.map-sec .sub { color: var(--night-muted); padding: var(--space-sm) 0 var(--space-xl); max-width: 52ch; }
+.map { border-top: var(--rule-bar) solid var(--night-ink); }
+.m-row { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-md) var(--gap-columns); align-items: center; }
+.m-cols { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: var(--space-2xs); }
+.m-head { position: sticky; top: 0; z-index: var(--z-raised); padding-block: var(--space-md); background: var(--night); border-bottom: var(--rule-hair) solid var(--night-3); box-shadow: 0 6px 12px -8px var(--night-deep); }
+.m-head .lbl { font: 500 var(--text-sm)/1.3 var(--font-body); color: var(--night-muted); }
+.colbtn { display: flex; flex-direction: column; align-items: center; gap: var(--space-2xs); min-height: 52px; padding: var(--space-xs) 0; background: transparent; border: 0; border-radius: 0; color: var(--night-muted); cursor: pointer; transition: color var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out); }
+.colbtn b { font: 500 var(--text-sm)/1 var(--font-outlier); font-variant-numeric: tabular-nums; color: var(--night-muted); }
+.colbtn span { font: 500 var(--text-xs)/1.15 var(--font-outlier); text-align: center; }
+.colbtn:hover { color: var(--night-ink); background: var(--night-2); }
+.colbtn:active { background: var(--night-3); }
+.colbtn:focus-visible { outline: 2px solid var(--night-accent); outline-offset: -2px; }
+.colbtn[aria-pressed="true"] { color: var(--night-ink); background: var(--night-2); }
+.colbtn[aria-pressed="true"] b { color: var(--night-accent); }
+.m-item { border-bottom: var(--rule-hair) solid var(--night-3); transition: opacity var(--dur-long) var(--ease-out); }
+.m-item.dim { opacity: 0.3; }
+.rolebtn { width: 100%; padding: var(--space-md) 0; background: transparent; border: 0; border-radius: 0; text-align: left; color: var(--night-ink); cursor: pointer; transition: background-color var(--dur-short) var(--ease-out); }
+.rolebtn:hover { background: color-mix(in oklab, var(--night-2) 60%, transparent); }
+.rolebtn:active { background: var(--night-2); }
+.rolebtn:focus-visible { outline: 2px solid var(--night-accent); outline-offset: -2px; }
+.who { display: flex; flex-direction: column; gap: var(--space-2xs); }
+.who .yrs { font: 500 var(--text-sm)/1.2 var(--font-outlier); font-variant-numeric: tabular-nums; color: var(--night-muted); }
+.who .org { font: 700 var(--text-title)/1.05 var(--font-display); text-transform: uppercase; letter-spacing: var(--tracking-display); }
+.who .ttl { font-size: var(--text-sm); color: var(--night-muted); }
+.cell { position: relative; display: grid; place-items: center; height: 44px; }
+.cell i { display: block; width: 22px; height: 22px; background: var(--night-3); transform: scale(0.28); }
+.cell.on i { background: var(--night-accent); transform: none; }
+.js .cell.on i { animation: r-pop 0.5s var(--ease-out) both; animation-delay: var(--d); }
+@keyframes r-pop { 0% { transform: scale(0.28); background: var(--night-3); } 60% { transform: scale(1.15); } 100% { transform: none; } }
+.cell.hl { background: color-mix(in oklab, var(--night-2) 70%, transparent); }
+.m-more { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-md) var(--gap-columns); padding-bottom: var(--space-lg); }
+.m-more-in { grid-column: 2; display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-md); }
+.m-more ul { margin: 0; padding: 0 0 0 1.1em; color: var(--night-muted); display: flex; flex-direction: column; gap: var(--space-xs); max-width: 64ch; }
+.m-more li::marker { color: var(--night-accent); }
+.chev { display: inline-block; margin-left: var(--space-xs); font-size: var(--text-sm); color: var(--night-muted); }
+.fill { padding: 0 0.25em; border: 1px dashed var(--night-3); color: var(--night-muted); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+
+/* toolkit and facts */
+.tk { padding-block: var(--space-3xl); border-top: var(--rule-hair) solid var(--night-3); }
+.tk-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); padding-top: var(--space-xl); }
+.tk-card { padding: var(--space-lg); background: var(--night-deep); border: 2px solid var(--night-3); color: var(--night-ink); }
+.tk-card .rng { font: 500 var(--text-sm)/1.2 var(--font-outlier); color: var(--night-accent); }
+.tk-card h3 { color: var(--night-ink); font-size: var(--text-xl); padding: var(--space-xs) 0 var(--space-md); }
+.tags { display: flex; flex-wrap: wrap; gap: var(--space-xs); list-style: none; margin: 0; padding: 0; }
+.tags li { padding: var(--space-2xs) var(--space-sm); border: 1px solid var(--night-3); font-size: var(--text-sm); color: var(--night-ink); }
+.facts { padding-block: var(--space-3xl); border-top: var(--rule-hair) solid var(--night-3); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-xl) var(--gap-columns); }
+.facts h2 { font-size: var(--text-xl); padding-bottom: var(--space-md); border-bottom: var(--rule-bar) solid var(--night-ink); margin-bottom: var(--space-md); }
+.fact { display: flex; flex-direction: column; gap: var(--space-2xs); padding-bottom: var(--space-md); }
+.fact .yrs { font: 500 var(--text-sm)/1.2 var(--font-outlier); color: var(--night-muted); }
+.fact strong { font-weight: 600; color: var(--night-ink); }
+.fact span:last-child { font-size: var(--text-sm); color: var(--night-muted); line-height: 1.5; }
+.facts ul.plain { margin: 0; padding: 0 0 0 1.1em; display: flex; flex-direction: column; gap: var(--space-xs); color: var(--night-muted); font-size: var(--text-sm); }
+.r-cta { padding-block: var(--space-3xl); border-top: var(--rule-hair) solid var(--night-3); display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: var(--space-lg); }
+.r-cta h2 { color: var(--night-ink); font-size: var(--text-section); max-width: 14ch; }
+.w-colophon { padding: var(--space-xl) var(--gutter); background: var(--night-deep); color: var(--night-muted); border-top: var(--rule-hair) solid var(--night-3); font-size: var(--text-sm); }
+.w-colophon a { color: var(--night-ink); }
+.w-colophon a:hover { color: var(--night-accent); }
+
+.ask { margin-top: var(--space-sm); align-self: flex-start; display: inline-flex; align-items: center; gap: var(--space-sm); min-height: 44px; padding: var(--space-xs) var(--space-sm) var(--space-xs) var(--space-xs); background: transparent; border: 1px solid var(--night-3); color: var(--night-ink); font: 500 var(--text-sm)/1.2 var(--font-body); white-space: nowrap; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out); }
+.ask img { width: 28px; height: 28px; object-fit: cover; border-radius: 44% 56% 52% 48% / 50% 44% 56% 50%; box-shadow: 0 0 0 2px var(--night-accent); }
+.ask:hover { background: var(--night-2); border-color: var(--night-accent); }
+.ask:active { background: var(--night-3); }
+.ask:focus-visible { outline: 2px solid var(--night-accent); outline-offset: 2px; }
+/* the companion: the portrait, softened into a blob, docked */
+.scrim { position: fixed; inset: 0; z-index: 19; padding: 0; background: transparent; border: 0; cursor: default; }
+.js .dock { position: fixed; left: var(--space-lg); right: var(--space-lg); bottom: var(--space-lg); pointer-events: none; z-index: 20; display: flex; flex-direction: column; align-items: flex-end; gap: var(--space-sm); opacity: 0; visibility: hidden; transform: translateY(16px) scale(0.6); transform-origin: 100% 100%; transition: opacity 0.5s var(--ease-out), transform 0.6s var(--ease-out), visibility 0s linear 0.6s; }
+.js .dock.on.late { transition-delay: 4.4s, 4.4s, 0s; }
+.js .dock.on { opacity: 1; visibility: visible; transform: none; transition: opacity 0.5s var(--ease-out) 0.4s, transform 0.7s var(--ease-out) 0.4s, visibility 0s; }
+.dock > * { pointer-events: auto; }
+.blob-row { display: flex; align-items: center; gap: var(--space-sm); }
+.blob-tip { font: 500 var(--text-sm)/1.2 var(--font-outlier); color: var(--night-ink); white-space: nowrap; opacity: 0; }
+.js .dock.on .blob-tip { animation: w-hint 5s var(--ease-out) 0.9s both; }
+.js .dock.on.late .blob-tip { animation-delay: 5.3s; }
+@keyframes w-hint { 0% { opacity: 0; transform: translateX(8px); } 12%, 78% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+.blob { position: relative; width: 72px; height: 72px; padding: 0; border: 3px solid var(--night-accent); background: var(--night-2); overflow: hidden; cursor: pointer; border-radius: 44% 56% 52% 48% / 50% 44% 56% 50%; animation: w-morph 9s var(--ease-in-out) infinite; transition: transform var(--dur-short) var(--ease-out); }
+.blob:hover { transform: scale(1.06); }
+.blob:active { transform: scale(0.97); }
+.blob:focus-visible { outline: 2px solid var(--night-accent); outline-offset: 4px; }
+.blob img { display: block; width: 100%; height: 100%; object-fit: cover; }
+@keyframes w-morph { 0%, 100% { border-radius: 44% 56% 52% 48% / 50% 44% 56% 50%; } 33% { border-radius: 58% 42% 46% 54% / 42% 56% 44% 58%; } 66% { border-radius: 48% 52% 60% 40% / 56% 48% 52% 44%; } }
+.chat { display: flex; flex-direction: column; width: 24rem; max-width: 100%; max-height: min(560px, 70vh); background: var(--night-deep); border: 2px solid var(--night-3); box-shadow: 6px 6px 0 var(--night-accent); color: var(--night-ink); }
+.chat-head { display: flex; align-items: center; gap: var(--space-sm); padding: var(--space-sm) var(--space-sm) var(--space-sm) var(--space-md); border-bottom: var(--rule-hair) solid var(--night-3); }
+.chat-head img { width: 36px; height: 36px; object-fit: cover; }
+.chat-head div { flex: 1; min-width: 0; }
+.chat-title { font: 700 var(--text-md)/1.1 var(--font-display); text-transform: uppercase; letter-spacing: 0.02em; }
+.chat-title .ai { color: var(--night-accent); }
+.chat-sub { font-size: var(--text-xs); color: var(--night-muted); }
+.chat-x { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; background: transparent; border: 0; color: var(--night-ink); cursor: pointer; transition: background-color var(--dur-short) var(--ease-out); }
+.chat-x:hover { background: var(--night-2); }
+.chat-x:active { background: var(--night-3); }
+.chat-x:focus-visible { outline: 2px solid var(--night-accent); outline-offset: -3px; }
+.chat-x svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.5; }
+.chat-log { list-style: none; margin: 0; padding: var(--space-md); display: flex; flex-direction: column-reverse; gap: var(--space-sm); overflow-y: auto; flex: 1; min-height: 120px; }
+.msg { max-width: 88%; padding: var(--space-sm) var(--space-md); font-size: var(--text-sm); line-height: 1.5; }
+.msg-bot { align-self: flex-start; background: var(--night-2); }
+.msg-me { align-self: flex-end; background: var(--night-accent); color: var(--color-ink); }
+.msg a:not(.btn) { color: var(--night-ink); }
+.msg a:not(.btn):hover { color: var(--night-accent); }
+.msg .btn { margin-top: var(--space-sm); min-height: 44px; }
+.chips { display: flex; flex-wrap: wrap; gap: var(--space-xs); padding: 0 var(--space-md) var(--space-sm); }
+.chip { min-height: 44px; padding: 0 var(--space-sm); background: transparent; border: 1px solid var(--night-3); color: var(--night-ink); font: 500 var(--text-sm)/1.2 var(--font-body); cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out); }
+.chip:hover { background: var(--night-2); border-color: var(--night-muted); }
+.chip:active { background: var(--night-3); }
+.chip:focus-visible { outline: 2px solid var(--night-accent); outline-offset: 2px; }
+.chat-form { display: flex; gap: var(--space-xs); padding: var(--space-sm) var(--space-md) var(--space-md); border-top: var(--rule-hair) solid var(--night-3); }
+.chat-input { flex: 1; min-width: 0; min-height: 44px; padding: 0 var(--space-sm); background: var(--night); border: 2px solid var(--night-3); border-radius: 0; color: var(--night-ink); font: 400 var(--text-md)/1.2 var(--font-body); }
+.chat-input::placeholder { color: var(--night-muted); }
+.chat-input { caret-color: var(--night-accent); }
+.chat-input:focus-visible { outline: 2px solid var(--night-accent); outline-offset: 0; }
+.chat-send { min-height: 44px; }
+
+@media (max-width: 40rem) {
+  .w-links { margin-left: 0; }
+  .w-colophon { padding-bottom: 104px; }
+  .js .dock { left: 12px; right: 12px; bottom: 12px; }
+  .chat { width: 100%; max-height: 72vh; }
+  .blob { width: 56px; height: 56px; }
+}
+
+
+@media (max-width: 60rem) {
+  :root { --gutter: 24px; }
+  .r-hero, .m-row, .m-more { grid-template-columns: minmax(0, 1fr); }
+  .m-head .lbl { display: none; }
+  .m-more-in { grid-column: 1; }
+  .tk-grid { grid-template-columns: minmax(0, 1fr); }
+  .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 40rem) {
+  :root { --gutter: 16px; --gap-columns: 16px; }
+  .facts { grid-template-columns: minmax(0, 1fr); }
+  .colbtn span { display: none; }
+  .cell i { width: 16px; height: 16px; }
+}
+@media print {
+  :root { --night: oklch(99% 0.005 80); --night-deep: oklch(99% 0.005 80); --night-2: oklch(95% 0.005 80); --night-3: oklch(75% 0.006 80); --night-ink: oklch(18% 0.005 270); --night-muted: oklch(35% 0.005 270); }
+  .welcome { background-image: none; }
+  .w-head nav, .r-acts .row, .r-cta, .w-colophon { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; transition-delay: 0s !important; } }
+</style>
+</helmet>
+<div class="{{rootClass}}">
+  <header class="w-head">
+    <a class="wordmark" href="I-Welcome.dc.html" aria-label="Ian Wilson, home">Ian Wilson</a>
+    <nav aria-label="Primary" class="w-links">
+      <a href="I-Work.dc.html">The work</a>
+      <a href="I-Resume.dc.html" aria-current="page">Resume</a>
+      <a href="I-Contact.dc.html">Say hello</a>
+    </nav>
+  </header>
+
+  <main id="main" class="{{mainClass}}">
+    <section class="wrap r-hero" aria-labelledby="r-h">
+      <div>
+        <h1 id="r-h">Ian Wilson</h1>
+        <p class="lead">UX and service designer, product expert and engineer.</p>
+      </div>
+      <div class="r-acts">
+        <div class="row">
+          <a class="btn btn--primary" href="#">Download PDF</a>
+          <a class="btn btn--ghost" href="#">LinkedIn</a>
+        </div>
+        <p>Kansas City. Open to the right conversation.</p>
+      </div>
+    </section>
+
+    <section class="wrap map-sec" aria-labelledby="map-h">
+      <h2 id="map-h">Eight steps, one career</h2>
+      <p class="sub">Each role is a row, and each orange square is a step of my process that role made me practise. Pick a step to see where I learned it, or a role to read more.</p>
+      <div class="map" role="table" aria-label="Roles and the steps each one used">
+        <div class="m-row m-head" role="row">
+          <span class="lbl" role="columnheader">Role</span>
+          <div class="m-cols" role="columnheader"><button type="button" class="colbtn" aria-pressed="{{c0}}" onClick="{{pick0}}" aria-label="Show roles that used step 1, Discover"><b>01</b><span>Discover</span></button><button type="button" class="colbtn" aria-pressed="{{c1}}" onClick="{{pick1}}" aria-label="Show roles that used step 2, Define"><b>02</b><span>Define</span></button><button type="button" class="colbtn" aria-pressed="{{c2}}" onClick="{{pick2}}" aria-label="Show roles that used step 3, Ideate"><b>03</b><span>Ideate</span></button><button type="button" class="colbtn" aria-pressed="{{c3}}" onClick="{{pick3}}" aria-label="Show roles that used step 4, Validate"><b>04</b><span>Validate</span></button><button type="button" class="colbtn" aria-pressed="{{c4}}" onClick="{{pick4}}" aria-label="Show roles that used step 5, Design and Architect"><b>05</b><span>Design</span></button><button type="button" class="colbtn" aria-pressed="{{c5}}" onClick="{{pick5}}" aria-label="Show roles that used step 6, Build"><b>06</b><span>Build</span></button><button type="button" class="colbtn" aria-pressed="{{c6}}" onClick="{{pick6}}" aria-label="Show roles that used step 7, Ship"><b>07</b><span>Ship</span></button><button type="button" class="colbtn" aria-pressed="{{c7}}" onClick="{{pick7}}" aria-label="Show roles that used step 8, Measure and Iterate"><b>08</b><span>Measure</span></button></div>
+        </div>
+        <sc-for list="{{roles}}" as="r" hint-placeholder-count="6">
+          <div class="{{r.cls}}" role="row">
+            <button type="button" class="rolebtn" onClick="{{r.toggle}}" aria-expanded="{{r.open}}" aria-label="{{r.label}}">
+              <span class="m-row">
+                <span class="who"><span class="yrs">{{r.years}}</span><span class="org">{{r.org}}<span class="chev" aria-hidden="true">{{r.chev}}</span></span><span class="ttl">{{r.title}}</span></span>
+                <span class="m-cols" aria-hidden="true"><span class="{{r.k0}}" style="--d: {{r.d0}}"><i></i></span><span class="{{r.k1}}" style="--d: {{r.d1}}"><i></i></span><span class="{{r.k2}}" style="--d: {{r.d2}}"><i></i></span><span class="{{r.k3}}" style="--d: {{r.d3}}"><i></i></span><span class="{{r.k4}}" style="--d: {{r.d4}}"><i></i></span><span class="{{r.k5}}" style="--d: {{r.d5}}"><i></i></span><span class="{{r.k6}}" style="--d: {{r.d6}}"><i></i></span><span class="{{r.k7}}" style="--d: {{r.d7}}"><i></i></span></span>
+              </span>
+            </button>
+            <sc-if value="{{r.isOpen}}" hint-placeholder-val="{{ false }}">
+              <div class="m-more">
+                <div class="m-more-in">
+                <ul>
+                  <sc-for list="{{r.bullets}}" as="b" hint-placeholder-count="2">
+                    <li><sc-if value="{{b.fill}}" hint-placeholder-val="{{ false }}"><span class="fill">{{b.text}}</span></sc-if><sc-if value="{{b.plain}}" hint-placeholder-val="{{ true }}">{{b.text}}</sc-if></li>
+                  </sc-for>
+                </ul>
+                <button type="button" class="ask" onClick="{{r.ask}}"><img src="/_blob/1f146466e6996a3f61bc272ee5448f59" alt="">Ask Artificial Ian about this role</button>
+                </div>
+              </div>
+            </sc-if>
+          </div>
+        </sc-for>
+      </div>
+    </section>
+
+    <section class="wrap tk" aria-labelledby="tk-h">
+      <h2 id="tk-h">The toolkit, by step</h2>
+      <div class="tk-grid">
+        <div class="tk-card"><p class="rng">01 to 03, Discover to Ideate</p><h3>Shape it</h3><ul class="tags"><li>Contextual research</li><li>Interviews</li><li>Task analysis</li><li>Competitive analysis</li><li>Personas</li><li>Service blueprints</li><li>Product strategy</li><li>Information architecture</li></ul></div>
+        <div class="tk-card"><p class="rng">04 to 05, Validate to Design</p><h3>Make it tangible</h3><ul class="tags"><li>Interaction design</li><li>Wireframing</li><li>Visual design</li><li>Prototyping</li><li>Design systems</li><li>Figma</li><li>Usability testing</li><li>Arduino and Processing</li></ul></div>
+        <div class="tk-card"><p class="rng">06 to 08, Build to Measure</p><h3>Ship and measure it</h3><ul class="tags"><li>TypeScript</li><li>React and Next.js</li><li>Node.js</li><li>GraphQL</li><li>SQL and MongoDB</li><li>Python</li><li>LLMs and AI agents</li><li>D3</li><li>CI, Jest and Git</li></ul></div>
+      </div>
+    </section>
+
+    <section class="wrap facts" aria-label="Education, research, recognition and industries">
+      <div>
+        <h2>Education</h2>
+        <div class="fact"><span class="yrs">2015</span><strong>Georgia Institute of Technology</strong><span>Master’s, Human-Computer Interaction (Industrial Design track)</span></div>
+        <div class="fact"><span class="yrs">2013</span><strong>Iowa State University</strong><span>Bachelor’s, Industrial Design. Minors in General Business and Music Technology</span></div>
+      </div>
+      <div>
+        <h2>Research</h2>
+        <div class="fact"><span class="yrs">2015 to 2021</span><strong>Fjord Makeshop, Chicago</strong><span>Designed and built wearables, IoT devices and environments for clients and internal initiatives.</span></div>
+        <div class="fact"><span class="yrs">2013 to 2015</span><strong>Interactive Product Development Lab, Georgia Tech</strong><span>Soft and hard wearable technology research with Arduino, Intel Edison and Galileo, and Raspberry Pi.</span></div>
+        <div class="fact"><span class="yrs">2013 to 2014</span><strong>Sonification Lab, Georgia Tech</strong><span>Designed and ran user acceptance testing on an accessible fantasy football site for people who are visually impaired.</span></div>
+      </div>
+      <div>
+        <h2>Recognition</h2>
+        <ul class="plain">
+          <li>Transforming Data with Intelligence Best Practice Award</li>
+          <li>Georgia Tech Convergence Innovation Competition, finalist</li>
+          <li>Campus Movie Fest Georgia Tech, Best Picture (2014, 2015)</li>
+          <li>Calphalon Best Process Award</li>
+          <li>President’s Award for Competitive Excellence</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Industries</h2>
+        <ul class="tags"><li>Financial services</li><li>Healthcare</li><li>Government</li><li>Consumer goods</li><li>Communications and media</li><li>Energy and resources</li></ul>
+      </div>
+    </section>
+
+    <section class="wrap r-cta" aria-labelledby="cta-h">
+      <h2 id="cta-h">Seen enough to talk?</h2>
+      <a class="btn btn--primary" href="I-Contact.dc.html">Say hello</a>
+    </section>
+  </main>
+
+  <footer class="w-colophon">
+    <p>© 2026 Ian Wilson, Kansas City. <a href="#">LinkedIn</a> and <a href="#">GitHub</a>.</p>
+  </footer>
+  <sc-if value="{{chatOpen}}" hint-placeholder-val="{{ false }}">
+    <button type="button" class="scrim" tabindex="-1" aria-label="Close the chat" onClick="{{closeChat}}"></button>
+  </sc-if>
+  <div class="{{dockClass}}">
+    <sc-if value="{{chatOpen}}" hint-placeholder-val="{{ false }}">
+      <section class="chat" onKeyDown="{{chatKey}}" aria-label="Artificial Ian, an AI that answers questions about Ian’s work">
+        <header class="chat-head">
+          <img src="/_blob/1f146466e6996a3f61bc272ee5448f59" alt="">
+          <div><p class="chat-title"><span class="ai">A</span>rtificial <span class="ai">I</span>an</p><p class="chat-sub">An AI that knows Ian’s work. It isn’t Ian. Sample answers for now.</p></div>
+          <button type="button" class="chat-x" onClick="{{toggleChat}}" aria-label="Close the chat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5 L19 19 M19 5 L5 19"/></svg></button>
+        </header>
+        <ol class="chat-log" aria-live="polite">
+          <sc-for list="{{msgs}}" as="m" hint-placeholder-count="2">
+            <li class="{{m.cls}}">
+              <p>{{m.text}}</p>
+              <sc-if value="{{m.link}}" hint-placeholder-val="{{ false }}"><p><a href="I-Resume.dc.html">See where Ian learned each step</a></p></sc-if>
+              <sc-if value="{{m.cta}}" hint-placeholder-val="{{ false }}"><a class="btn btn--primary" href="I-Contact.dc.html">Say hello</a></sc-if>
+            </li>
+          </sc-for>
+        </ol>
+        <div class="chips">
+          <sc-for list="{{chips}}" as="c" hint-placeholder-count="3">
+            <button type="button" class="chip" onClick="{{c.ask}}">{{c.q}}</button>
+          </sc-for>
+        </div>
+        <form class="chat-form" onSubmit="{{send}}">
+          <input class="chat-input" type="text" value="{{draft}}" onInput="{{onDraft}}" placeholder="Ask about Ian’s work" aria-label="Ask a question about Ian's work" autocomplete="off">
+          <button type="submit" class="btn btn--primary chat-send">Ask</button>
+        </form>
+      </section>
+    </sc-if>
+    <div class="blob-row">
+      <span class="blob-tip" aria-hidden="true">Ask Artificial Ian</span>
+      <button type="button" class="blob" onClick="{{toggleChat}}" aria-expanded="{{chatOpenStr}}" aria-label="Ask Artificial Ian, an AI, about Ian’s work"><img src="/_blob/1f146466e6996a3f61bc272ee5448f59" alt=""></button>
+    </div>
+  </div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2600}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.STEPS = ["Discover", "Define", "Ideate", "Validate", "Design & Architect", "Build", "Ship", "Measure & Iterate"];
+    this.R = [{"years": "2023 to now", "org": "Thrivent", "title": "Staff Engineer", "steps": ["Define", "Design & Architect", "Build", "Ship", "Measure & Iterate"], "bullets": ["[Scope: what you own and lead, in one line]", "[A launch you led, and what changed because of it]", "[How you raise the bar: mentoring, architecture, standards]"]}, {"years": "[year] to now", "org": "EnContext", "title": "Founder", "steps": ["Discover", "Define", "Ideate", "Validate", "Design & Architect", "Build", "Ship", "Measure & Iterate"], "bullets": ["Building Arcs: [one line on what it is and who it helps]", "Running product, design and engineering end to end", "[A milestone: first users, pilot, or launch]"]}, {"years": "2022 to 2023", "org": "dscout", "title": "Lead Software Developer", "steps": ["Define", "Design & Architect", "Build", "Ship"], "bullets": ["Led the core product development team through major feature launches", "Started a new AI-enabled analysis product"]}, {"years": "2021 to 2022", "org": "Thrivent", "title": "Senior Creative Technologist", "steps": ["Discover", "Define", "Ideate", "Validate", "Design & Architect"], "bullets": ["Led the definition and prototyping of a new post-login tech stack, environment and experience"]}, {"years": "2015 to 2021", "org": "Fjord / Accenture", "title": "Senior User Experience Designer", "steps": ["Discover", "Define", "Ideate", "Validate", "Design & Architect", "Measure & Iterate"], "bullets": ["Co-led teams delivering design, innovation and strategy for clients in healthcare, hospitality, consumer products, energy, insurance and finance", "Conducted UX research, wireframing and prototyping", "Fjord Chicago’s data and design ambassador", "Physical prototyping lead for Fjord Makeshop"]}, {"years": "2014", "org": "Epic", "title": "User Experience Design Intern", "steps": ["Discover", "Ideate", "Design & Architect"], "bullets": ["Managed a project team of interns and full-time staff on an information visualization system", "Helped shift Epic’s UX capability from visual design toward design-led innovation"]}];
+    this.state = { step: -1, open: 0, chatOpen: false, draft: '', msgs: [{ from: 'bot', text: 'Hi, I\u2019m Artificial Ian, an AI that knows Ian\u2019s work. Ask how he works, what he\u2019s building, or about any project.' }] };
+    this.CHIPS = ['What does Ian do?', 'Tell me about Fjord', 'Tell me about dscout'];
+  }
+  answer(q) {
+    const t = q.toLowerCase();
+    const P = [['cobrowsing', 'Cobrowsing experience', 'Thrivent'], ['money canvas', 'Money Canvas growth', 'Thrivent'], ['piping', 'Piping', 'dscout'], ['pursuit of excellence', 'Pursuit of Excellence', 'Fjord'], ['nucleon', 'Nucleon', 'Fjord']];
+    const p = P.find((x) => t.indexOf(x[0]) >= 0);
+    if (p) {
+      return { text: p[1] + ' was Ian\u2019s work at ' + p[2] + '. I only have the outline so far; the full story is on its way. Ian is happy to walk you through it himself.', cta: true };
+    }
+    if (/creative technologist/.test(t)) {
+      return { text: 'From 2021 to 2022 Ian was a senior creative technologist at Thrivent, where he led the definition and prototyping of a new post-login tech stack, environment and experience.' };
+    }
+    if (/thrivent|skunkworks/.test(t)) {
+      return { text: 'At Thrivent, Ian is a staff engineer doing skunkworks innovation. The specifics are his to share, so this one is best asked directly.', cta: true };
+    }
+    if (/encontext|arcs/.test(t)) {
+      return { text: 'EnContext is Ian\u2019s company, building the future of cross-disciplinary collaboration. Arcs is the project he\u2019s actively building there.' };
+    }
+    if (/dscout/.test(t)) {
+      return { text: 'From 2022 to 2023 Ian was lead software developer at dscout. He led the core product development team through major feature launches and started a new AI-enabled analysis product.' };
+    }
+    if (/fjord|accenture|makeshop/.test(t)) {
+      return { text: 'From 2015 to 2021 Ian was a senior UX designer at Fjord, part of Accenture. He co-led design, innovation and strategy work for clients in healthcare, hospitality, consumer products, energy, insurance and finance, and led physical prototyping at Fjord Makeshop.' };
+    }
+    if (/epic/.test(t)) {
+      return { text: 'In 2014 Ian was a UX design intern at Epic, where he managed a team of interns and full-time staff on an information visualization system.' };
+    }
+    if (/artificial ian|this site|built you|how were you|how was/.test(t)) {
+      return { text: 'I run on Next.js with Strands agents on Vercel, calling a light model on AWS Bedrock that looks things up in notes on each of Ian\u2019s projects. When I don\u2019t know something, I send you to Ian.' };
+    }
+    if (/who is|what does|what do|background|skills|designer|engineer|ux|service design|product/.test(t)) {
+      return { text: 'Ian is a UX and service designer, a product expert and an engineer. He works the whole loop, from understanding the need to measuring the launch, not one slice of it.' };
+    }
+    if (/hire|hiring|open to|available|role|job|side project|freelance|contract|work with|work together|working together|new work/.test(t)) {
+      return { text: 'Ian takes on a few side projects a year, and he\u2019s always glad to talk about roles where design and engineering meet. The quickest way in is to say hello.', cta: true };
+    }
+    if (/now|current|building|working on/.test(t)) {
+      return { text: 'Right now Ian is doing skunkworks innovation at Thrivent, and building the future of cross-disciplinary collaboration at EnContext.' };
+    }
+    if (/how|process|step|approach|method/.test(t)) {
+      return { text: 'Ian works in eight steps: discover, define, ideate, validate, design and architect, build, ship, then measure and iterate, and what he learns goes back into discovery.', link: true };
+    }
+    return { text: 'I don\u2019t know that one, and I\u2019d rather not guess. The real Ian can answer it himself.', cta: true };
+  }
+  ask(q) {
+    const text = (q || '').trim();
+    if (!text) return;
+    const msgs = this.state.msgs.concat([{ from: 'me', text: text }, Object.assign({ from: 'bot' }, this.answer(text))]);
+    this.setState({ chatOpen: true, draft: '', msgs: msgs });
+    try { window.sessionStorage.setItem('artificial-ian', JSON.stringify(msgs.slice(-40))); } catch (e) {}
+  }
+  loadChat() {
+    try {
+      const m = JSON.parse(window.sessionStorage.getItem('artificial-ian') || 'null');
+      if (Array.isArray(m) && m.length) this.setState({ msgs: m });
+    } catch (e) {}
+  }
+  componentDidMount() { this.loadChat(); }
+  renderVals() {
+    const st = this.state, S = this.STEPS;
+    const v = { mainClass: 'js', rootClass: 'welcome js', dockClass: 'dock on',
+      chatOpen: st.chatOpen,
+      chatOpenStr: st.chatOpen ? 'true' : 'false',
+      toggleChat: () => this.setState({ chatOpen: !st.chatOpen }),
+      closeChat: () => this.setState({ chatOpen: false }),
+      chatKey: (e) => { if (e && e.key === 'Escape') this.setState({ chatOpen: false }); },
+      msgs: st.msgs.slice().reverse().map((m) => ({ text: m.text, cls: 'msg ' + (m.from === 'me' ? 'msg-me' : 'msg-bot'), cta: !!m.cta, link: !!m.link })),
+      chips: this.CHIPS.map((q) => ({ q: q, ask: () => this.ask(q) })),
+      draft: st.draft,
+      onDraft: (e) => this.setState({ draft: e && e.target ? e.target.value : '' }),
+      send: (e) => { if (e && e.preventDefault) e.preventDefault(); this.ask(st.draft); },
+    };
+    for (let i = 0; i < 8; i++) {
+      v['c' + i] = st.step === i ? 'true' : 'false';
+      v['pick' + i] = () => this.setState({ step: st.step === i ? -1 : i });
+    }
+    v.roles = this.R.map((r, ri) => {
+      const has = S.map((s) => r.steps.indexOf(s) >= 0);
+      const isOpen = st.open === ri;
+      const o = {
+        years: r.years, org: r.org, title: r.title,
+        cls: 'm-item' + (st.step >= 0 && !has[st.step] ? ' dim' : ''),
+        open: isOpen ? 'true' : 'false', isOpen: isOpen, chev: isOpen ? '\u2212' : '+',
+        label: r.org + ', ' + r.title + ', ' + r.years + '. Steps: ' + r.steps.join(', ').replace(/&/g, 'and') + '. ' + (isOpen ? 'Hide details' : 'Show details'),
+        toggle: () => this.setState({ open: st.open === ri ? -1 : ri }),
+        ask: () => this.ask('Tell me about Ian\u2019s time at ' + r.org + ' as ' + r.title),
+        bullets: r.bullets.map((b) => ({ text: b.replace(/^\[|\]$/g, ''), fill: b.charAt(0) === '[', plain: b.charAt(0) !== '[' }))
+      };
+      for (let i = 0; i < 8; i++) {
+        o['k' + i] = 'cell' + (has[i] ? ' on' : '') + (st.step === i ? ' hl' : '');
+        o['d' + i] = (ri * 0.08 + i * 0.05).toFixed(2) + 's';
+      }
+      return o;
+    });
+    return v;
+  }
+}
+</script>
+</body>
+</html>
