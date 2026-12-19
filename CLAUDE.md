@@ -18,6 +18,6 @@ Ian Wilson's personal site. Next.js (App Router) + TypeScript + Tailwind CSS on 
 - `content/projects/*.md`, `content/ian.md`: page content and Artificial Ian's retrieval source
 
 ## Commands
-- `npm run dev`, `npm run lint`, `npm run typecheck`, `npm run build`. CI runs the last three.
+- `pnpm dev`, `pnpm lint`, `pnpm typecheck`, `pnpm build`. CI runs the last three. Use pnpm, not npm or yarn.
 
 @AGENTS.md

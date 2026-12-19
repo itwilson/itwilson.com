@@ -4,11 +4,11 @@ Ian Wilson's personal site. Next.js (App Router), TypeScript and Tailwind CSS, h
 
 ## Run it
 
-Needs Node 24 or newer.
+Needs Node 24 or newer and pnpm. The pnpm version is pinned in `package.json`.
 
 ```bash
-npm install
-npm run dev
+pnpm install
+pnpm dev
 ```
 
 Then open http://localhost:3000.
@@ -16,9 +16,9 @@ Then open http://localhost:3000.
 ## Check it
 
 ```bash
-npm run lint
-npm run typecheck
-npm run build
+pnpm lint
+pnpm typecheck
+pnpm build
 ```
 
 CI runs all three on every pull request.
