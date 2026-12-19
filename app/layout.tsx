@@ -1,5 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Archivo, Archivo_Narrow, Oswald } from "next/font/google";
+import { Footer } from "@/components/Footer";
+import { Nav } from "@/components/Nav";
 import "./globals.css";
 
 const oswald = Oswald({
@@ -26,6 +28,8 @@ export const metadata: Metadata = {
   title: "Ian Wilson, from full stack to full process",
   description:
     "Ian Wilson designs experiences and services, shapes products and builds them, from the first question to a measured launch.",
+  // Keep the unfinished site out of search results. Remove at launch.
+  robots: { index: false, follow: false },
 };
 
 export const viewport: Viewport = {
@@ -38,7 +42,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${oswald.variable} ${archivo.variable} ${archivoNarrow.variable}`}
     >
-      <body>{children}</body>
+      <body className="flex flex-col">
+        <Nav />
+        {children}
+        <Footer />
+      </body>
     </html>
   );
 }
