@@ -6,3 +6,10 @@ export function Fill({ children }: { children: React.ReactNode }) {
     </span>
   );
 }
+
+/** Renders text, turning any part in [square brackets] into a placeholder. */
+export function WithFills({ text }: { text: string }) {
+  return text
+    .split(/\[(.+?)\]/)
+    .map((part, i) => (i % 2 ? <Fill key={i}>{part}</Fill> : part));
+}
