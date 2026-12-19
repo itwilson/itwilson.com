@@ -4,10 +4,10 @@ export const steps = [
   { id: "define", name: "Define", short: "Define" },
   { id: "ideate", name: "Ideate", short: "Ideate" },
   { id: "validate", name: "Validate", short: "Validate" },
-  { id: "design", name: "Design and Architect", short: "Design" },
+  { id: "design-architect", name: "Design and Architect", short: "Design" },
   { id: "build", name: "Build", short: "Build" },
   { id: "ship", name: "Ship", short: "Ship" },
-  { id: "measure", name: "Measure and Iterate", short: "Measure" },
+  { id: "measure-iterate", name: "Measure and Iterate", short: "Measure" },
 ] as const;
 
 export type StepId = (typeof steps)[number]["id"];

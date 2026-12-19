@@ -4,11 +4,12 @@ title: Arcs
 org: EnContext
 order: 3
 featured: false
-role: "[Ian's role]"
+role: "Founder"
 years: "[years]"
 steps: []            # any of: discover, define, ideate, validate, design-architect, build, ship, measure-iterate
-image: "[path to image]"
-oneLine: "[What it is, who it was for, and what changed, in a line]"
+image: "[path to image]"   # a file in public/, such as /projects/nucleon.jpg
+imageAlt: "[What the image shows]"
+oneLine: "Connects design, development and product by pulling their existing data from many sources into one platform."
 shareable: true      # set false for anything Artificial Ian must not discuss in detail
 ---
 
@@ -17,11 +18,12 @@ shareable: true      # set false for anything Artificial Ian must not discuss in
 ## The problem
 [Who had the problem, and why it mattered.]
 
-## What Ian did
-[His part, step by step. Name the steps from his process where they fit.]
+## What I did
+[Your part, step by step. Name the steps from your process where they fit.]
 
 ## What changed
-[The outcome. Only real, verifiable results; no invented numbers.]
+The vision and direction are set. Arcs is now moving into design and validation.
 
-## What Ian would tell you about it
+## Notes for Artificial Ian
+<!-- Not shown on the site. -->
 [Anything worth Artificial Ian knowing: lessons, tradeoffs, what he'd do differently.]

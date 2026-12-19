@@ -18,7 +18,7 @@ export const roles: Role[] = [
     years: "2023 to now",
     org: "Thrivent",
     title: "Staff Engineer",
-    steps: ["define", "design", "build", "ship", "measure"],
+    steps: ["define", "design-architect", "build", "ship", "measure-iterate"],
     bullets: [
       "Led end-to-end development and launch of the public Money Canvas Growth experience, with A/B/C-tested variations that strongly increased engagement and qualified conversions",
       "Now on a skunkworks team exploring the future of digital planning",
@@ -35,10 +35,10 @@ export const roles: Role[] = [
       "define",
       "ideate",
       "validate",
-      "design",
+      "design-architect",
       "build",
       "ship",
-      "measure",
+      "measure-iterate",
     ],
     bullets: [
       "Building Arcs, which connects design, development and product by pulling their existing data from many sources into one platform for collaboration, documentation and project management",
@@ -51,7 +51,7 @@ export const roles: Role[] = [
     years: "2022 to 2023",
     org: "dscout",
     title: "Lead Software Developer",
-    steps: ["define", "design", "build", "ship"],
+    steps: ["define", "design-architect", "build", "ship"],
     bullets: [
       "Led the core product development team through major feature launches",
       "Started a new AI-enabled analysis product",
@@ -62,7 +62,7 @@ export const roles: Role[] = [
     years: "2021 to 2022",
     org: "Thrivent",
     title: "Senior Creative Technologist",
-    steps: ["discover", "define", "ideate", "validate", "design"],
+    steps: ["discover", "define", "ideate", "validate", "design-architect"],
     bullets: [
       "Led the definition and prototyping of a new post-login tech stack, environment and experience",
     ],
@@ -72,7 +72,7 @@ export const roles: Role[] = [
     years: "2015 to 2021",
     org: "Fjord / Accenture",
     title: "Senior User Experience Designer",
-    steps: ["discover", "define", "ideate", "validate", "design", "measure"],
+    steps: ["discover", "define", "ideate", "validate", "design-architect", "measure-iterate"],
     bullets: [
       "Co-led teams delivering design, innovation and strategy for clients in healthcare, hospitality, consumer products, energy, insurance and finance",
       "Conducted UX research, wireframing and prototyping",
@@ -85,7 +85,7 @@ export const roles: Role[] = [
     years: "2014",
     org: "Epic",
     title: "User Experience Design Intern",
-    steps: ["discover", "ideate", "design"],
+    steps: ["discover", "ideate", "design-architect"],
     bullets: [
       "Managed a project team of interns and full-time staff on an information visualization system",
       "Helped shift Epic’s UX capability from visual design toward design-led innovation",
