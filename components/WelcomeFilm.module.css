@@ -208,7 +208,8 @@ body:has(.stage[data-scene="7"]) {
   opacity: 0;
   transition:
     transform 1.1s var(--ease-in-out),
-    opacity 0.4s;
+    /* Stays until the photo covers it. */
+    opacity 0.4s 1s;
 }
 .portrait {
   position: absolute;
