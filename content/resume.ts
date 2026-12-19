@@ -20,14 +20,14 @@ export const roles: Role[] = [
     title: "Staff Engineer",
     steps: ["define", "design", "build", "ship", "measure"],
     bullets: [
-      "[Scope: what you own and lead, in one line]",
-      "[A launch you led, and what changed because of it]",
-      "[How you raise the bar: mentoring, architecture, standards]",
+      "Led end-to-end development and launch of the public Money Canvas Growth experience, with A/B/C-tested variations that strongly increased engagement and qualified conversions",
+      "Now on a skunkworks team exploring the future of digital planning",
+      "Work hand in hand with design and product to navigate complex environments and launch impactful projects quickly",
     ],
   },
   {
     id: "encontext",
-    years: "[year] to now",
+    years: "2018 to now",
     org: "EnContext",
     title: "Founder",
     steps: [
@@ -41,9 +41,9 @@ export const roles: Role[] = [
       "measure",
     ],
     bullets: [
-      "Building Arcs: [one line on what it is and who it helps]",
+      "Building Arcs, which connects design, development and product by pulling their existing data from many sources into one platform for collaboration, documentation and project management",
       "Running product, design and engineering end to end",
-      "[A milestone: first users, pilot, or launch]",
+      "Set the vision and direction for Arcs, now moving into design and validation",
     ],
   },
   {
