@@ -25,5 +25,5 @@
   --shadow-card: 6px 6px 0 var(--color-ink);
   --tracking-display: -0.005em; --display-weight: 700;
   --night: oklch(27% 0.006 270); --night-deep: oklch(21% 0.008 270); --night-2: oklch(33% 0.008 270); --night-3: oklch(42% 0.008 270);
-  --night-ink: oklch(95% 0.006 80); --night-muted: oklch(80% 0.008 80); --night-accent: oklch(70% 0.21 40);
+  --night-ink: oklch(95% 0.006 80); --night-muted: oklch(80% 0.008 80); --night-accent: oklch(70% 0.21 40); --night-error: oklch(76% 0.14 27);
 }

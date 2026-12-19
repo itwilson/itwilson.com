@@ -13,6 +13,10 @@ pnpm dev
 
 Then open http://localhost:3000.
 
+## Set up the contact form
+
+Messages are sent through [Resend](https://resend.com). Copy `.env.example` to `.env.local`, fill it in, and set the same variables in Vercel. Without them the form shows its "didn't send" message.
+
 ## Check it
 
 ```bash

@@ -40,6 +40,7 @@
   --color-night-ink: var(--night-ink);
   --color-night-muted: var(--night-muted);
   --color-night-accent: var(--night-accent);
+  --color-night-error: var(--night-error);
   --color-ink: var(--color-ink);
 
   --font-display: var(--font-display);
