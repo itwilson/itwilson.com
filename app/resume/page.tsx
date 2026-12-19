@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { CallToAction } from "@/components/CallToAction";
 import { Fill } from "@/components/Fill";
 import { StepMap } from "@/components/StepMap";
 import { links } from "@/content/links";
@@ -145,17 +145,7 @@ export default function Resume() {
         </FactColumn>
       </section>
 
-      <section
-        aria-labelledby="talk-title"
-        className={`${wrap} flex flex-wrap items-end justify-between gap-lg border-t border-night-3 py-3xl print:hidden`}
-      >
-        <h2 id="talk-title" className="max-w-[14ch]">
-          Seen enough to talk?
-        </h2>
-        <Link href="/contact" className="btn btn--primary">
-          Say hello
-        </Link>
-      </section>
+      <CallToAction title="Seen enough to talk?" />
     </main>
   );
 }

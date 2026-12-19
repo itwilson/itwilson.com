@@ -29,8 +29,14 @@ export function Nav() {
           <Link
             key={href}
             href={href}
-            aria-current={pathname === href ? "page" : undefined}
-            className="inline-flex min-h-[44px] items-center whitespace-nowrap hover:text-night-accent hover:underline active:translate-y-[1px] aria-[current=page]:text-night-accent"
+            aria-current={
+              pathname === href
+                ? "page"
+                : pathname.startsWith(`${href}/`)
+                  ? "true"
+                  : undefined
+            }
+            className="inline-flex min-h-[44px] items-center whitespace-nowrap hover:text-night-accent hover:underline active:translate-y-[1px] aria-[current]:text-night-accent"
           >
             {label}
           </Link>
