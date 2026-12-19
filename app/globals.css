@@ -16,6 +16,20 @@
   --breakpoint-md: 60rem;
   --font-weight-medium: 500;
   --font-weight-bold: 700;
+
+  --animate-pop: pop 0.5s var(--ease-out) both;
+
+  @keyframes pop {
+    0% {
+      transform: scale(0.28);
+    }
+    60% {
+      transform: scale(1.15);
+    }
+    100% {
+      transform: none;
+    }
+  }
 }
 
 @theme inline reference {
@@ -44,6 +58,7 @@
   --text-display: var(--text-display);
   --tracking-display: var(--tracking-display);
 
+  --spacing-0: 0px;
   --spacing-3xs: var(--space-3xs);
   --spacing-2xs: var(--space-2xs);
   --spacing-xs: var(--space-xs);
@@ -158,6 +173,11 @@
   }
 }
 
+/* Keeps an element's colours in print, where browsers drop backgrounds by default. */
+@utility print-color-exact {
+  print-color-adjust: exact;
+}
+
 @layer components {
   .btn {
     display: inline-flex;
@@ -194,6 +214,20 @@
     transform: translateY(3px);
     box-shadow: 0 0 0 var(--color-accent-deep);
   }
+
+  .btn--ghost {
+    color: var(--night-ink);
+    border: 2px solid var(--night-3);
+    transition: background-color var(--dur-short) var(--ease-out);
+  }
+
+  .btn--ghost:hover {
+    background: var(--night-2);
+  }
+
+  .btn--ghost:active {
+    background: var(--night-3);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -204,5 +238,22 @@
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     transition-delay: 0s !important;
+  }
+}
+
+/* Print in black on white. */
+@media print {
+  :root {
+    color-scheme: light;
+    --night: oklch(99% 0.005 80);
+    --night-deep: oklch(99% 0.005 80);
+    --night-2: oklch(95% 0.005 80);
+    --night-3: oklch(75% 0.006 80);
+    --night-ink: oklch(18% 0.005 270);
+    --night-muted: oklch(35% 0.005 270);
+  }
+
+  body {
+    background-image: none;
   }
 }

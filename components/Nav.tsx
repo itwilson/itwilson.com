@@ -23,7 +23,7 @@ export function Nav() {
       </Link>
       <nav
         aria-label="Primary"
-        className="flex flex-wrap gap-x-md text-sm font-medium sm:ml-auto sm:gap-x-xl"
+        className="flex flex-wrap gap-x-md text-sm font-medium sm:ml-auto sm:gap-x-xl print:hidden"
       >
         {links.map(({ href, label }) => (
           <Link

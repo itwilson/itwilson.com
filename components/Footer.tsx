@@ -1,7 +1,4 @@
-const links = {
-  linkedin: "https://www.linkedin.com/in/ian-thomas-wilson/",
-  github: "https://github.com/itwilson",
-};
+import { links } from "@/content/links";
 
 function FooterLink({ href, children }: { href: string; children: string }) {
   return (
@@ -17,7 +14,7 @@ function FooterLink({ href, children }: { href: string; children: string }) {
 
 export function Footer() {
   return (
-    <footer className="border-t border-night-3 bg-night-deep px-gutter py-xl text-sm text-night-muted">
+    <footer className="print:hidden border-t border-night-3 bg-night-deep px-gutter py-xl text-sm text-night-muted">
       <p>
         © 2026 Ian Wilson, Kansas City.{" "}
         <FooterLink href={links.linkedin}>LinkedIn</FooterLink> and{" "}
