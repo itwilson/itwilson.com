@@ -73,7 +73,11 @@ export async function POST(request: Request) {
 
   const { RESEND_API_KEY, CONTACT_TO, CONTACT_FROM } = process.env;
   if (!RESEND_API_KEY || !CONTACT_TO) {
-    console.error("Contact form: set RESEND_API_KEY and CONTACT_TO");
+    const missing = [
+      !RESEND_API_KEY && "RESEND_API_KEY",
+      !CONTACT_TO && "CONTACT_TO",
+    ].filter(Boolean);
+    console.error(`Contact form: missing ${missing.join(" and ")}`);
     return fail(503);
   }
 
