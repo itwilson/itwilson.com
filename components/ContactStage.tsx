@@ -1,4 +1,5 @@
 import type { CSSProperties } from "react";
+import { Rocket } from "@/components/Rocket";
 import styles from "./ContactStage.module.css";
 
 export type StageLevel = 0 | 1 | 2 | 3 | 4;
@@ -73,27 +74,7 @@ export function ContactStage({ level }: { level: StageLevel }) {
           </svg>
           <span className={styles.ground} />
           <div className={styles.rocket}>
-            <svg viewBox="0 0 100 220">
-              <g className={styles.flame}>
-                <path d="M38 170 C 38 200, 50 220, 50 220 C 50 220, 62 200, 62 170 Z" />
-                <path
-                  className={styles.flameCore}
-                  d="M44 170 C 44 192, 50 206, 50 206 C 50 206, 56 192, 56 170 Z"
-                />
-              </g>
-              <path
-                className={styles.hull}
-                d="M50 4 C 74 30, 80 80, 74 150 L 26 150 C 20 80, 26 30, 50 4 Z"
-              />
-              <path
-                className={styles.metal}
-                d="M50 4 C 60 15, 66 28, 69 40 L 31 40 C 34 28, 40 15, 50 4 Z"
-              />
-              <rect className={styles.window} x="37" y="63" width="26" height="26" />
-              <path className={styles.metal} d="M26 112 L 8 152 L 28 150 Z" />
-              <path className={styles.metal} d="M74 112 L 92 152 L 72 150 Z" />
-              <rect className={styles.metal} x="36" y="150" width="28" height="20" />
-            </svg>
+            <Rocket flameClassName={styles.flame} />
           </div>
           <span className={styles.square} />
           <p className={styles.word}>Sent.</p>
