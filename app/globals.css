@@ -1,0 +1,162 @@
+/* Only scan our own code. Without this Tailwind also reads the prototypes and docs. */
+@import "tailwindcss" source(none);
+@source "../app";
+@source "../components";
+
+@import "../design/tokens.css";
+
+/*
+ * Expose the design tokens as Tailwind utilities (bg-night, text-display, p-lg...).
+ * Values stay in design/tokens.css. Tailwind's own palette and scales are cleared,
+ * so a class outside the design system, such as bg-blue-500, does nothing.
+ */
+@theme {
+  --*: initial;
+  --breakpoint-sm: 40rem;
+  --breakpoint-md: 60rem;
+}
+
+@theme inline reference {
+  --color-night: var(--night);
+  --color-night-deep: var(--night-deep);
+  --color-night-2: var(--night-2);
+  --color-night-3: var(--night-3);
+  --color-night-ink: var(--night-ink);
+  --color-night-muted: var(--night-muted);
+  --color-night-accent: var(--night-accent);
+  --color-ink: var(--color-ink);
+
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-outlier: var(--font-outlier);
+
+  --text-xs: var(--text-xs);
+  --text-sm: var(--text-sm);
+  --text-md: var(--text-md);
+  --text-lg: var(--text-lg);
+  --text-xl: var(--text-xl);
+  --text-lead: var(--text-lead);
+  --text-title: var(--text-title);
+  --text-section: var(--text-section);
+  --text-display-s: var(--text-display-s);
+  --text-display: var(--text-display);
+  --tracking-display: var(--tracking-display);
+
+  --spacing-3xs: var(--space-3xs);
+  --spacing-2xs: var(--space-2xs);
+  --spacing-xs: var(--space-xs);
+  --spacing-sm: var(--space-sm);
+  --spacing-md: var(--space-md);
+  --spacing-lg: var(--space-lg);
+  --spacing-xl: var(--space-xl);
+  --spacing-2xl: var(--space-2xl);
+  --spacing-3xl: var(--space-3xl);
+  --spacing-4xl: var(--space-4xl);
+  --spacing-gutter: var(--gutter);
+  --spacing-columns: var(--gap-columns);
+  --container-page: var(--container);
+
+  --ease-out: var(--ease-out);
+  --ease-in: var(--ease-in);
+  --ease-in-out: var(--ease-in-out);
+  --ease-launch: var(--ease-launch);
+  --transition-duration-micro: var(--dur-micro);
+  --transition-duration-short: var(--dur-short);
+  --transition-duration-long: var(--dur-long);
+}
+
+/* next/font serves the families under generated names, set on <html> in layout.tsx. */
+:root {
+  --font-display: var(--font-oswald), ui-sans-serif, sans-serif;
+  --font-body: var(--font-archivo), ui-sans-serif, sans-serif;
+  --font-outlier: var(--font-archivo-narrow), ui-sans-serif, sans-serif;
+}
+
+@media (max-width: 60rem) {
+  :root {
+    --gutter: 24px;
+  }
+}
+
+@media (max-width: 40rem) {
+  :root {
+    --gutter: 16px;
+    --gap-columns: 16px;
+  }
+}
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+  }
+
+  html {
+    scrollbar-color: var(--night-3) var(--night);
+  }
+
+  body {
+    min-height: 100dvh;
+    background-color: var(--night);
+    background-image: radial-gradient(
+      color-mix(in oklab, var(--night-ink) 9%, transparent) 1px,
+      transparent 1.2px
+    );
+    background-size: 22px 22px;
+    color: var(--night-ink);
+    font-family: var(--font-body);
+    font-size: var(--text-md);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: var(--display-weight);
+    font-synthesis: none;
+    letter-spacing: var(--tracking-display);
+    line-height: 1.04;
+    text-transform: uppercase;
+    overflow-wrap: break-word;
+    text-wrap: balance;
+  }
+
+  h1 {
+    font-size: var(--text-display);
+  }
+
+  h2 {
+    font-size: var(--text-section);
+  }
+
+  h3 {
+    font-size: var(--text-title);
+    line-height: 1.1;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background: color-mix(in oklab, var(--night-accent) 35%, transparent);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--night-accent);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+  }
+}
