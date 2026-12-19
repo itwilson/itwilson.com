@@ -17,7 +17,7 @@ Ian Wilson's personal site, rebuilt from scratch. It has two jobs: promote Ian f
 | Hosting | Vercel |
 | Artificial Ian | Strands agent behind a Next.js route, a light model on AWS Bedrock, retrieval (RAG) over one document per project |
 | Fonts | `next/font/google`: Oswald 700, Archivo 400/500 (+ italic 400), Archivo Narrow 500 |
-| Styling | CSS with the tokens in `design/tokens.css` (CSS Modules or plain global CSS; no utility framework needed) |
+| Styling | Tailwind CSS, using only the tokens in `design/tokens.css` |
 
 Ian's email and phone number must never appear on the site, in the page source, or in Artificial Ian's knowledge base. Contact goes through the form only.
 
