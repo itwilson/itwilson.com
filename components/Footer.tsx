@@ -14,7 +14,8 @@ function FooterLink({ href, children }: { href: string; children: string }) {
 
 export function Footer() {
   return (
-    <footer className="print:hidden border-t border-night-3 bg-night-deep px-gutter py-xl text-sm text-night-muted">
+    // On phones the extra space below keeps the links clear of Artificial Ian.
+    <footer className="border-t border-night-3 bg-night-deep px-gutter pt-xl pb-[104px] text-sm text-night-muted sm:pb-xl print:hidden">
       <p>
         © 2026 Ian Wilson, Kansas City.{" "}
         <FooterLink href={links.linkedin}>LinkedIn</FooterLink> and{" "}

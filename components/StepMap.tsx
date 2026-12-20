@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { AskButton } from "@/components/artificial-ian/AskButton";
 import { WithFills } from "@/components/Fill";
 import { StepSquares, stepColumns } from "@/components/StepSquares";
 import type { Role } from "@/content/resume";
@@ -98,13 +99,20 @@ export function StepMap({ roles }: { roles: Role[] }) {
                 id={detailsId}
                 className={`${rowColumns} pb-lg print:grid ${isOpen ? "" : "hidden"}`}
               >
-                <ul className="flex max-w-[64ch] list-disc flex-col gap-xs pl-[1.1em] text-night-muted marker:text-night-accent md:col-start-2">
-                  {role.bullets.map((bullet) => (
-                    <li key={bullet}>
-                      <WithFills text={bullet} />
-                    </li>
-                  ))}
-                </ul>
+                <div className="flex flex-col gap-md md:col-start-2">
+                  <ul className="flex max-w-[64ch] list-disc flex-col gap-xs pl-[1.1em] text-night-muted marker:text-night-accent">
+                    {role.bullets.map((bullet) => (
+                      <li key={bullet}>
+                        <WithFills text={bullet} />
+                      </li>
+                    ))}
+                  </ul>
+                  <AskButton
+                    question={`Tell me about Ian’s time at ${role.org} as ${role.title}`}
+                  >
+                    Ask Artificial Ian about this role
+                  </AskButton>
+                </div>
               </div>
             </li>
           );

@@ -88,6 +88,7 @@
   --font-display: var(--font-oswald), ui-sans-serif, sans-serif;
   --font-body: var(--font-archivo), ui-sans-serif, sans-serif;
   --font-outlier: var(--font-archivo-narrow), ui-sans-serif, sans-serif;
+  --z-chat: 20;
 }
 
 @media (max-width: 60rem) {

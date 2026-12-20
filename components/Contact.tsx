@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useRef, useState, type ComponentProps, type ReactNode } from "react";
+import { OpenChatLink } from "@/components/artificial-ian/OpenChatLink";
 import { ContactStage, type StageLevel } from "@/components/ContactStage";
 import {
   emptyFields,
@@ -231,13 +232,19 @@ export function Contact({ intro }: { intro: ReactNode }) {
                 </div>
 
                 <div className="flex flex-wrap items-center justify-between gap-md pt-xl">
-                  <p
-                    role="status"
-                    className="max-w-[34ch] flex-1 basis-[20ch] text-sm text-night-error"
-                  >
-                    {status === "failed" &&
-                      "That didn’t send. Your note is still here, so please try again."}
-                  </p>
+                  <div className="max-w-[34ch] flex-1 basis-[20ch] text-sm text-night-muted">
+                    <p role="status" className="text-night-error">
+                      {status === "failed" &&
+                        "That didn’t send. Your note is still here, so please try again."}
+                    </p>
+                    {status !== "failed" && (
+                      <p>
+                        Not ready to write?{" "}
+                        <OpenChatLink>Ask Artificial Ian</OpenChatLink> about my
+                        work first.
+                      </p>
+                    )}
+                  </div>
                   <button type="submit" className="btn btn--primary">
                     {status === "sending" ? "Sending" : "Send it"}
                   </button>

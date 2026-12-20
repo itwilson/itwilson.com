@@ -14,7 +14,7 @@ Ian Wilson's personal site. Next.js (App Router) + TypeScript + Tailwind CSS on 
 
 ## Layout
 - `app/`: routes `/`, `/work`, `/work/[slug]`, `/resume`, `/contact`, `/api/artificial-ian`, `/api/contact`
-- `components/`: Nav, Footer, WelcomeFilm, StepRail, StepMap, ArtificialIan (Blob, ChatPanel), ContactStage
+- `components/`: Nav, Footer, WelcomeFilm, StepRail, StepMap, `artificial-ian/` (the docked blob, ChatPanel, AskButton), ContactStage
 - `content/projects/*.md`, `content/ian.md`: page content and Artificial Ian's retrieval source
 
 ## Commands
