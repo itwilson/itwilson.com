@@ -5,7 +5,7 @@ org: Thrivent
 order: 2
 featured: false
 role: "Lead Engineer"
-years: "[years]"
+years: "2024 to 2025"
 steps: [design-architect, build, ship, measure-iterate]            # any of: discover, define, ideate, validate, design-architect, build, ship, measure-iterate
 image: "/projects/money-canvas-growth.jpg"
 imageAlt: "The top of the Money Canvas page. The headline reads “A new relationship with money starts here”, above a button to book a first session."
