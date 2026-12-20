@@ -60,11 +60,13 @@ function toAnswer(reply: Reply, question: string): Answer {
   };
 }
 
-/** Logs the name only: the full error can hold the visitor's question. */
+/** Logs the name and status only: the full error can hold the visitor's question. */
 function logError(error: unknown) {
-  console.error(
-    `Artificial Ian: ${error instanceof Error ? error.name : "unknown error"}`,
-  );
+  const { name = "unknown error", statusCode = "" } = (error ?? {}) as {
+    name?: string;
+    statusCode?: number;
+  };
+  console.error(`Artificial Ian: ${name} ${statusCode}`.trim());
 }
 
 async function* answer(
