@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { AskButton } from "@/components/artificial-ian/AskButton";
 import { WithFills } from "@/components/Fill";
 import { ProjectImage } from "@/components/ProjectImage";
 import type { Project } from "@/lib/projects";
@@ -71,13 +72,19 @@ export function ProjectGrid({ projects }: { projects: Project[] }) {
                 <p className="max-w-[52ch] leading-[1.5] text-night-muted">
                   <WithFills text={project.oneLine} />
                 </p>
-                <Link
-                  href={`/work/${project.slug}`}
-                  aria-label={`Read the story of ${project.title}`}
-                  className="inline-flex min-h-[44px] items-center self-start text-sm underline hover:text-night-accent active:translate-y-[1px]"
-                >
-                  Read the story
-                </Link>
+                <div className="flex flex-wrap items-center gap-x-lg gap-y-xs">
+                  <AskButton
+                    question={`Tell me about ${project.title}`}
+                    about={project.title}
+                  />
+                  <Link
+                    href={`/work/${project.slug}`}
+                    aria-label={`Read the story of ${project.title}`}
+                    className="inline-flex min-h-[44px] items-center text-sm underline hover:text-night-accent active:translate-y-[1px]"
+                  >
+                    Read the story
+                  </Link>
+                </div>
               </div>
             </li>
           );

@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Archivo, Archivo_Narrow, Oswald } from "next/font/google";
+import { ArtificialIan } from "@/components/artificial-ian/ArtificialIan";
 import { Footer } from "@/components/Footer";
 import { Nav } from "@/components/Nav";
 import "./globals.css";
@@ -46,6 +47,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Nav />
         {children}
         <Footer />
+        <ArtificialIan />
       </body>
     </html>
   );

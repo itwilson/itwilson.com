@@ -14,6 +14,11 @@
   --u: min(1cqw, 1.75cqh);
 }
 
+.art {
+  position: absolute;
+  inset: 0;
+}
+
 /* Jump to a scene's final state: before a replay, and for returning visitors. */
 .instant,
 .instant * {
@@ -21,7 +26,7 @@
   animation: none !important;
 }
 @media (prefers-reduced-motion: no-preference) {
-  .instant .stage[data-scene="9"] .portrait {
+  .instant .stage[data-scene="9"] :is(.portrait, .halo) {
     animation: morph 9s var(--ease-in-out) infinite !important;
   }
 }
@@ -295,9 +300,64 @@ body:has(.stage[data-scene="7"]) {
   font-weight: 500;
   color: var(--night-accent);
 }
+.caption span {
+  display: block;
+  padding-top: var(--space-2xs);
+  font-size: var(--text-sm);
+  color: var(--night-muted);
+}
 .stage[data-scene="9"] .caption {
   opacity: 1;
   transition-delay: 3.6s;
+}
+
+/* The portrait and its caption open the chat. An outline grows around them on hover. */
+.halo {
+  position: absolute;
+  z-index: 3;
+  left: calc(var(--cx) - 15 * var(--u));
+  top: calc(var(--cy) - 15 * var(--u));
+  width: calc(30 * var(--u));
+  aspect-ratio: 1;
+  border: 2px solid var(--night-accent);
+  border-radius: 44% 56% 52% 48% / 50% 44% 56% 50%;
+  opacity: 0;
+  transform: scale(0.96);
+  transition:
+    opacity var(--dur-short) var(--ease-out),
+    transform 0.35s var(--ease-out);
+}
+.stage[data-scene="9"] .halo {
+  animation: morph 9s var(--ease-in-out) 4.2s infinite;
+}
+.portraitButton {
+  position: absolute;
+  z-index: 5;
+  left: calc(var(--cx) - 17 * var(--u));
+  top: calc(var(--cy) - 16 * var(--u));
+  width: calc(34 * var(--u));
+  height: calc(39 * var(--u));
+  cursor: pointer;
+  visibility: hidden;
+}
+.stage[data-scene="9"] .portraitButton {
+  visibility: visible;
+  transition: visibility 0s linear 3.6s;
+}
+.portraitButton:focus-visible {
+  outline-offset: 4px;
+}
+.portraitButton:is(:hover, :focus-visible) ~ .art .halo {
+  opacity: 1;
+  transform: scale(1.12);
+}
+.portraitButton:active ~ .art .halo {
+  transform: scale(1.04);
+}
+.portraitButton:is(:hover, :focus-visible) ~ .art .caption span {
+  color: var(--night-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
 
 /* faint field of marks, the possibilities */

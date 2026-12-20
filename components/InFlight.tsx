@@ -1,5 +1,5 @@
 import type { CSSProperties, ReactNode } from "react";
-import { WithFills } from "@/components/Fill";
+import { AskButton } from "@/components/artificial-ian/AskButton";
 import { OffscreenPause } from "@/components/OffscreenPause";
 import { steps, type StepId } from "@/content/steps";
 import styles from "./InFlight.module.css";
@@ -44,13 +44,13 @@ const loopScene = (
   </svg>
 );
 
-/** Text in [square brackets] is still to be supplied, and shows as a placeholder. */
 const cards: {
   title: string;
   org: string;
   line: string;
   step: StepId;
   scene: ReactNode;
+  question: string;
 }[] = [
   {
     title: "Skunkworks innovation",
@@ -58,6 +58,7 @@ const cards: {
     line: "On a skunkworks team exploring the future of digital planning.",
     step: "build",
     scene: hammerScene,
+    question: "What is Ian doing at Thrivent?",
   },
   {
     title: "Arcs",
@@ -65,13 +66,15 @@ const cards: {
     line: "Building the future of cross-disciplinary collaboration. Arcs connects design, development and product by pulling their existing data from many sources into one platform.",
     step: "ideate",
     scene: fanScene,
+    question: "What is EnContext building?",
   },
   {
     title: "Artificial Ian",
     org: "This site",
-    line: "An AI that knows my work and process. [How it’s built, once that’s decided]",
+    line: "An AI that knows my work and process, built with Next.js and the AI SDK on Vercel, running on Claude Haiku 5.5.",
     step: "measure-iterate",
     scene: loopScene,
+    question: "How was Artificial Ian built?",
   },
 ];
 
@@ -79,7 +82,7 @@ const cards: {
 export function InFlight() {
   return (
     <ul className="grid gap-lg md:grid-cols-[minmax(0,5fr)_minmax(0,4fr)_minmax(0,4fr)]">
-      {cards.map(({ title, org, line, step, scene }) => (
+      {cards.map(({ title, org, line, step, scene, question }) => (
         <li
           key={title}
           className="border-2 border-night-3 bg-night text-night-ink"
@@ -96,10 +99,14 @@ export function InFlight() {
               <p className="font-outlier text-sm leading-[1.2] font-medium text-night-accent">
                 {org}
               </p>
-              <p className="leading-[1.5] text-night-muted">
-                <WithFills text={line} />
-              </p>
+              <p className="leading-[1.5] text-night-muted">{line}</p>
               <StepProgress step={step} />
+              <div className="pt-sm">
+                <AskButton
+                  question={question}
+                  about={title === "Artificial Ian" ? "how it was built" : title}
+                />
+              </div>
             </div>
           </OffscreenPause>
         </li>

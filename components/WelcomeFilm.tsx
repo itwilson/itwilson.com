@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { InlineScript } from "@/components/InlineScript";
 import { WelcomeFilmStage } from "@/components/WelcomeFilmStage";
+import { setFilm } from "@/lib/artificial-ian/chat";
 import styles from "./WelcomeFilm.module.css";
 
 const RESET = -1;
@@ -127,6 +128,12 @@ export function WelcomeFilm() {
     observer.observe(filmRef.current!);
     return () => observer.disconnect();
   }, []);
+
+  // Tells the docked Artificial Ian when to stay out of the way.
+  useEffect(() => {
+    setFilm(isInView ? (isEnding ? "ending" : "playing") : null);
+    return () => setFilm(null);
+  }, [isInView, isEnding]);
 
   function control() {
     if (isEnding) {

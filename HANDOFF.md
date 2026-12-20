@@ -235,7 +235,8 @@ The scripted answers in the prototypes (`answer(q)` in each page's script) show 
   - cap tokens per conversation and per reply
   - set a monthly budget on the AI Gateway, which stops requests when it runs out
   - log questions (no personal data) to improve the knowledge base
-- **At launch:** replace the prototype's "Sample answers for now" with an honest line such as "AI answers based on my notes. It can be wrong."
+- **Honesty:** the panel header says it "isn’t Ian, and it can be wrong".
+- **State:** the conversation lives in `lib/artificial-ian/chat.ts`, outside React, so a button on any page can call `ask()`.
 
 ---
 

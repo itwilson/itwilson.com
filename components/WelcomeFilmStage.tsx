@@ -1,5 +1,6 @@
 import Image from "next/image";
 import type { CSSProperties, ReactNode } from "react";
+import { openChat } from "@/lib/artificial-ian/chat";
 import { Rocket } from "@/components/Rocket";
 import styles from "./WelcomeFilm.module.css";
 
@@ -66,173 +67,182 @@ export function WelcomeFilmStage({
 
   return (
     <div
-      role="img"
-      aria-label={description}
       data-scene={scene}
       data-late={isLate || undefined}
       className={styles.stage}
     >
-      {layer(
-        7,
-        stars.map(([left, top]) => (
-          <span key={left} style={{ left: `${left}%`, top: `${top}%` }} />
-        )),
-        styles.stars,
-      )}
+      {/* First, so the styles can reach the portrait behind it. */}
+      <button
+        type="button"
+        onClick={openChat}
+        aria-label="Ask Artificial Ian, an AI, about Ian’s work and process"
+        className={styles.portraitButton}
+      />
+      <div role="img" aria-label={description} className={styles.art}>
+        {layer(
+          7,
+          stars.map(([left, top]) => (
+            <span key={left} style={{ left: `${left}%`, top: `${top}%` }} />
+          )),
+          styles.stars,
+        )}
 
-      {marks.map(([x, y, delay], i) => (
-        <span
-          key={i}
-          className={`${styles.mark} ${i < marks.length - 2 ? styles.outer : ""}`}
-          style={
-            {
-              left: `calc(var(--cx) + ${u(x)})`,
-              top: `calc(50% + ${u(y)})`,
-              "--d": `${delay}s`,
-            } as CSSProperties
-          }
-        />
-      ))}
+        {marks.map(([x, y, delay], i) => (
+          <span
+            key={i}
+            className={`${styles.mark} ${i < marks.length - 2 ? styles.outer : ""}`}
+            style={
+              {
+                left: `calc(var(--cx) + ${u(x)})`,
+                top: `calc(50% + ${u(y)})`,
+                "--d": `${delay}s`,
+              } as CSSProperties
+            }
+          />
+        ))}
 
-      {layer(
-        1,
-        <>
-          <span className={styles.ping} />
-          <span className={`${styles.ping} ${styles.ping2}`} />
-          <span className={`${styles.ping} ${styles.ping3}`} />
-          <span className={styles.lock} />
-        </>,
-      )}
+        {layer(
+          1,
+          <>
+            <span className={styles.ping} />
+            <span className={`${styles.ping} ${styles.ping2}`} />
+            <span className={`${styles.ping} ${styles.ping3}`} />
+            <span className={styles.lock} />
+          </>,
+        )}
 
-      {layer(
-        2,
-        <>
-          <span className={styles.scope} />
-          <span className={`${styles.crop} ${styles.topLeft}`} />
-          <span className={`${styles.crop} ${styles.topRight}`} />
-          <span className={`${styles.crop} ${styles.bottomLeft}`} />
-          <span className={`${styles.crop} ${styles.bottomRight}`} />
-        </>,
-      )}
+        {layer(
+          2,
+          <>
+            <span className={styles.scope} />
+            <span className={`${styles.crop} ${styles.topLeft}`} />
+            <span className={`${styles.crop} ${styles.topRight}`} />
+            <span className={`${styles.crop} ${styles.bottomLeft}`} />
+            <span className={`${styles.crop} ${styles.bottomRight}`} />
+          </>,
+        )}
 
-      {layer(
-        3,
-        <svg className={styles.fan} viewBox="0 0 300 340">
-          {pathEnds.map((end, i) => (
-            <path
-              key={end}
-              pathLength="1"
-              className={end === 100 ? styles.picked : undefined}
-              style={
-                { "--d": `${(0.1 + i * 0.07).toFixed(2)}s` } as CSSProperties
-              }
-              d={`M0 170 C 120 170, 150 ${end}, 260 ${end}`}
-            />
-          ))}
-        </svg>,
-      )}
-
-      {layer(
-        4,
-        <>
-          <span className={styles.base} />
-          <div className={styles.stack}>
-            {blockOffsets.map((offset, i) => (
-              <span
-                key={i}
-                className={`${styles.block} ${i === 2 ? styles.weak : ""}`}
-                style={{ top: u(i * 4), left: u(offset) }}
+        {layer(
+          3,
+          <svg className={styles.fan} viewBox="0 0 300 340">
+            {pathEnds.map((end, i) => (
+              <path
+                key={end}
+                pathLength="1"
+                className={end === 100 ? styles.picked : undefined}
+                style={
+                  { "--d": `${(0.1 + i * 0.07).toFixed(2)}s` } as CSSProperties
+                }
+                d={`M0 170 C 120 170, 150 ${end}, 260 ${end}`}
               />
             ))}
-          </div>
-        </>,
-      )}
+          </svg>,
+        )}
 
-      {layer(
-        5,
-        <div className={styles.orbit}>
-          <div className={`${styles.ring} ${styles.ringOuter}`}>
-            <i />
-            <span className={styles.spin} />
-          </div>
-          <div className={`${styles.ring} ${styles.ringInner}`}>
-            <i />
-            <span className={styles.spin} />
-          </div>
-          <span className={`${styles.label} ${styles.labelLeft}`}>
-            experience
-          </span>
-          <span className={`${styles.label} ${styles.labelRight}`}>system</span>
-        </div>,
-      )}
-
-      {layer(
-        6,
-        <>
-          <span className={styles.anvilFoot} />
-          <span className={styles.anvilWaist} />
-          <span className={styles.anvilTop} />
-          <span className={`${styles.spark} ${styles.sparkLeft}`} />
-          <span className={`${styles.spark} ${styles.sparkRight}`} />
-          <div className={styles.hammer}>
-            <span className={styles.hammerHandle} />
-            <span className={styles.hammerHead} />
-          </div>
-        </>,
-      )}
-
-      {layer(
-        7,
-        <>
-          <span className={styles.ground} />
-          <div className={styles.rocket}>
-            <div className={styles.shake}>
-              <Rocket flameClassName={styles.flame} />
+        {layer(
+          4,
+          <>
+            <span className={styles.base} />
+            <div className={styles.stack}>
+              {blockOffsets.map((offset, i) => (
+                <span
+                  key={i}
+                  className={`${styles.block} ${i === 2 ? styles.weak : ""}`}
+                  style={{ top: u(i * 4), left: u(offset) }}
+                />
+              ))}
             </div>
-          </div>
-          <div className={styles.smoke}>
-            <span style={{ left: 0, width: "46%" }} />
-            <span style={{ left: "30%", bottom: "10%", width: "52%" }} />
-            <span style={{ right: 0, width: "44%" }} />
-          </div>
-        </>,
-      )}
+          </>,
+        )}
 
-      {layer(
-        8,
-        <>
-          <svg className={styles.loop} viewBox="0 0 800 520">
-            <path className={styles.goal} d="M0 340 H800" />
-            <text x="12" y="326">
-              goal
-            </text>
-            <path
-              className={styles.line}
-              pathLength="1"
-              d="M40 470 L140 452 L220 430 L300 404 L380 330 L460 252 L540 182 L620 142 L700 122 C 800 110, 830 270, 700 300 C 580 326, 450 312, 400 260"
-            />
-          </svg>
-          <span className={`${styles.ping} ${styles.pingLate}`} />
-        </>,
-      )}
+        {layer(
+          5,
+          <div className={styles.orbit}>
+            <div className={`${styles.ring} ${styles.ringOuter}`}>
+              <i />
+              <span className={styles.spin} />
+            </div>
+            <div className={`${styles.ring} ${styles.ringInner}`}>
+              <i />
+              <span className={styles.spin} />
+            </div>
+            <span className={`${styles.label} ${styles.labelLeft}`}>
+              experience
+            </span>
+            <span className={`${styles.label} ${styles.labelRight}`}>system</span>
+          </div>,
+        )}
 
-      <span className={styles.idea} />
+        {layer(
+          6,
+          <>
+            <span className={styles.anvilFoot} />
+            <span className={styles.anvilWaist} />
+            <span className={styles.anvilTop} />
+            <span className={`${styles.spark} ${styles.sparkLeft}`} />
+            <span className={`${styles.spark} ${styles.sparkRight}`} />
+            <div className={styles.hammer}>
+              <span className={styles.hammerHandle} />
+              <span className={styles.hammerHead} />
+            </div>
+          </>,
+        )}
 
-      <div className={styles.portrait}>
-        <Image src="/ian/photo.jpg" alt="" fill sizes="480px" loading="eager" />
-        <Image
-          src="/ian/low-poly.jpg"
-          alt=""
-          fill
-          sizes="480px"
-          loading="eager"
-          className={styles.lowPoly}
-        />
-        <span className={styles.scan} />
+        {layer(
+          7,
+          <>
+            <span className={styles.ground} />
+            <div className={styles.rocket}>
+              <div className={styles.shake}>
+                <Rocket flameClassName={styles.flame} />
+              </div>
+            </div>
+            <div className={styles.smoke}>
+              <span style={{ left: 0, width: "46%" }} />
+              <span style={{ left: "30%", bottom: "10%", width: "52%" }} />
+              <span style={{ right: 0, width: "44%" }} />
+            </div>
+          </>,
+        )}
+
+        {layer(
+          8,
+          <>
+            <svg className={styles.loop} viewBox="0 0 800 520">
+              <path className={styles.goal} d="M0 340 H800" />
+              <text x="12" y="326">
+                goal
+              </text>
+              <path
+                className={styles.line}
+                pathLength="1"
+                d="M40 470 L140 452 L220 430 L300 404 L380 330 L460 252 L540 182 L620 142 L700 122 C 800 110, 830 270, 700 300 C 580 326, 450 312, 400 260"
+              />
+            </svg>
+            <span className={`${styles.ping} ${styles.pingLate}`} />
+          </>,
+        )}
+
+        <span className={styles.idea} />
+
+        <span className={styles.halo} />
+        <div className={styles.portrait}>
+          <Image src="/ian/photo.jpg" alt="" fill sizes="480px" loading="eager" />
+          <Image
+            src="/ian/low-poly.jpg"
+            alt=""
+            fill
+            sizes="480px"
+            loading="eager"
+            className={styles.lowPoly}
+          />
+          <span className={styles.scan} />
+        </div>
+        <p className={styles.caption}>
+          <b>A</b>rtificial <b>I</b>an
+          <span>Ask me about my work and how I do it</span>
+        </p>
       </div>
-      <p className={styles.caption}>
-        <b>A</b>rtificial <b>I</b>an
-      </p>
     </div>
   );
 }
