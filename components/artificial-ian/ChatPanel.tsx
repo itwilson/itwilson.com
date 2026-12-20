@@ -148,22 +148,29 @@ export function ChatPanel({ id, onClose }: { id: string; onClose: () => void }) 
         </ol>
       </div>
 
-      <div
-        role="group"
-        aria-label="Suggested questions"
-        className="flex flex-wrap gap-xs px-md pb-sm"
-      >
-        {getSuggestions(pathname).map((question) => (
-          <button
-            key={question}
-            type="button"
-            onClick={() => ask(question)}
-            className="min-h-[44px] cursor-pointer border border-night-3 px-sm text-sm leading-[1.2] font-medium transition-colors duration-short ease-out hover:border-night-muted hover:bg-night-2 active:bg-night-3"
-          >
-            {question}
-          </button>
-        ))}
-      </div>
+      {/* Once a conversation starts, its answers need the room. */}
+      {messages.length === 0 && (
+        <div
+          role="group"
+          aria-label="Suggested questions"
+          className="flex flex-wrap gap-xs px-md pb-sm"
+        >
+          {getSuggestions(pathname).map((question) => (
+            <button
+              key={question}
+              type="button"
+              onClick={() => {
+                // The suggestions are about to go, so keep focus in the panel.
+                inputRef.current?.focus();
+                ask(question);
+              }}
+              className="min-h-[44px] cursor-pointer border border-night-3 px-sm text-sm leading-[1.2] font-medium transition-colors duration-short ease-out hover:border-night-muted hover:bg-night-2 active:bg-night-3"
+            >
+              {question}
+            </button>
+          ))}
+        </div>
+      )}
 
       <form
         onSubmit={send}

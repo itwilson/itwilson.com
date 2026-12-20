@@ -195,7 +195,7 @@ An AI that answers questions about Ian's work and process. It speaks about Ian i
 - **Chat panel:** opens above the blob, 24rem wide (nearly full width on phones, max 72vh tall), with a hard orange shadow. It contains:
   - **Header:** the portrait, "Artificial Ian" (A and I orange), "An AI that knows Ian's work. It isn't Ian." and a close button.
   - **Message log:** newest at the bottom, `aria-live="polite"`.
-  - **Suggested questions:** chips, which differ per page.
+  - **Suggested questions:** chips, which differ per page. They go once the first question is asked, to leave room for the answers.
   - **Input and Ask button.**
 - **Closing:** the close button, Escape, or a click anywhere outside the panel (a transparent full-screen scrim).
 - **Entry points that open the chat with a question already asked:** the In flight cards, the project cards, the resume roles, the portrait at the end of the film, and the contact page link.
