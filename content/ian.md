@@ -42,4 +42,4 @@ Transforming Data with Intelligence Best Practice Award; Georgia Tech Convergenc
 He takes on a few side projects a year, and is always glad to talk about roles where design and engineering meet. He usually replies within a day. The way in is the contact form at /contact.
 
 ## This site
-Artificial Ian runs on Next.js with Strands agents on Vercel, calling a light model on AWS Bedrock with retrieval over notes on each project.
+Artificial Ian runs on Next.js and Vercel. It uses Vercel's AI SDK to ask a light model, Claude Haiku 5.5, and answers only from notes on Ian and each of his projects. When it doesn't know something, it sends people to Ian.

@@ -3,9 +3,10 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
-  // Project pages read these files, so ship them with the server code.
+  // Project pages and Artificial Ian read these files, so ship them with the server code.
   outputFileTracingIncludes: {
     "/work/**": ["./content/projects/*.md"],
+    "/api/artificial-ian": ["./content/**/*.md"],
   },
   turbopack: {
     rules: {

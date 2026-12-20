@@ -15,7 +15,7 @@ Ian Wilson's personal site, rebuilt from scratch. It has two jobs: promote Ian f
 |---|---|
 | App | Next.js (App Router), TypeScript |
 | Hosting | Vercel |
-| Artificial Ian | Strands agent behind a Next.js route, a light model on AWS Bedrock, retrieval (RAG) over one document per project |
+| Artificial Ian | Vercel AI SDK behind a Next.js route, a light model (Claude Haiku 5.5) through Vercel's AI Gateway, with every note in the prompt |
 | Fonts | `next/font/google`: Oswald 700, Archivo 400/500 (+ italic 400), Archivo Narrow 500 |
 | Styling | Tailwind CSS, using only the tokens in `design/tokens.css` |
 
@@ -31,7 +31,7 @@ CLAUDE.md                      starter instructions for the repo
 design/tokens.css              every colour, size, space, easing and font token
 design/prototype/*.dc.html     the four approved pages, working prototypes (see 2.1)
 design/assets/                 portrait photo and Ian's low-poly portrait (placeholders, see 9)
-content/projects/*.md          one RAG source document per project (stubs to fill)
+content/projects/*.md          one source document per project (stubs to fill)
 content/artificial-ian/        the agent's instructions and its answer contract
 ```
 
@@ -218,22 +218,22 @@ type Answer = {
 ```
 
 **When `cta` is set:**
-- The agent doesn't know something, or retrieval comes back thin (set a similarity threshold). Don't rely only on the model choosing to say so.
+- The notes don't cover the question, or the reply names no source. Fixed rules in `lib/artificial-ian/rules.ts` also catch set topics, so it doesn't rely only on the model choosing to say so.
 - The question is about hiring or working together.
 - The details are Ian's to share, such as internal Thrivent specifics.
 
 The scripted answers in the prototypes (`answer(q)` in each page's script) show the intended voice and coverage. Use them as test cases.
 
 ### 6.3 Knowledge base
-- One markdown file per project in `content/projects/` (stubs provided), plus `ian.md` (who he is, roles, process, what he's open to). Index them for retrieval.
-- Keep email, phone, home address and anything private out of every file. Add a Bedrock Guardrail as a backstop for personal data and off-topic requests.
+- One markdown file per project in `content/projects/` (stubs provided), plus `ian.md` (who he is, roles, process, what he's open to). They are small enough to send whole with each question, so there is no index.
+- Keep email, phone, home address and anything private out of every file. The route also checks each reply for contact details before sending it.
 
 ### 6.4 Route and cost controls
 - **Route:** `POST /api/artificial-ian` with `{ messages }`, streaming the response.
 - **Cost controls:**
   - rate-limit per IP on the Vercel route
   - cap tokens per conversation and per reply
-  - set a monthly budget alarm on Bedrock
+  - set a monthly budget on the AI Gateway, which stops requests when it runs out
   - log questions (no personal data) to improve the knowledge base
 - **At launch:** replace the prototype's "Sample answers for now" with an honest line such as "AI answers based on my notes. It can be wrong."
 
@@ -294,6 +294,6 @@ The included photo and low-poly image are placeholders Ian provided.
 2. Resume and The work: static content from `content/`, the step map component (shared), filters.
 3. Contact page with the stage component and `/api/contact`.
 4. The welcome film as a self-contained client component, with reduced-motion and returning-visitor handling.
-5. Artificial Ian: UI with scripted answers first (port the prototype's `answer()`), then the Strands/Bedrock route with RAG and the answer contract.
+5. Artificial Ian: UI with scripted answers first (port the prototype's `answer()`), then the AI SDK route and the answer contract.
 6. Page transitions (optional): use the View Transitions API so the orange square carries from page to page.
 7. Link preview image (low-poly portrait plus headline), orange-square favicon, page titles and descriptions (see each prototype's `<title>` and meta description).
