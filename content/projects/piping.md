@@ -5,7 +5,7 @@ org: dscout
 order: 4
 featured: false
 role: "Lead Developer"
-years: "[years]"
+years: "2022 to 2023"
 steps: [build, ship]            # any of: discover, define, ideate, validate, design-architect, build, ship, measure-iterate
 image: "/projects/piping.jpg"
 imageAlt: "The dscout study builder. Typing an @ in the question “Why are @ your favorite fruit?” opens a list of earlier questions to recall an answer from."
