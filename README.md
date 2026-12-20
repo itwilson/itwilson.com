@@ -17,6 +17,10 @@ Then open http://localhost:3000.
 
 Messages are sent through [Resend](https://resend.com). Copy `.env.example` to `.env.local`, fill it in, and set the same variables in Vercel. Without them the form shows its "didn't send" message.
 
+## Set up Artificial Ian
+
+`/api/artificial-ian` calls Claude through [Vercel's AI Gateway](https://vercel.com/docs/ai-gateway). On Vercel it signs in by itself; the team needs AI Gateway credits. To use it on your machine, put an `AI_GATEWAY_API_KEY` in `.env.local`. Its instructions are in `content/artificial-ian/system-prompt.md`, and it knows what is in `content/ian.md`, `content/resume.ts` and `content/projects/`.
+
 ## Check it
 
 ```bash

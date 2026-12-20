@@ -10,7 +10,7 @@ type Answer = {
 ```
 
 Rules
-- The route also sets cta: true when retrieval similarity is below the threshold, whatever the model returns.
+- The route also sets cta: true when the reply names no source, and for set topics such as hiring and Thrivent, whatever the model returns. See `lib/artificial-ian/rules.ts`.
 - Stream text to the UI; send cta, link and sources once the answer is complete.
 
 Test cases (from the prototype's scripted answers)

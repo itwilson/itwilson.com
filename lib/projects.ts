@@ -55,27 +55,35 @@ function readProject(file: string) {
       : undefined,
   };
 
-  const sections: ProjectSection[] = content
+  const allSections: ProjectSection[] = content
     .replace(/<!--[\s\S]*?-->/g, "")
     .split(/^## /m)
     .slice(1)
     .map((section) => {
       const [heading, ...body] = section.split("\n");
       return { heading: heading.trim(), markdown: body.join("\n").trim() };
-    })
-    .filter(({ heading }) => heading !== PRIVATE_HEADING);
+    });
 
-  return { project, sections, order: data.order as number };
+  return {
+    project,
+    sections: allSections.filter(({ heading }) => heading !== PRIVATE_HEADING),
+    privateNotes:
+      allSections.find(({ heading }) => heading === PRIVATE_HEADING)?.markdown ?? "",
+    shareable: data.shareable !== false,
+    order: data.order as number,
+  };
 }
 
-const entries = fs
+/** Everything on file, including private notes. Pages should use the exports below. */
+export const projectEntries = fs
   .readdirSync(directory)
   .filter((file) => file.endsWith(".md"))
   .map(readProject)
   .sort((a, b) => a.order - b.order);
 
-export const projects: Project[] = entries.map(({ project }) => project);
+export const projects: Project[] = projectEntries.map(({ project }) => project);
 
 export function getProject(slug: string) {
-  return entries.find(({ project }) => project.slug === slug);
+  const entry = projectEntries.find(({ project }) => project.slug === slug);
+  return entry && { project: entry.project, sections: entry.sections };
 }

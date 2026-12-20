@@ -5,24 +5,9 @@ import {
   type ContactFields,
   type ContactPath,
 } from "@/lib/contact";
+import { createRateLimit } from "@/lib/rate-limit";
 
-const WINDOW_MS = 10 * 60 * 1000;
-const MAX_PER_WINDOW = 5;
-
-// Kept in memory, so the count is per server instance. It slows down repeat
-// senders; BotID does the real filtering.
-const recentByIp = new Map<string, number[]>();
-
-function isRateLimited(ip: string) {
-  const now = Date.now();
-  for (const [key, times] of recentByIp) {
-    if (now - times[times.length - 1] > WINDOW_MS) recentByIp.delete(key);
-  }
-  const recent = (recentByIp.get(ip) ?? []).filter((t) => now - t < WINDOW_MS);
-  if (recent.length >= MAX_PER_WINDOW) return true;
-  recentByIp.set(ip, [...recent, now]);
-  return false;
-}
+const isRateLimited = createRateLimit({ windowMs: 10 * 60 * 1000, max: 5 });
 
 const subjects: Record<ContactPath, string> = {
   idea: "An idea",
@@ -68,8 +53,7 @@ export async function POST(request: Request) {
   const { isBot } = await checkBotId();
   if (isBot) return fail(403);
 
-  const ip = request.headers.get("x-forwarded-for")?.split(",")[0] ?? "unknown";
-  if (isRateLimited(ip)) return fail(429);
+  if (isRateLimited(request)) return fail(429);
 
   const { RESEND_API_KEY, CONTACT_TO, CONTACT_FROM } = process.env;
   if (!RESEND_API_KEY || !CONTACT_TO) {
