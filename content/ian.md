@@ -8,7 +8,7 @@ Ian Wilson is a UX and service designer, a product expert and an engineer, based
 
 ## Now
 - Thrivent, Staff Engineer (2023 to now): led end-to-end development and launch of the public Money Canvas Growth experience, with A/B/C-tested variations that strongly increased engagement and qualified conversions. Now on a skunkworks team exploring the future of digital planning; further specifics are his to share. Works hand in hand with design and product to navigate complex environments and launch impactful projects quickly.
-- EnContext, Founder (2018 to now): building the future of cross-disciplinary collaboration. Arcs is the active project: it connects design, development and product by pulling their existing data from many sources into one platform for collaboration, documentation and project management. The vision and direction are set, and it is moving into design and validation.
+- EnContext, Founder (2018 to now): building the future of cross-disciplinary collaboration. Arcs is the active project: it connects design, development and product by pulling their existing data from many sources into one platform for collaboration, documentation and project management. The vision and direction are set, and it is still in discovery.
 
 ## Before
 - dscout, Lead Software Developer (2022 to 2023): led the core product development team through major feature launches; started a new AI-enabled analysis product.

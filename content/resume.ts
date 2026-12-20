@@ -43,7 +43,7 @@ export const roles: Role[] = [
     bullets: [
       "Building Arcs, which connects design, development and product by pulling their existing data from many sources into one platform for collaboration, documentation and project management",
       "Running product, design and engineering end to end",
-      "Set the vision and direction for Arcs, now moving into design and validation",
+      "Set the vision and direction for Arcs, which is still in discovery",
     ],
   },
   {
