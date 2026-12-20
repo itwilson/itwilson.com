@@ -181,31 +181,9 @@
     opacity 0.4s var(--ease-out),
     transform 1.8s var(--ease-launch) 1s;
 }
-.rocket svg {
-  display: block;
-  width: 100%;
-  overflow: visible;
-  stroke: var(--color-ink);
-  stroke-width: 3;
-  stroke-linejoin: round;
-}
-.hull {
-  fill: var(--color-plate-ink);
-}
-.metal {
-  fill: var(--night-3);
-}
-.window {
-  fill: var(--night-accent);
-}
 .flame {
-  stroke: none;
-  fill: var(--night-accent);
   opacity: 0;
   transition: opacity 0.3s var(--ease-out);
-}
-.flameCore {
-  fill: var(--night-ink);
 }
 .stage[data-level="4"] .flame {
   opacity: 1;
