@@ -57,7 +57,7 @@ function projectNotes({
     !shareable
       ? "The rest is Ian's to share."
       : story.length === 0
-        ? "Only this outline exists so far. The full story is on its way."
+        ? "Only this outline exists so far, and the full story is on its way. Use this project only when the visitor asks about it by name."
         : "",
   ]
     .filter(Boolean)
@@ -66,7 +66,7 @@ function projectNotes({
 
 export const instructions = [
   clean(read("artificial-ian/system-prompt.md")),
-  "# The notes",
+  "# What you know",
   "# About Ian (id: about)",
   clean(read("ian.md")),
   "## Toolkit",
