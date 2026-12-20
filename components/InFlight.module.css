@@ -1,0 +1,304 @@
+/*
+ * The small loops on the In flight cards, ported from
+ * design/prototype/I-Welcome.dc.html. Each shows the step its card is in.
+ */
+
+[data-offscreen]
+  :is(.fan path, .line, .home, .square, .hammer, .spark, .progress) {
+  animation-play-state: paused;
+}
+
+.square {
+  position: absolute;
+  left: calc(50% - 7px);
+  top: calc(50% - 7px);
+  width: 14px;
+  height: 14px;
+  background: var(--night-accent);
+}
+.fan {
+  position: absolute;
+  left: calc(50% - 100px);
+  top: 0;
+  width: 200px;
+  height: 132px;
+}
+.fan rect {
+  fill: var(--night-accent);
+}
+.fan path {
+  fill: none;
+  stroke: var(--night-ink);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: draw 3.2s var(--ease-out) infinite;
+}
+.fan .picked {
+  animation-name: pick;
+}
+@keyframes draw {
+  0% {
+    stroke-dashoffset: 1;
+    opacity: 1;
+  }
+  30% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.15;
+  }
+  85% {
+    stroke-dashoffset: 0;
+    opacity: 0.15;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0;
+  }
+}
+@keyframes pick {
+  0% {
+    stroke-dashoffset: 1;
+    stroke: var(--night-ink);
+  }
+  30% {
+    stroke-dashoffset: 0;
+    stroke: var(--night-ink);
+  }
+  /* Stays solid while the other paths fade. */
+  50%,
+  85% {
+    stroke-dashoffset: 0;
+    stroke: var(--night-accent);
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    stroke: var(--night-accent);
+    opacity: 0;
+  }
+}
+.loop {
+  position: absolute;
+  left: calc(50% - 100px);
+  top: 0;
+  width: 200px;
+  height: 132px;
+}
+.goal {
+  fill: none;
+  stroke: var(--night-accent);
+  stroke-width: 1.5;
+  stroke-dasharray: 6 6;
+  opacity: 0.8;
+}
+.line {
+  fill: none;
+  stroke: var(--night-ink);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: line 3.6s var(--ease-in-out) infinite;
+}
+.home {
+  fill: var(--night-accent);
+  opacity: 0;
+  animation: home 3.6s linear infinite;
+}
+@keyframes line {
+  0% {
+    stroke-dashoffset: 1;
+    opacity: 1;
+  }
+  65% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  90% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0;
+  }
+}
+@keyframes home {
+  0%,
+  64% {
+    opacity: 0;
+  }
+  70%,
+  90% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+.anvil {
+  position: absolute;
+  left: calc(50% - 34px);
+  top: calc(50% + 12px);
+  width: 68px;
+  height: 10px;
+  background: var(--night-3);
+  border: 2px solid var(--night-ink);
+}
+.anvil::after {
+  content: "";
+  position: absolute;
+  left: 18px;
+  right: 18px;
+  top: 8px;
+  height: 16px;
+  background: var(--night-2);
+  border: 2px solid var(--night-ink);
+  border-top: 0;
+}
+.build .square {
+  left: calc(50% - 16px);
+  top: calc(50% - 4px);
+  width: 32px;
+  height: 16px;
+  transform-origin: 50% 100%;
+  animation: squash 1.4s var(--ease-in-out) infinite;
+}
+@keyframes squash {
+  0%,
+  30%,
+  100% {
+    transform: none;
+  }
+  36% {
+    transform: scale(1.18, 0.78);
+  }
+  50% {
+    transform: none;
+  }
+}
+.hammer {
+  position: absolute;
+  left: calc(50% - 8px);
+  top: calc(50% - 30px);
+  width: 92px;
+  height: 22px;
+  transform-origin: 100% 50%;
+  animation: hammer 1.4s var(--ease-in-out) infinite;
+}
+.hammer::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 16px;
+  height: 22px;
+  background: var(--color-plate-ink);
+  border: 2px solid var(--color-ink);
+}
+.hammer::after {
+  content: "";
+  position: absolute;
+  left: 16px;
+  right: 0;
+  top: 8px;
+  height: 6px;
+  background: var(--night-3);
+  border: 2px solid var(--night-ink);
+}
+@keyframes hammer {
+  0%,
+  100% {
+    transform: rotate(28deg);
+  }
+  30% {
+    transform: rotate(28deg);
+    animation-timing-function: var(--ease-in);
+  }
+  36% {
+    transform: rotate(0deg);
+    animation-timing-function: var(--ease-out);
+  }
+  60% {
+    transform: rotate(24deg);
+  }
+}
+.spark {
+  position: absolute;
+  top: calc(50% - 6px);
+  width: 12px;
+  height: 2px;
+  background: var(--night-accent);
+  opacity: 0;
+  animation: spark 1.4s linear infinite;
+}
+.sparkLeft {
+  left: calc(50% - 34px);
+  transform: rotate(18deg);
+}
+.sparkRight {
+  left: calc(50% + 22px);
+  transform: rotate(-18deg);
+}
+@keyframes spark {
+  0%,
+  35%,
+  44%,
+  100% {
+    opacity: 0;
+  }
+  37% {
+    opacity: 1;
+  }
+}
+.progress {
+  position: absolute;
+  inset: 0;
+  background: var(--night-accent);
+  transform-origin: 0 50%;
+  animation: fill 2.4s var(--ease-in-out) infinite;
+}
+@keyframes fill {
+  0% {
+    transform: scaleX(0);
+  }
+  70%,
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+/* With reduced motion, show each scene finished instead of looping. */
+@media (prefers-reduced-motion: reduce) {
+  .fan path,
+  .line,
+  .home,
+  .build .square,
+  .hammer,
+  .spark,
+  .progress {
+    animation: none;
+  }
+  .fan path,
+  .line {
+    stroke-dashoffset: 0;
+  }
+  .fan path {
+    opacity: 0.15;
+  }
+  .fan .picked {
+    stroke: var(--night-accent);
+    opacity: 1;
+  }
+  .home {
+    opacity: 1;
+  }
+  .hammer {
+    transform: rotate(28deg);
+  }
+}
