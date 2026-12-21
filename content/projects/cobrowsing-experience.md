@@ -7,8 +7,8 @@ featured: true
 role: "[Ian's role]"
 years: "[years]"
 steps: []            # any of: discover, define, ideate, validate, design-architect, build, ship, measure-iterate
-image: "[path to image]"   # a file in public/, such as /projects/nucleon.jpg
-imageAlt: "[What the image shows]"
+image: "/projects/cobrowsing-experience.jpg"   # a file in public/, such as /projects/nucleon.jpg
+imageAlt: "Two Thrivent planning screens side by side. On the left, a goal step for saving for college, with options for each child. On the right, the client’s view of what their coach has shared so far."
 oneLine: "[What it is, who it was for, and what changed, in a line]"
 shareable: true      # set false for anything Artificial Ian must not discuss in detail
 ---
