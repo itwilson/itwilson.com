@@ -23,8 +23,14 @@ export function hasContactDetails(text: string) {
   return text.search(EMAIL) >= 0 || text.search(PHONE) >= 0;
 }
 
+// Such as 555-1234. Too short to be sure of in an answer, but not worth saving.
+const LOCAL_PHONE = /\b\d{3}[\s.-]\d{4}\b/g;
+
 export function redact(text: string) {
-  return text.replace(EMAIL, "[email]").replace(PHONE, "[number]");
+  return text
+    .replace(EMAIL, "[email]")
+    .replace(PHONE, "[number]")
+    .replace(LOCAL_PHONE, "[number]");
 }
 
 /**

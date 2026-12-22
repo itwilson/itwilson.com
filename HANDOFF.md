@@ -234,7 +234,7 @@ The scripted answers in the prototypes (`answer(q)` in each page's script) show 
   - rate-limit per IP on the Vercel route
   - cap tokens per conversation and per reply
   - set a monthly budget on the AI Gateway, which stops requests when it runs out
-  - log questions (no personal data) to improve the knowledge base
+  - log questions to improve the knowledge base. They go to Supabase with email addresses and phone numbers removed, the text is cleared after 90 days, and the chat panel says so
 - **Honesty:** the panel header says it "isn’t Ian, and it can be wrong".
 - **State:** the conversation lives in `lib/artificial-ian/chat.ts`, outside React, so a button on any page can call `ask()`.
 
