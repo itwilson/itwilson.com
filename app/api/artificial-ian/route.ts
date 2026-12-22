@@ -1,5 +1,6 @@
 import { Output, streamText } from "ai";
 import { checkBotId } from "botid/server";
+import { after } from "next/server";
 import { z } from "zod";
 import {
   parseMessages,
@@ -9,10 +10,14 @@ import {
 } from "@/lib/artificial-ian/answer";
 import { instructions } from "@/lib/artificial-ian/knowledge";
 import {
+  pageOf,
+  saveQuestion,
+  type AskedQuestion,
+} from "@/lib/artificial-ian/questions";
+import {
   hasContactDetails,
   isForIan,
   noContactDetails,
-  redact,
   settled,
   unsure,
 } from "@/lib/artificial-ian/rules";
@@ -69,10 +74,13 @@ function logError(error: unknown) {
   console.error(`Artificial Ian: ${name} ${statusCode}`.trim());
 }
 
+type Outcome = Pick<AskedQuestion, "covered" | "handed_off" | "sources">;
+
+/** Streams the answer, and returns how it went for the question log. */
 async function* answer(
   messages: ChatMessage[],
   signal: AbortSignal,
-): AsyncGenerator<AnswerEvent> {
+): AsyncGenerator<AnswerEvent, Outcome> {
   const question = messages[messages.length - 1].content;
 
   const result = streamText({
@@ -99,19 +107,17 @@ async function* answer(
 
   if ((await result.finishReason) === "content-filter") {
     yield { type: "done", answer: unsure };
-    return;
+    return { covered: false, handed_off: true, sources: [] };
   }
 
   const reply = await result.output;
-  console.log(
-    "Artificial Ian:",
-    JSON.stringify({
-      question: redact(question),
-      covered: reply.covered,
-      sources: reply.sources,
-    }),
-  );
-  yield { type: "done", answer: toAnswer(reply, question) };
+  const final = toAnswer(reply, question);
+  yield { type: "done", answer: final };
+  return {
+    covered: reply.covered,
+    handed_off: final.cta === true,
+    sources: reply.sources,
+  };
 }
 
 function fail(status: number) {
@@ -127,6 +133,22 @@ export async function POST(request: Request) {
 
   if (isRateLimited(request)) return fail(429);
 
+  // Saved once the answer has been sent, so the visitor never waits for it.
+  const outcome = Promise.withResolvers<Outcome | "failed" | "left">();
+  const question = messages[messages.length - 1].content;
+  const page = pageOf(request);
+  after(async () => {
+    const result = await outcome.promise;
+    if (result === "left") return;
+    await saveQuestion({
+      question,
+      page,
+      ...(result === "failed"
+        ? { covered: null, handed_off: false, sources: [], failed: true }
+        : { ...result, failed: false }),
+    });
+  });
+
   const encoder = new TextEncoder();
   const cancelled = new AbortController();
   const signal = AbortSignal.any([request.signal, cancelled.signal]);
@@ -136,10 +158,17 @@ export async function POST(request: Request) {
       const send = (event: AnswerEvent) =>
         controller.enqueue(encoder.encode(`${JSON.stringify(event)}\n`));
       try {
-        for await (const event of answer(messages, signal)) send(event);
+        const events = answer(messages, signal);
+        let next = await events.next();
+        while (!next.done) {
+          send(next.value);
+          next = await events.next();
+        }
+        outcome.resolve(next.value);
       } catch (error) {
         // The visitor left, so there is no one to tell.
-        if (signal.aborted) return;
+        if (signal.aborted) return outcome.resolve("left");
+        outcome.resolve("failed");
         logError(error);
         send({ type: "error" });
       }

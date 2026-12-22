@@ -174,7 +174,7 @@ export function ChatPanel({ id, onClose }: { id: string; onClose: () => void }) 
 
       <form
         onSubmit={send}
-        className="flex gap-xs border-t border-night-3 px-md pt-sm pb-md"
+        className="flex gap-xs border-t border-night-3 px-md pt-sm pb-xs"
       >
         <input
           ref={inputRef}
@@ -192,6 +192,10 @@ export function ChatPanel({ id, onClose }: { id: string; onClose: () => void }) 
           Ask
         </button>
       </form>
+      <p className="px-md pb-sm text-xs text-night-muted">
+        Questions are saved for 90 days to improve the answers. Please leave out
+        personal details.
+      </p>
     </section>
   );
 }
