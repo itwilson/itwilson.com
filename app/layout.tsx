@@ -31,6 +31,10 @@ export const metadata: Metadata = {
   title: "Ian Wilson, from full stack to full process",
   description:
     "Ian Wilson designs experiences and services, shapes products and builds them, from the first question to a measured launch.",
+  // Titles and descriptions for link previews come from each page. The image is
+  // app/opengraph-image.jpg.
+  openGraph: { siteName: "Ian Wilson", type: "website", locale: "en_US" },
+  twitter: { card: "summary_large_image" },
   // Keep the unfinished site out of search results. Remove at launch.
   robots: { index: false, follow: false },
 };
