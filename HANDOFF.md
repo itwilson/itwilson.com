@@ -276,8 +276,6 @@ Ian has confirmed the Fjord projects are already scrubbed, and their content can
 - the three Thrivent Staff Engineer bullets
 - the EnContext start year
 - the Arcs line and milestone
-- confirm the step mapping for each role
-- the PDF file
 - the LinkedIn URL
 
 **Photos:**

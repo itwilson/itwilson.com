@@ -25,6 +25,10 @@ Messages are sent through [Resend](https://resend.com). Copy `.env.example` to `
 
 [Web Analytics](https://vercel.com/docs/analytics) counts visitors and page views, and [Speed Insights](https://vercel.com/docs/speed-insights) scores how fast pages feel. Both load from `app/layout.tsx`, and the results are in the Vercel dashboard. Web Analytics has to be turned on there first.
 
+## Update the resume PDF
+
+The resume page and the PDF both come from `content/resume.ts`. After changing it, run `pnpm resume:pdf` and commit the new file. It needs Google Chrome.
+
 ## Check it
 
 ```bash

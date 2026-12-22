@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { CallToAction } from "@/components/CallToAction";
-import { Fill } from "@/components/Fill";
 import { StepMap } from "@/components/StepMap";
 import { links } from "@/content/links";
 import {
@@ -79,7 +78,13 @@ export default function Resume() {
         </div>
         <div className="flex flex-col items-start gap-md">
           <div className="flex flex-wrap items-center gap-sm print:hidden">
-            <Fill>Download PDF, once there is a file</Fill>
+            <a
+              href="/ian-wilson-resume.pdf"
+              download
+              className="btn btn--primary"
+            >
+              Download PDF
+            </a>
             <a href={links.linkedin} className="btn btn--ghost">
               LinkedIn
             </a>
