@@ -35,8 +35,6 @@ export const metadata: Metadata = {
   // app/opengraph-image.jpg.
   openGraph: { siteName: "Ian Wilson", type: "website", locale: "en_US" },
   twitter: { card: "summary_large_image" },
-  // Keep the unfinished site out of search results. Remove at launch.
-  robots: { index: false, follow: false },
 };
 
 export const viewport: Viewport = {
