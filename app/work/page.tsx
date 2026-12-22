@@ -18,8 +18,8 @@ export default function Work() {
             The work, start to finish
           </h1>
           <p className="max-w-[36ch] text-lead leading-[1.45] text-night-muted">
-            Six projects, from a first question to a working product or pilot,
-            and one still in discovery. Ask Artificial Ian about any of them.
+            Six projects, from a first question to a working product or pilot.
+            One is still in discovery. Ask Artificial Ian about any of them.
           </p>
         </section>
         <ProjectGrid projects={projects} />
