@@ -1,3 +1,5 @@
+import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import type { Metadata, Viewport } from "next";
 import { Archivo, Archivo_Narrow, Oswald } from "next/font/google";
 import { ArtificialIan } from "@/components/artificial-ian/ArtificialIan";
@@ -48,6 +50,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         {children}
         <Footer />
         <ArtificialIan />
+        <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
