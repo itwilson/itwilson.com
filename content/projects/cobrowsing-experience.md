@@ -6,7 +6,7 @@ order: 1
 featured: true
 role: "Designer and Developer"
 years: "2026"
-steps: [discover, define, ideate, validate, design-architect]            # any of: discover, define, ideate, validate, design-architect, build, ship, measure-iterate
+steps: [discover, define, ideate, validate, design-architect, build]            # any of: discover, define, ideate, validate, design-architect, build, ship, measure-iterate
 image: "/projects/cobrowsing-experience.jpg"   # a file in public/, such as /projects/nucleon.jpg
 imageAlt: "Two Thrivent planning screens side by side. On the left, a goal step for saving for college, with options for each child. On the right, the client’s view of what has been shared with them so far."
 oneLine: "A more conversational way to gather client information for financial planning, with client and advisor passing control back and forth on a call."
