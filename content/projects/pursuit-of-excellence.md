@@ -6,7 +6,7 @@ order: 5
 featured: false
 role: "Creative Technologist"
 years: "2018 to 2019, 5 months"
-steps: []            # any of: discover, define, ideate, validate, design-architect, build, ship, measure-iterate
+steps: [discover, define, ideate, validate, design-architect]            # any of: discover, define, ideate, validate, design-architect, build, ship, measure-iterate
 image: "/projects/pursuit-of-excellence.jpg"
 imageAlt: "A dashboard titled My System’s Performance, with three sunburst charts for clinical indicators, patient experience and nurse engagement."
 oneLine: "Rethinking a nursing excellence product for a healthcare analytics company, from customer research to new screens for production."

@@ -6,7 +6,7 @@ import { projects } from "@/lib/projects";
 export const metadata: Metadata = {
   title: "Ian Wilson, the work",
   description:
-    "Six projects Ian Wilson took from an idea to real use, at Thrivent, EnContext, dscout and Fjord.",
+    "Six of Ian Wilson’s projects at Thrivent, EnContext, dscout and Fjord, from a first question to a working product or pilot. One is still in discovery.",
 };
 
 export default function Work() {
@@ -18,8 +18,8 @@ export default function Work() {
             The work, start to finish
           </h1>
           <p className="max-w-[36ch] text-lead leading-[1.45] text-night-muted">
-            Six projects, from a first question to something people use. Ask
-            Artificial Ian about any of them.
+            Six projects, from a first question to a working product or pilot,
+            and one still in discovery. Ask Artificial Ian about any of them.
           </p>
         </section>
         <ProjectGrid projects={projects} />
