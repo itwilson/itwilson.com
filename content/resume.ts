@@ -11,14 +11,22 @@ export type Role = {
   bullets: string[];
 };
 
-// Ian still has to confirm which steps each role used.
 export const roles: Role[] = [
   {
     id: "thrivent-staff",
     years: "2023 to now",
     org: "Thrivent",
     title: "Staff Engineer",
-    steps: ["define", "design-architect", "build", "ship", "measure-iterate"],
+    steps: [
+      "discover",
+      "define",
+      "ideate",
+      "validate",
+      "design-architect",
+      "build",
+      "ship",
+      "measure-iterate",
+    ],
     bullets: [
       "Led end-to-end development and launch of the public Money Canvas Growth experience, with A/B/C-tested variations that strongly increased engagement and qualified conversions",
       "Now on a skunkworks team exploring the future of digital planning",
@@ -72,7 +80,15 @@ export const roles: Role[] = [
     years: "2015 to 2021",
     org: "Fjord / Accenture",
     title: "Senior User Experience Designer",
-    steps: ["discover", "define", "ideate", "validate", "design-architect", "measure-iterate"],
+    steps: [
+      "discover",
+      "define",
+      "ideate",
+      "validate",
+      "design-architect",
+      "build",
+      "measure-iterate",
+    ],
     bullets: [
       "Co-led teams delivering design, innovation and strategy for clients in healthcare, hospitality, consumer products, energy, insurance and finance",
       "Conducted UX research, wireframing and prototyping",
