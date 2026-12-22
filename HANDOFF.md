@@ -95,7 +95,7 @@ Footer on every page: "© 2026 Ian Wilson, Kansas City." plus LinkedIn and GitHu
 2. **Keep exploring:** three large doors in a row: The work ("Six projects, start to finish."), Resume ("Where I learned each step."), Contact ("Got an idea, or a team? Say hello.").
 
 ### 4.2 The work (`/work`), prototype `I-Work.dc.html`
-- **Header:** "The work, start to finish" with the line "Six projects, from a first question to something people use."
+- **Header:** "The work, start to finish" with the line "Six projects, from a first question to a working product or pilot, and one still in discovery."
 - **Filter buttons:** All, Thrivent, EnContext, dscout, Fjord. Projects from other organisations fade to 25% opacity rather than disappearing.
 - **The six projects, in order:**
   1. Cobrowsing experience (Thrivent): wide feature card.

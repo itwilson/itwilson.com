@@ -6,7 +6,7 @@ order: 6
 featured: true
 role: "Service and Interaction Designer"
 years: "2016, 8 weeks"
-steps: []            # any of: discover, define, ideate, validate, design-architect, build, ship, measure-iterate
+steps: [discover, define, ideate, validate, design-architect, build]            # any of: discover, define, ideate, validate, design-architect, build, ship, measure-iterate
 image: "/projects/nucleon.jpg"
 imageAlt: "Someone using Nucleon on a laptop. It shows brand metrics beside a map of the United States with regional volume changes."
 oneLine: "A home for brand performance data at one of the world’s largest breweries, rolled out across its brands and sister companies."
