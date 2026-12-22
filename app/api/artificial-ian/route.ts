@@ -74,7 +74,10 @@ function logError(error: unknown) {
   console.error(`Artificial Ian: ${name} ${statusCode}`.trim());
 }
 
-type Outcome = Pick<AskedQuestion, "covered" | "handed_off" | "sources">;
+type Outcome = Pick<
+  AskedQuestion,
+  "answer" | "covered" | "handed_off" | "sources"
+>;
 
 /** Streams the answer, and returns how it went for the question log. */
 async function* answer(
@@ -107,13 +110,19 @@ async function* answer(
 
   if ((await result.finishReason) === "content-filter") {
     yield { type: "done", answer: unsure };
-    return { covered: false, handed_off: true, sources: [] };
+    return {
+      answer: unsure.text,
+      covered: false,
+      handed_off: true,
+      sources: [],
+    };
   }
 
   const reply = await result.output;
   const final = toAnswer(reply, question);
   yield { type: "done", answer: final };
   return {
+    answer: final.text,
     covered: reply.covered,
     handed_off: final.cta === true,
     sources: reply.sources,
@@ -144,7 +153,13 @@ export async function POST(request: Request) {
       question,
       page,
       ...(result === "failed"
-        ? { covered: null, handed_off: false, sources: [], failed: true }
+        ? {
+            answer: null,
+            covered: null,
+            handed_off: false,
+            sources: [],
+            failed: true,
+          }
         : { ...result, failed: false }),
     });
   });

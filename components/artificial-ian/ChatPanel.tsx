@@ -193,7 +193,7 @@ export function ChatPanel({ id, onClose }: { id: string; onClose: () => void }) 
         </button>
       </form>
       <p className="px-md pb-sm text-xs text-night-muted">
-        Questions are saved for 90 days to improve the answers. Please leave out
+        Chats are saved for 90 days to improve the answers. Please leave out
         personal details.
       </p>
     </section>
