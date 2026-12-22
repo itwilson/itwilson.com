@@ -1,6 +1,7 @@
 import type { StepId } from "@/content/steps";
 
 // Text in [square brackets] is still to come from Ian. It shows as a dashed placeholder.
+// After a change here, run `pnpm resume:pdf` to update the PDF as well.
 
 export type Role = {
   id: string;
