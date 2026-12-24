@@ -99,7 +99,7 @@ export default function Resume() {
         <h2 id="map-title">Eight steps, one career</h2>
         <p className="max-w-[52ch] pt-sm pb-xl text-night-muted">
           Each role is a row, and each orange square is a step of my process
-          that role made me practise.{" "}
+          that role made me practice.{" "}
           <span className="print:hidden">
             Pick a step to see where I learned it, or a role to read more.
           </span>
